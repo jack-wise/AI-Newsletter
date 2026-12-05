@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:01:59.189Z",
+  "generatedAt": "2026-12-05T09:31:59.741Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -762,17 +762,18 @@
       "score": 65
     },
     {
-      "title": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines - AP News",
-      "url": "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06",
-      "source": "AP News",
-      "publishedAt": "2026-12-05T03:18:00.000Z",
+      "title": "'I Was Wrong': Gene Munster Surprised by Nvidia's Stock Rout After Huang's Hearing, Warns OpenAI Revenue - Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63899955/gene-munster-nvidia-selloff-openai",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-05T05:22:58.000Z",
       "kind": "news",
-      "tier": 1,
+      "tier": 2,
       "tickers": [],
       "related": [
-        "NVDA"
+        "NVDA",
+        "OpenAI"
       ],
-      "score": 65
+      "score": 55
     },
     {
       "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
@@ -785,20 +786,6 @@
       "tickers": [],
       "related": [
         "NVDA"
-      ],
-      "score": 65
-    },
-    {
-      "title": "'I Was Wrong': Gene Munster Surprised by Nvidia's Stock Rout After Huang's Hearing, Warns OpenAI Revenue - Benzinga",
-      "url": "https://www.benzinga.com/markets/tech/26/12/63899955/gene-munster-nvidia-selloff-openai",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-05T05:22:58.000Z",
-      "kind": "news",
-      "tier": 2,
-      "tickers": [],
-      "related": [
-        "NVDA",
-        "OpenAI"
       ],
       "score": 55
     },
@@ -1157,9 +1144,58 @@
       ],
       "score": 55,
       "summary": "Nvidia is still a great business, but its suppliers and rivals could deliver better returns in 2027."
+    },
+    {
+      "title": "Siemens, NVIDIA, STULZ Develop 100MW AI Data Center Blueprint - the Electrical Distributor magazine",
+      "url": "https://tedmag.com/siemens-nvidia-stulz-develop-100mw-ai-data-center-blueprint/",
+      "source": "the Electrical Distributor magazine",
+      "publishedAt": "2026-12-04T17:49:54.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
     }
   ],
   "general": [
+    {
+      "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "kind": "news",
+      "summary": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the continent’s already fragile economies, they yanked billions of dollars from the region’s funds and plowed much of the cash into the booming AI trade in the US.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-05T08:45:26.000Z",
+      "kind": "news",
+      "summary": "The head of Britain’s foreign intelligence service, MI6, has called for crisis hotlines to be established between the West and China to address threats posed by rapid advances in artificial intelligence.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-05T08:22:43.000Z",
+      "kind": "news",
+      "summary": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf’s biggest producers seek to retain market share by keeping their barrels competitive.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
     {
       "title": "Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand",
       "url": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
@@ -1170,7 +1206,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
@@ -1191,6 +1227,17 @@
       "publishedAt": "2026-12-05T06:00:00.000Z",
       "kind": "news",
       "summary": "A Nigerian oil company, founded by two brothers once at the center of one of India’s biggest corporate scandals, is rapidly expanding its reach across Africa’s top crude producer.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
+      "title": "How an AI Crash Could Stall Quantum Drug Research and Development - The Scientist",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1RfRWI2TFNEOEZMWVhaZnlaM3gxeUhuVmx6enJxa1JqeGFfcGJKaHBvRWJxbnl1WFBkUjIySTl4RERIVWJWeGZYWGpfZ2cxX0t0b0I3UVNmU3lfSTM1Qm5HU2pVWS1LRDdyOTFQR0VnYWtHYU5oR3NZdmkySDM1T1FjRmthUW5DZm0wOEpPUFFyMFdXNEhGN0NhYXFid3c1LW5B?oc=5",
+      "source": "The Scientist",
+      "publishedAt": "2026-12-05T05:16:27.000Z",
+      "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1221,22 +1268,10 @@
       "score": 50
     },
     {
-      "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-05T03:15:20.000Z",
-      "kind": "news",
-      "summary": "Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "UK MI6 Spy Chief Warns of AI Peril, Says Conflict With Russia Not 'Inexorable' - U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQy1MdW9EV1Q4SXVoRzNEUUdrTjQ3UnotWk9YTjR4djhISUo0WFRrcC15RUJ1MFZTdmd3ekFRNzZyZFMyREVXay0xTHFLU2lVMmowV1VHd0NQMTROcUtJb2ZJQ3dSRjRHWFFmR3ZMVWhpaWpoN2EyZHZvT3BreDd6LXFTc25WRWRTZXBFNmVEZklMQUJNc3RubUtQY2hxblZUVm5xM29UaG10Mnp3b0JtZEhLazhNUnNnOVp1aTZkeHhHSGhIVWxtVg?oc=5",
-      "source": "U.S. News & World Report",
-      "publishedAt": "2026-12-05T08:51:00.000Z",
+      "title": "Italy urges firms to map encryption systems as AI, quantum threats grow - Yahoo News Singapore",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0TmRJelczbnZ0clJaczIxWjZ4UUs1aUdpRk5faWphZUVwR2RGSVNVaHBlSWNIemhwOFBsQ05nWURKWU5TMHplS2F0czZueFhaRFpYZFBXTl9MN0pzYlg4Zi1ibkVaMFFDb0psN213YjRkMjhGYnpBNC0zajFnZw?oc=5",
+      "source": "Yahoo News Singapore",
+      "publishedAt": "2026-12-05T08:57:57.000Z",
       "kind": "news",
       "tier": 3,
       "tickers": [],
@@ -1244,12 +1279,13 @@
       "score": 40
     },
     {
-      "title": "The progression of power - Data Center Dynamics",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkpMR0U0ZTVMVHNITGsyTXU2VlM5VFBESFMyUHhxeFFtSTJWdU1EVW5kVGdRVXV1YUtTVm5sRWxCOUFJclZPWkV4V2ZzSnV5UXpKMTkyRlBwTHZfNDg5WUV5enVPbkhlRnc4TXAwN21sRFJwRkJTRGJIaGtfZlYxYg?oc=5",
-      "source": "Data Center Dynamics",
-      "publishedAt": "2026-12-05T08:05:45.000Z",
+      "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-05T03:15:20.000Z",
       "kind": "news",
-      "tier": 3,
+      "summary": "Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive.",
+      "tier": 1,
       "tickers": [],
       "related": [],
       "score": 40
@@ -1479,6 +1515,17 @@
       "score": 40
     },
     {
+      "title": "A new data center could be coming to LDS Church property — this time in the faith’s home state - The Salt Lake Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCTkVfa3RTNHlBajhBWWY4Vkd1YVhzREg1OVBhLUtyOVFzNzZuMkpLd0YtRWl4ZlpfY1lSb1pWNldIZXhXWUlSODIyZzNRZWZCMTZ4X04tQjBiMXRvaGRWWnFmZnRaOWRobElVMGxYU3FQTEtfcVEtT0dn?oc=5",
+      "source": "The Salt Lake Tribune",
+      "publishedAt": "2026-12-04T21:46:48.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
       "title": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5",
       "source": "Business Insider",
@@ -1550,30 +1597,6 @@
       "score": 40
     },
     {
-      "title": "You Want to Be a Buyer in This Market, Tengler Says",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/you-want-to-be-a-stock-buyer-now-tengler-says-video",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-04T21:29:59.000Z",
-      "kind": "news",
-      "summary": "Nancy Tengler, CEO and CIO of Laffer Tengler Investments, says you want to be a stock buyer for now if you're looking out three to six months. She says the firm is getting ready to put cash to work after they \"clear out the rubble.\" She speaks on \"Bloomberg The Close.\" (Source: Bloomberg)",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Peru Boosts Cash Aid as El Niño and Fuel Shock Squeeze Families",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/peru-boosts-cash-aid-as-el-nino-and-fuel-shock-squeeze-families",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-04T21:28:22.000Z",
-      "kind": "news",
-      "summary": "President Keiko Fujimori is ramping up cash handouts to Peruvian families hit by El Niño and soaring energy costs.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
       "title": "Bitcoin faces a race against time to prepare for quantum threat",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
       "source": "CNBC",
@@ -1639,18 +1662,6 @@
       "publishedAt": "2026-12-04T19:59:48.000Z",
       "kind": "news",
       "summary": "On this episode of the Power On podcast, Meta Chief Design Officer Alan Dye joins Mark Gurman to discuss the Muse Charm designed around a very personalized AI agent. (Source: Bloomberg)",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "EBay Removes $100 Million GameStop Auction Over Policy Violation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/ebay-to-remove-100-million-gamestop-auction-citing-violation",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-04T19:50:30.000Z",
-      "kind": "news",
-      "summary": "EBay Inc. said it will remove an auction of vintage video-game memorabilia posted Wednesday by GameStop Corp., citing an unspecified “policy violation,” ending the process after it had quickly attracted bids as high as $100 million.",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1734,28 +1745,20 @@
       "tickers": [],
       "related": [],
       "score": 40
-    },
-    {
-      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-04T18:03:45.000Z",
-      "kind": "news",
-      "summary": "Bitcoin plunged below $42,000 for the first time in almost three years, deepening a selloff that has wiped gains made since Wall Street opened the cryptocurrency market to a new generation of investors.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
     }
   ],
   "sourceErrors": [
     {
-      "source": "reddit:r/FRMI",
-      "error": "HTTP 404 for r/FRMI feed"
+      "source": "reddit-x",
+      "error": "HTTP 404 for reddit search.rss"
     },
     {
-      "source": "reddit-x",
-      "error": "HTTP 429 for reddit search.rss"
+      "source": "reddit:r/FRMI",
+      "error": "HTTP 429 for r/FRMI feed"
+    },
+    {
+      "source": "google-news:MSFT",
+      "error": "HTTP 429 for https://news.google.com/rss/search?q=Microsoft%20AI%20data%20center%20OR%20Azure%20capacity&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }

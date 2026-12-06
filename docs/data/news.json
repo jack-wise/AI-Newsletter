@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:02:05.761Z",
+  "generatedAt": "2026-12-06T15:31:51.533Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -744,20 +744,6 @@
   ],
   "related": [
     {
-      "title": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crime",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-06T14:19:45.000Z",
-      "kind": "news",
-      "summary": "The Department of Justice has no evidence that Nvidia Corp. or its chief executive, Jensen Huang, committed any crimes, Attorney General Todd Blanche said on ABC’s This Week.",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 75
-    },
-    {
       "title": "CIA Says It Flagged Nvidia Security Concerns",
       "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
       "source": "Bloomberg",
@@ -814,6 +800,61 @@
       "score": 65
     },
     {
+      "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’ - CyberScoop",
+      "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+      "source": "CyberScoop",
+      "publishedAt": "2026-12-06T15:29:21.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "OpenAI"
+      ],
+      "score": 55,
+      "summary": "Anthropic and OpenAI said cryptographic weaknesses found by unreleased AI models pose no immediate threat to the public as both labs accelerate post-quantum migration."
+    },
+    {
+      "title": "Nvidia Stock Gets a New Space Story with SpaceX - Barchart.com",
+      "url": "https://www.barchart.com/story/news/9161724/nvidia-stock-gets-a-new-space-story-with-spacex",
+      "source": "Barchart.com",
+      "publishedAt": "2026-12-06T15:24:35.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
+    },
+    {
+      "title": "Nvidia's China Dilemma: Did America's AI Leadership Accelerate the Rise of XPeng's 750-TOPS Turing Chip? - EVWORLD.COM",
+      "url": "https://www.evworld.com/article.php?id=849&slug=nvidias-china-dilemma-did-americas-ai-leadership-accelerate-the-rise-of-xpengs-750-tops-turing-chip",
+      "source": "EVWORLD.COM",
+      "publishedAt": "2026-12-06T15:18:49.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55,
+      "summary": "As scrutiny grows over Nvidia chips reaching China despite export restrictions, EVWorld examines whether years of access to Nvidia hardware helped Chinese automakers like XPeng develop their own advanced AI processors, including the 750-TOPS Turing chip."
+    },
+    {
+      "title": "Just 16 Old Nvidia Chips Trained the Satellite AI Iran Used Against US Bases. That's the Export-Control Problem - Memeburn",
+      "url": "https://memeburn.com/nvidia-a800-satellite-iran/",
+      "source": "Memeburn",
+      "publishedAt": "2026-12-06T14:52:46.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55,
+      "summary": "Nvidia A800 chips trained a Chinese satellite AI later tied to Iran's strikes on US bases. How little computing it took, and what export rules miss."
+    },
+    {
       "title": "Israel races to upgrade cybersecurity after OpenAI and Anthropic uncover encryption flaws - Ynetnews",
       "url": "https://www.ynetnews.com/tech-and-digital/article/rkenc2gxxe",
       "source": "Ynetnews",
@@ -826,33 +867,6 @@
       ],
       "score": 55,
       "summary": "Advanced AI models have exposed weaknesses in existing encryption methods, alarming security agencies and tech giants worldwide; while there is no immediate threat, fears that adversaries could eventually decrypt sensitive data are accelerating Israel's preparations"
-    },
-    {
-      "title": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws - Fox Business",
-      "url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws",
-      "source": "Fox Business",
-      "publishedAt": "2026-12-06T14:29:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "OpenAI"
-      ],
-      "score": 55,
-      "summary": "OpenAI and Anthropic are accelerating their transition to post-quantum encryption to early 2027 after unreleased AI models exposed mathematical flaws in internet security."
-    },
-    {
-      "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now - Nasdaq",
-      "url": "https://www.nasdaq.com/articles/prediction-2-stocks-will-be-worth-more-nvidia-10-years-now",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-06T14:05:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55
     },
     {
       "title": "Meta's iPhone Challenge, Nvidia's Stock Rout and AI's Growing Headaches: This Week in Tech - Benzinga",
@@ -964,20 +978,6 @@
       "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret."
     },
     {
-      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress - CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-05T19:16:29.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55,
-      "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short."
-    },
-    {
       "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards - The Guardian",
       "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
       "source": "The Guardian",
@@ -1031,6 +1031,48 @@
         "OpenAI"
       ],
       "score": 55
+    },
+    {
+      "title": "Google buys nearly 800 acres for a data center in Rincon, near OpenAI's. The mayor says he just learned of it. - The Current",
+      "url": "https://thecurrentga.org/2026/12/05/google-buys-nearly-800-acres-for-a-data-center-in-rincon-near-openais-the-mayor-says-he-just-learned-of-it/",
+      "source": "The Current",
+      "publishedAt": "2026-12-05T15:59:15.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "OpenAI",
+        "GOOGL"
+      ],
+      "score": 55,
+      "summary": "Google informed Rincon officials it purchased nearly 800 acres near a planned OpenAI data center, following a city ordinance change that allows enclosed data centers for light industrial use."
+    },
+    {
+      "title": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws - Fox Business",
+      "url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws",
+      "source": "Fox Business",
+      "publishedAt": "2026-12-06T14:29:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "OpenAI"
+      ],
+      "score": 45,
+      "summary": "OpenAI and Anthropic are accelerating their transition to post-quantum encryption to early 2027 after unreleased AI models exposed mathematical flaws in internet security."
+    },
+    {
+      "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now - Nasdaq",
+      "url": "https://www.nasdaq.com/articles/prediction-2-stocks-will-be-worth-more-nvidia-10-years-now",
+      "source": "Nasdaq",
+      "publishedAt": "2026-12-06T14:05:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 45
     },
     {
       "title": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus - Investor's Business Daily",
@@ -1088,20 +1130,6 @@
       "summary": "AI companies are adding safeguards so their AI models can't be used to attack the code that keeps data secure."
     },
     {
-      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI - Decrypt",
-      "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-06T11:37:58.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "OpenAI"
-      ],
-      "score": 45,
-      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days."
-    },
-    {
       "title": "Fed Week: 3 Stocks to Watch - Broadcom, Adobe, Nvidia - shattered.io",
       "url": "https://shattered.io/fed-meeting-broadcom-adobe-earnings-nvidia-10-q-four-events-dec-9-week-ahead-dec-6/",
       "source": "shattered.io",
@@ -1128,37 +1156,66 @@
       ],
       "score": 45,
       "summary": "Chinese researchers used 16 Nvidia A800 GPUs to train AI model for the Jilin-1 satellite network, which Iran used to monitor U.S. bases."
-    },
-    {
-      "title": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - Nasdaq",
-      "url": "https://www.nasdaq.com/articles/nvidias-massive-investment-portfolio-really-bet-4-companies",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-06T10:48:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 45
-    },
-    {
-      "title": "Nvidia's stakes in OpenAI, Anthropic, SpaceX and Intel turn its chips into an AI investment portfolio - Crypto Briefing",
-      "url": "https://cryptobriefing.com/nvidia-stakes-openai-anthropic-spacex-intel/",
-      "source": "Crypto Briefing",
-      "publishedAt": "2026-12-06T10:33:37.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA",
-        "OpenAI"
-      ],
-      "score": 45,
-      "summary": "Nvidia holds $80B+ stakes in OpenAI, Anthropic, SpaceX and Intel, turning its stock into an AI venture fund beyond just chip sales."
     }
   ],
   "general": [
+    {
+      "title": "Anthropic backer Tallinn on AI training: 'that process needs to stop' - The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaXZjUmVWcWtCXzB2anRvWEhHSVMtLVVMUEZqV0dmZWJRSGdNOUNkQkgtMU5QYVJzcDAxV0pUVmx6cVcyR2NiX0JER0xucjktcF9UNV9uVVBoTld4YU9TV1V5dmcyUHRqOEt0WFUyS3dIUFlTaVVwWlVhYnB4N3FrcEJoRFFGWlc3aTVxTlBoWQ?oc=5",
+      "source": "The Next Web",
+      "publishedAt": "2026-12-06T15:26:55.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Advent Calendars Have Become a Holiday Gold Mine",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/advent-calendars-have-become-a-holiday-gold-mine-video",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-06T15:22:50.000Z",
+      "kind": "news",
+      "summary": "Bloomberg’s Felix Salmon joins hosts Christina Ruffini and Lisa Mateo on Bloomberg This Weekend to explore how advent calendars evolved from a German religious tradition into a lucrative holiday business targeting adults as well as children. He explains how luxury brands, beauty products and social media unboxing videos are driving demand, turning the calendars into a powerful marketing tool and a popular way for consumers to discover new products. (Source: Bloomberg)",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "The Secret to Ferrari’s Future",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/opinion-the-secret-to-ferrari-s-future-video",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-06T15:02:20.000Z",
+      "kind": "news",
+      "summary": "While most carmakers keep warning about their profits, Ferrari is headed the other way. It has delivered record earnings and upgraded its financial targets for the year. Bloomberg Opinion columnist Tommaso Ebhardt shares the secrets to the carmaker’s success. (Source: Bloomberg)",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Data Center Transparency | Reading and Podcast Picks - December 6th, 2026 - The Texas Energy and Power Newsletter",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yX0k1Y0x0TlB2d2ltVWFEN1BSRGVVUFJTeGNTWnl3cGpoMC1xRlRfLXdiblJ6dW1ZSjZIemd2VnVpREZibXFvRG1YUzZBWnQ4S2tGVU9oQTFqY0FDSUd0S2pqc0VKZDV5aV9NaFFmQVNZekZPMlg3T2F3?oc=5",
+      "source": "The Texas Energy and Power Newsletter",
+      "publishedAt": "2026-12-06T15:02:16.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Apple Needs to Reinvent iOS for AI, Not Replace the iPhone - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWo5Nm41OVY3UzE2bU9zbUxUOVRWeUlCQUlldzkxaDRZanZnN3poeHFRcU9mTFptb3RTdDVaQ3N6WTM3dGM1aFF4YjF5eExnWC1zajdXTEV1MEctVlRHLThPZFpyeWJDRmRUNXJMektkMGJaci1uZFBVLUFObVRNZlRxeVREY3lUejNENVJobHJNX09pcl9KU01qeDJMZlExOWNyaGNTNDBnd29mUGlVVTNZTkZmblpKRVgwamtpM1d2OGYtd1J1WHJtQ0JlUQ?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-06T15:00:01.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
     {
       "title": "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
@@ -1166,6 +1223,29 @@
       "publishedAt": "2026-12-06T15:00:01.000Z",
       "kind": "news",
       "summary": "The company discusses building an App Store for AI agents.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "kind": "news",
+      "summary": "While stock-market volatility has eased after the November upset, some investors are gearing up for a bumpier ride in 2027 and beyond.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU29qZmM3cFRYVTZ0bS1hUFdkN2dFS2QtX2g2UUNBbGE2czhUeFRxckFZMkpsSTlRVjFpNEdZeWJiX1hNZTMzVlRNZkJkOE9RcVk1X1JHZ1M4UTFJMFU3emJfT3pEcThuMmI1QnpWc1RfSHRBMTB5OWtwd0M0NzRiZWRMQjIyRUNnQ0RPS21hVGhuZERVSUU2RzYzMV94bko3MW9IMWhBQlhnRmVYLVZkTzI4Wml5UVpzN01Ydg?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-06T14:48:00.000Z",
+      "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1192,7 +1272,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Northrop Grumman CEO Says US Must Prepare for Multiple Conflicts",
@@ -1204,7 +1284,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
@@ -1216,7 +1296,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
@@ -1228,7 +1308,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Exclusive: The NSA's secret scramble to slow down AI - Axios",
@@ -1239,7 +1319,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Navy Chief Says China Is Watching US Iran Operations",
@@ -1251,7 +1331,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout - Axios",
@@ -1262,7 +1342,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Investors Look Beyond AI Stocks for 2027",
@@ -1368,17 +1448,6 @@
       "score": 50
     },
     {
-      "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU29qZmM3cFRYVTZ0bS1hUFdkN2dFS2QtX2g2UUNBbGE2czhUeFRxckFZMkpsSTlRVjFpNEdZeWJiX1hNZTMzVlRNZkJkOE9RcVk1X1JHZ1M4UTFJMFU3emJfT3pEcThuMmI1QnpWc1RfSHRBMTB5OWtwd0M0NzRiZWRMQjIyRUNnQ0RPS21hVGhuZERVSUU2RzYzMV94bko3MW9IMWhBQlhnRmVYLVZkTzI4Wml5UVpzN01Ydg?oc=5",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-06T12:17:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
       "title": "South Africa’s Transnet Declares Force Majeure After Cyberattack",
       "url": "https://www.bloomberg.com/news/articles/2026-12-06/south-africa-s-transnet-declares-force-majeure-after-cyberattack",
       "source": "Bloomberg",
@@ -1425,6 +1494,17 @@
       "score": 50
     },
     {
+      "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears - Axios",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
+      "source": "Axios",
+      "publishedAt": "2026-12-06T10:03:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
       "title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
       "url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
       "source": "Bloomberg",
@@ -1449,6 +1529,39 @@
       "score": 50
     },
     {
+      "title": "Sandisk Sees Robust AI Demand as Hyperscaler Deals Support 80% Gross Margins - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS3gyRXlpVzJNakdVMlNQZlZuQUtCejR3MFRUSGlKOVFoT0t5ZVBrVWlPVEJRZFNNMWx4X1R0aWt4Ym5pTE41Q09oUTB6VTg5akhjRmxJcUFVM21MLVpNZ2ZnOGJid2N2T2ZZbDg2TXNfYTdhOTR4SnVpSVRCU3FWbWJfNEVxRS0tVE85QkdxZ2MzN0hERnpnUA?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-06T15:12:08.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "Fight Against AI in Oakland Goes Beyond Data Centers - KQED",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdWdPX0pRMDJQNjBlNld4U0E4dGkyZVEzOC0xLXhlQzFOQUpPYngzWTM3TzRuc2xQbVVrNzRJQzZNamp5VXZsUWpEa1p1d3VkX0VEOE1MR3J0Uy1tQzlncnJwSy1qeWpSbFoxa0toc2wyM0NJUml4TGZSMVdiUGlvVEpBOTRlVXFuTW5RTWRGOEU?oc=5",
+      "source": "KQED",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "People are turning to AI chatbots for help with their divorce — but the legal advice isn't always accurate - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjlxZTlPWk01SWRaV3FidnNubzc1UmVmQ3U2RHhiWVUzdmxwNFgxMVVhTm9RQXRIT2tZNE5kQjFWVWxMNk0tNVBKdmFCN0hTVmY5b3VCZ3kxWTVnOFpZRFlkRHpqUW8yX1FYTWV5Ymo5c2kyczd0ZWtDbTRDT0JuNHNwYXVmakFfWUo4Wlk4ZHNhencwYTk4aW5aVQ?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
       "title": "Business secretary warns against laws to slow AI development - BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX294TGc5ZkVlU3Rnb3lDdVlRemI1cExZTkUtbm8?oc=5",
       "source": "BBC",
@@ -1471,50 +1584,6 @@
       "score": 40
     },
     {
-      "title": "Inside the AI-based sports academy network earning $6M+ in Texas voucher funds - Click2Houston",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1Z2eXphbzI3SVV6LTV1QWNqdVpNU2FoZ1pmYmc0djBkTlhDSWt4VFkwS1VQc1AyelExdjJrWUlIclBGX0tJTW5QbWtqVzU3SW1vUHllVExFa2RVSGZGbWpNUkFWanQwdzR1QUF5VU1NMmUwR09jM25lUU9RVXZ6VmJhMG5LZmxhVzdCQ1Z2MTN3MFpaOTZCeEZNZHBHWjVTZHlRZnRsazdWeFlWOVo1c3Z6VXpXUFc0ZzFYRGItc3FTcHM?oc=5",
-      "source": "Click2Houston",
-      "publishedAt": "2026-12-06T14:23:40.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVVyTnhKTHAxRlhwVTNHbnVIRHU3UTQ5X2ZoSHoyd1c5bE5iMWVEVVlzM2p4UVc2ZnFSdnZtZFZjZDZCa2dqZ0NWN05QME4wZjVoTzQ2cjRObElvNmNnMW9hNjFNeEswSE9IazllUUpuVGFRTHZ3V1U2T2Fxa2dRRnJHLTRGN3BnQXZVMmxn?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-06T14:15:02.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "What the Anthropic IPO Really Means for the AI Trade - InvestorPlace",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVVNWlBqX25BN181YmUyQVROM2FDMFF6WjVtWjczaTB2cTdYcFFZTmNtOHRpQTEwTkE3NG5DQUIzWDFxOHJ5bEhpblhaZjc4aEhvYmFsZDBvckY0c2hZb1p0d1dNenpKcFJrci01TERiRGsybXVJYUUxc1R1NXU5c1Jwd3dKc1NDRUJ1d2djWTV3a0NEZ2owOUhTMWJScWFoRzVvZkN3aDNuWjNP?oc=5",
-      "source": "InvestorPlace",
-      "publishedAt": "2026-12-06T14:10:24.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Goldman Sachs sees S&P 500 earnings growth slowing to 11% in 2028 as AI risks mount - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNmdKRFNLb00wdHlQQWdnRFlETUZDd0hldGUtdnBQZkRGM24tTHFXLWlad3NtZ3FuZ2w3V2ljYXJISHRpMjZlc3I5ekwtQjBrWWEzVEY1c1otY0R5Y2VBbFJJb1JfUm84ejBZNDhVeHYxU0xQbm5JMlluSmFyT2hsRGxPOVNKQmFUeUViUkp2bWg4NGN1WHozU2Zkbzk2WU54S0pNMXlqRngySHVBd0RvU2hhdFVibTRWWUJMMTJYTVVJZTBxWThuQ3A2WU45LVhtUjVqLVdOOGlzTEx6V1E?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-06T14:04:13.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
       "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUhBVy0xVW9JTl84d3NKZGZNeFdseUQwcThaR0JOOVdzd3VleGs4eWNlYXk0aWxpTktCMk1OUzI2WTVIODQ0R1NqR1g3UU5hM3k0NjQ0ODdHaGFpWmt2WkxyenhMYWZ5eUxCWkZ4S0RSakhPUTRoVDlkSnloRzhDSkVmbWgzUTFIOXhnNlJrWVA5N2FvRDRNbWR5RWkxZjZuT0txYmxLb0JlWFBQRTYyZ0d5TnlVT2VUMC1v?oc=5",
       "source": "The Motley Fool",
@@ -1530,17 +1599,6 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZUZaZXF1ZjFNVjZpSXRDOVlNcmNDN2d2UTFULTNxa0V6U1AtWWdhUHZvaURSSVIzVjU4d1MtNTZrMGdDeVprcEM1V2V4RUdHUEptMXlacW5DX1g4QmVEQjhrQUtEN3hiYlljX2l1U3F4d1YtZFFZRWlaSW1GU3NIa0ZSa3pCWnd2NHhPRkNCbGdyTlRkSzJaTVI2d3llcE1lZVlIUDYzT0cyX3ZKZGprMGRtX2UtVGZZWEdiR19uQ0w3aEZreloycHlaN21IUQ?oc=5",
       "source": "The Guardian",
       "publishedAt": "2026-12-06T08:00:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears - Axios",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
-      "source": "Axios",
-      "publishedAt": "2026-12-06T07:08:54.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -1674,65 +1732,6 @@
       "tickers": [],
       "related": [],
       "score": 40
-    },
-    {
-      "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "kind": "news",
-      "summary": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - AP News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
-      "source": "AP News",
-      "publishedAt": "2026-12-05T23:52:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Australia to Rein In Spending in Budget Update, Chalmers Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/australia-to-rein-in-spending-in-budget-update-chalmers-says",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-05T22:36:08.000Z",
-      "kind": "news",
-      "summary": "Australian Treasurer Jim Chalmers said his upcoming budget update will include about half a dozen savings measures worth more than A$1 billion ($660 million) each, as the government faces mounting pressure to rein in spending amid stubborn inflation.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-05T21:00:00.000Z",
-      "kind": "news",
-      "summary": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of interest-rate increases by the world’s biggest central banks as policymakers crank up efforts to contain inflation.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-05T20:22:24.000Z",
-      "kind": "news",
-      "summary": "Giorgia Meloni announced a new €2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in 2027.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
     }
   ],
   "sourceErrors": [
@@ -1745,12 +1744,8 @@
       "error": "HTTP 429 for reddit search.rss"
     },
     {
-      "source": "google-news:MSFT",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=Microsoft%20AI%20data%20center%20OR%20Azure%20capacity&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "source": "google-news:OpenAI",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=OpenAI%20data%20center%20OR%20compute%20OR%20Stargate&hl=en-US&gl=US&ceid=US:en"
+      "source": "google-news:GOOGL",
+      "error": "HTTP 429 for https://news.google.com/rss/search?q=Google%20AI%20data%20center%20power&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }

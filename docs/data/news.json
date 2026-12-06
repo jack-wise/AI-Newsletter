@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:31:52.312Z",
+  "generatedAt": "2026-12-06T11:01:54.833Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -744,18 +744,32 @@
   ],
   "related": [
     {
-      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks - CNBC",
+      "title": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/CRWV/pressreleases/9160401/nvidias-massive-investment-portfolio-is-really-a-bet-on-4-companies/",
+      "source": "The Globe and Mail",
+      "publishedAt": "2026-12-06T10:56:04.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 75,
+      "summary": "Detailed price information for Coreweave Cl A (CRWV-Q) from The Globe and Mail including charting and trades."
+    },
+    {
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
       "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
       "source": "CNBC",
       "publishedAt": "2026-12-06T10:24:14.000Z",
       "kind": "news",
+      "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
       "tier": 1,
       "tickers": [],
       "related": [
         "OpenAI"
       ],
-      "score": 75,
-      "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models."
+      "score": 75
     },
     {
       "title": "OpenAI, Anthropic speed up shift to post-quantum cryptography by June 2027: Here’s why - The Indian Express",
@@ -771,6 +785,35 @@
       "score": 65
     },
     {
+      "title": "NVIDIA chips train Chinese satellite AI linked to Iranian strikes - Interesting Engineering",
+      "url": "https://interestingengineering.com/military/nvidia-chips-train-chinese-satellite",
+      "source": "Interesting Engineering",
+      "publishedAt": "2026-12-06T10:53:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55,
+      "summary": "Chinese researchers used 16 Nvidia A800 GPUs to train AI model for the Jilin-1 satellite network, which Iran used to monitor U.S. bases."
+    },
+    {
+      "title": "Nvidia's stakes in OpenAI, Anthropic, SpaceX and Intel turn its chips into an AI investment portfolio - Crypto Briefing",
+      "url": "https://cryptobriefing.com/nvidia-stakes-openai-anthropic-spacex-intel/",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-06T10:33:37.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA",
+        "OpenAI"
+      ],
+      "score": 55,
+      "summary": "Nvidia holds $80B+ stakes in OpenAI, Anthropic, SpaceX and Intel, turning its stock into an AI venture fund beyond just chip sales."
+    },
+    {
       "title": "Northeastern University and NVIDIA Announce Colosseum 2.0 AI-Native 6G Research Testbed - CASRAI",
       "url": "https://casrai.org/news/northeastern-nvidia-colosseum-2-ai-native-6g-research-testbed-2026",
       "source": "CASRAI",
@@ -783,20 +826,6 @@
       ],
       "score": 55,
       "summary": "On Dec. 1, 2026, Northeastern and NVIDIA unveiled Colosseum 2.0, a Blackwell GPU-powered 6G digital-twin testbed built to serve up to 3,000 researchers."
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm AI Testing Uncovered Weaknesses In Internet Cryptography - LinkedIn",
-      "url": "https://www.linkedin.com/pulse/openai-anthropic-confirm-ai-testing-uncovered-weaknesses-hjqqe",
-      "source": "LinkedIn",
-      "publishedAt": "2026-12-06T10:00:06.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "OpenAI"
-      ],
-      "score": 55,
-      "summary": "OpenAI and Anthropic confirmed on 5 December that researchers at the two companies independently uncovered mathematical weaknesses in some of the cryptography already used to secure the internet. The discoveries, made while testing unreleased AI models, prompted a US government warning and led both"
     },
     {
       "title": "Jason Calacanis Says America Needs Jensen Huang to Win AI Race Against China - NVIDIA (NASDAQ:NVDA) - Benzinga",
@@ -935,6 +964,19 @@
       "summary": "OpenAI and Anthropic say their researchers found cryptographic weaknesses behind the NSA warning, but NIST's post-quantum standards are unaffected."
     },
     {
+      "title": "Is Nvidia too big to fail? The tech industry isn’t waiting to find out. - The Washington Post",
+      "url": "https://www.washingtonpost.com/technology/2026/12/05/jensen-huang-return-may-accelerate-race-compete-with-nvidia/",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-05T18:00:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
+    },
+    {
       "title": "Anthropic, OpenAI to Finish Post-Quantum Migration by June 2027 - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
       "source": "Bloomberg",
@@ -1019,6 +1061,20 @@
       "score": 55
     },
     {
+      "title": "OpenAI and Anthropic Confirm AI Testing Uncovered Weaknesses In Internet Cryptography - LinkedIn",
+      "url": "https://www.linkedin.com/pulse/openai-anthropic-confirm-ai-testing-uncovered-weaknesses-hjqqe",
+      "source": "LinkedIn",
+      "publishedAt": "2026-12-06T10:00:06.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "OpenAI"
+      ],
+      "score": 45,
+      "summary": "OpenAI and Anthropic confirmed on 5 December that researchers at the two companies independently uncovered mathematical weaknesses in some of the cryptography already used to secure the internet. The discoveries, made while testing unreleased AI models, prompted a US government warning and led both"
+    },
+    {
       "title": "OpenAI and Anthropic uncover weaknesses in internet encryption - Qazinform",
       "url": "https://qazinform.com/news/openai-and-anthropic-uncover-weaknesses-in-internet-encryption-6dcff4",
       "source": "Qazinform",
@@ -1045,20 +1101,6 @@
       ],
       "score": 45,
       "summary": "The announcement comes after the companies said they had discovered weaknesses in existing systems."
-    },
-    {
-      "title": "Anthropic and OpenAI issued a joint statement: there are weaknesses in the cryptography that protects the Internet, but there is no need to worry - dev.ua",
-      "url": "https://dev.ua/en/news/anthropic-ta-openai-vyishly-zi-spilnoiu-zaiavoiu-slabki-mistsia-v-kryptohrafii-shcho-zakhyshchaie-internet-ie-ale-pereimatysia-ne-varto-1796543196",
-      "source": "dev.ua",
-      "publishedAt": "2026-12-06T07:53:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "OpenAI"
-      ],
-      "score": 45,
-      "summary": "AI companies Anthropic and OpenAI have published a joint statement that should reassure the public."
     },
     {
       "title": "Future OpenAI and Anthropic AI models Worry the Crypto Market - Cointribune",
@@ -1114,47 +1156,6 @@
         "OpenAI"
       ],
       "score": 45
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ - TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-05T20:22:40.000Z",
-      "kind": "news",
-      "tier": 2,
-      "tickers": [],
-      "related": [
-        "OpenAI"
-      ],
-      "score": 45,
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
-    },
-    {
-      "title": "Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More - Benzinga",
-      "url": "https://www.benzinga.com/markets/tech/26/12/63900638/consumer-tech-nov-30-dec-4-nvidia-ceo-admits-affair-trump-wants-ai-data-centers-bitcoin-to-pay-more-for-electricity-more",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-05T16:30:09.000Z",
-      "kind": "news",
-      "tier": 2,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 45
-    },
-    {
-      "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-05T07:25:30.000Z",
-      "kind": "news",
-      "summary": "Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced artificial intelligence chips reached China despite American export restrictions.",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 45
     }
   ],
   "general": [
@@ -1162,7 +1163,7 @@
       "title": "UK business secretary rejects calls for new law to regulate AI - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGZNT0xWU3V2Y2M1bGZ5SWJocmJGX3ZkT2ctdGNwSmFzMllOWHZzTkZ4T1MtMDRkSHN3dGJKQVJZLTdfUHA2U29leDJOaV94M2hMU1BHTWdmLWI2cVI4T19IaTd3S1UycUZmMnVka2c1ejVpMlNYR1R0ZnJMRzk2RlFWdFJVSTdoTGZnbjB5MjRldVJ3N0syV2pUUDdwWXRSaklQQkJHbHpfZUVBVmtDMF84em1uMXJ5NXBpYjg2dlVaZw?oc=5",
       "source": "The Guardian",
-      "publishedAt": "2026-12-06T10:28:00.000Z",
+      "publishedAt": "2026-12-06T10:30:00.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -1179,7 +1180,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
@@ -1191,7 +1192,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris - The Guardian",
@@ -1275,6 +1276,39 @@
       "score": 50
     },
     {
+      "title": "Legal Aid turns to AI to help clients after NC lawmakers slash budget - WRAL",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOURZUDQ2NHotc2xIbFlGaFdyc1ZMbjh4Q2NWVjZZRzlqUEpCQ2tnbjdWZmIwU1UtMXBiU2hBQ2hjeENUT0oyODhJVlpDT1hBYzhReWJ0Y05ac1ctb3J0WHJhMWg2Sk1fUmRpWkRVOXZTbGRZeVk5OUFRQUkyX3Z1MVVXcHJiQkF6VzQ3WDhvbnhXVmpqQ3Y2R3A2dE1aZ1Y2ZEh6Ulp4M1paMmFlSzJ5MzdpcUdEdGRDYkRSYUYyWnItX3Vf?oc=5",
+      "source": "WRAL",
+      "publishedAt": "2026-12-06T10:35:26.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "Letters: AI creators are too powerful | Support Sanford business | Scott’s hypocrisy - Orlando Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRXpYQlpHZl9STE5lSDZCTUQ3Q1NXbGxhdzY4cXRrNnItLUFlRUc4WUJUOGF6cGd2QnZDZlhIRmN2WG9MVEZ1MVQ1MGFSWFBMOFVWQ0FDbXZEUUFSN2t0NUloZ0JmQmxEemtiWk4zZXUwaFN5MWY4YUhIWjdyZmRGVS1xaXQyei16YTRKVnFyQ1hiRkU5VjM2TkNqVDJQa2YxS2VJMHp4cl90eWItLVA3VFo2dEliMkJualE0NVppNA?oc=5",
+      "source": "Orlando Sentinel",
+      "publishedAt": "2026-12-06T10:31:44.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "From DoorDash to the British government, hacked organizations say AI was involved - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVE0SkpxMkFzUG56N1RqZkNPa2Z4MHRlRi1BWG84RXlKbG1vSkp5ZlFBV1JwbWFaSjY0cHJ4dVBnTVNycUFmYkhrZFYzZWdqbXZrOU45ZDBVazRKR0xud1RuS1RqNURDUGU1VEhaMF9Wc0hwYmJEeHQza0N3dFNEek12Zk40T0ZvUTZmZjZqUVl1TG1kSG5QanhEQQ?oc=5",
+      "source": "NBC News",
+      "publishedAt": "2026-12-06T10:30:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
       "title": "Bucks County man admits to creating deep-fake AI child pornography - PhillyBurbs",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMHNRVTZCMi1uaml4ZmpqYzNBZXQyN2c1bjkycnpDN2dkUXVockNYYWItMnZhZ2Y3bzBEbGZhbDlQaGE4OFBLZ0I1bmt6QlUta1B1UnlnMkpMX3lNcXE2RTZoLU9vYlpqOWJocjZLNWpLcHhIU2V6S3gwOURjbEZMSlcwN3pHV0w2cldDSE9DMWhVUTB6YS1wRlNMS2lCVjE2am9CaGVTc0dmRENqQ0psTUlFVzlkcUhOTFV1bDFvcS1ETGIza25QUFJ6SXdxTEJpOUpyR0dkTmc5N2Voam9jcUJCYXNHdElsM2laT3lzbDBiMkRDZDZuc2VR?oc=5",
       "source": "PhillyBurbs",
@@ -1292,50 +1326,6 @@
       "publishedAt": "2026-12-06T10:04:00.000Z",
       "kind": "news",
       "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Musk: Colossus 2 data center to double power in 30 days - Breakingthenews.net",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNTIxZjd4dFg4VUlKR2dIZjg4OE9HbkdocmtxdEVtSFF4R3dLMHVJSlRyQXY3YUNDMXJWck5rT2xwUEoyS0o1bVZmcFYyS2pyZ3RXNzlJSDR6bmdoTU00ZWZDSnBxbDhoSEMzMUNSZVFhdHN5OEQ2b05Hb3NYT0c0WGFEUU5mWjNUMFhOUE0wNE4zR1NsenNLVVlzOG1JbXV3Q1E?oc=5",
-      "source": "Breakingthenews.net",
-      "publishedAt": "2026-12-06T10:01:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Shut out of AI development, Britain fears being a spectator to a race that could end humanity - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMk9oUWhxWkt2ZG1jVWt5Y3hIeDlXVWFQaFdobkdrMzNIZ1hSU2NQcXRvdWNBYW5NRWRiWHVnOWNLSVFvRzRYdDlwRk03QkFuVXFoSV9TNkpzWEY2ZkpnMkNZRWNOVkZKZjBNdGx1QjNZQTZfNnpUNDBSR1VLQ2dVSkF2OVp0b2E3SktfUXNSRi1JdjM5NWlXQXZxY3hQTGVZcERZUG5oQXJFV3ZQWC1HUVQ2Vm5zRFRD?oc=5",
-      "source": "NBC News",
-      "publishedAt": "2026-12-06T10:00:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Why Anthropic Is a Must-Own Stock - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uVlZEUlJLd1d2MVA1cUIwcDhvanVGSkZVYk0wY0hTSktaSHcteGhTcjBtaXdGRUhWZDN4Rk9ZVFRJNld0dlFuTGpWYlRIeV8xejJDMjduTFRxY21aNTUxZ0xkdnJPX2ZXeGlicw?oc=5",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-06T09:50:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Industrials Sector Observer: How to Play the AI Data-Center Buildout Theme - Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWtoci1GZHZFdzFrS29EVmM4b3BJUWktUW8zTVgtRk1MZUtvbkNEQ0JlR2NzM2JDMUl1dldFcmNFMzNxVk05MUZFQUpUVGVieFFDcEpEV3M1Y2xvVEhUdlIzUU1vZGJhaU5tblY4Mkk1RFkzclpEcHpKU25IZjNDMVduTHFvcy1XVkU2OW5fWG82N2I1S081RTFn?oc=5",
-      "source": "Morningstar",
-      "publishedAt": "2026-12-06T06:07:41.000Z",
-      "kind": "news",
-      "tier": 2,
       "tickers": [],
       "related": [],
       "score": 40
@@ -1560,17 +1550,6 @@
       "score": 40
     },
     {
-      "title": "Data Center Opponents Won’t Be Thwarted by New US Permitting Law - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQjhMVV9zT280dnVHZXZYaG5FSGN2ZTktRFVUdHVTWkVvTmQwWEw0VElrOHdWUjJUd2s4TFduSFIwYnZvUVlpYTdtekJQOEZ0UGVtSlJvU0lxaEJQZWxCdVZWMUpmc1hDb1VNakRzZ1UyZWgzWms0bUttR0F1M0FOTzlMMlM1aDNWbV9LcnBXTXVjQWVSbkdkOFFDY1F0VkdzSkdZekRhLWFjU0NEblNEN0tnUQ?oc=5",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-05T16:31:24.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
       "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
       "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
       "source": "Bloomberg",
@@ -1736,6 +1715,30 @@
       "tickers": [],
       "related": [],
       "score": 40
+    },
+    {
+      "title": "AI notetakers are spreading at work. The legal risks are growing",
+      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-05T14:00:01.000Z",
+      "kind": "news",
+      "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "Trump Puts Chips at Center of National Security",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-puts-chips-at-center-of-national-security-video",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-05T13:55:16.000Z",
+      "kind": "news",
+      "summary": "Joining Bloomberg This Weekend are host David Gura, on site at The Reagan National Defense Forum, and Bloomberg News White House correspondent Jeff Mason to discuss President Donald Trump’s emphasis on semiconductor chips as a national security priority, amid mounting congressional scrutiny of Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick. They join hosts Christina Ruffini and Tim Stenovec to examine Trump’s selection of Mike Waltz as White House press secreta",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 40
     }
   ],
   "sourceErrors": [
@@ -1746,6 +1749,14 @@
     {
       "source": "reddit-x",
       "error": "HTTP 429 for reddit search.rss"
+    },
+    {
+      "source": "google-news:general",
+      "error": "HTTP 429 for https://news.google.com/rss/search?q=AI%20data%20center%20power&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "source": "google-news:general",
+      "error": "HTTP 429 for https://news.google.com/rss/search?q=AI%20infrastructure%20investment&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }

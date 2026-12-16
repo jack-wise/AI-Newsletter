@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:02:13.931Z",
+  "generatedAt": "2026-12-16T03:32:12.749Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -435,6 +435,20 @@
       "score": 35
     },
     {
+      "title": "Fermi Inc. slumps 12% as five-day rally cools",
+      "url": "https://seekingalpha.com/news/4679617-fermi-inc-slumps-12-percent-as-five-day-rally-cools",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-04T08:24:00.000Z",
+      "kind": "news",
+      "summary": "Fermi Inc. shares fall 12% to $2.355 after a nearly 33% five-day rally, leaving the stock about 86% below its 52-week high.",
+      "tier": 2,
+      "tickers": [
+        "FRMI"
+      ],
+      "related": [],
+      "score": 35
+    },
+    {
       "title": "FRMI Dec 2026 1.000 put (FRMI261211P00001000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
       "url": "https://ca.finance.yahoo.com/quote/FRMI261211P00001000/chart/",
       "source": "Yahoo! Finance Canada",
@@ -479,20 +493,6 @@
       "source": "Yahoo! Finance Canada",
       "publishedAt": "2026-12-11T17:42:31.000Z",
       "kind": "news",
-      "tier": 3,
-      "tickers": [
-        "FRMI"
-      ],
-      "related": [],
-      "score": 25
-    },
-    {
-      "title": "Fermi Inc. (FRMI)",
-      "url": "https://finance.yahoo.com/quote/FRMI/press-releases/",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-11T13:00:00.000Z",
-      "kind": "news",
-      "summary": "The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...",
       "tier": 3,
       "tickers": [
         "FRMI"
@@ -701,11 +701,11 @@
     },
     {
       "title": "Why Is Wall Street Suddenly Watching Fermi (FRMI)?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-suddenly-watching-083555727.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-suddenly-watching-083555727.html",
       "source": "Yahoo Finance",
-      "publishedAt": "2026-12-03T08:35:55.000Z",
+      "publishedAt": "2026-12-03T00:36:00.000Z",
       "kind": "news",
-      "summary": "Fermi Inc. (NASDAQ:FRMI) is one of the 10 Stocks Making Big Moves Amid a Dull Market. Fermi grew its share price by 9.57 percent on Wednesday to finish at $2.52 apiece, as speculation mounted that Amazon could be the undisclosed hyperscaler behind its plan to develop a new 600 MW power capacity at its Project […]",
+      "summary": "Fermi Inc. (NASDAQ:FRMI) is one of the 10 Stocks Making Big Moves Amid a Dull Market. Fermi grew its share price by 9.57 percent on Wednesday to finish at $2.52 apiece, as speculation mounted that ...",
       "tier": 3,
       "tickers": [
         "FRMI"
@@ -715,6 +715,32 @@
     }
   ],
   "related": [
+    {
+      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
+      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "source": "Reuters",
+      "publishedAt": "2026-12-16T03:13:54.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 75
+    },
+    {
+      "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-16T03:09:34.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 75
+    },
     {
       "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
       "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
@@ -728,32 +754,6 @@
         "NVDA"
       ],
       "score": 75
-    },
-    {
-      "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips - WSJ",
-      "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
-      "source": "WSJ",
-      "publishedAt": "2026-12-16T02:50:08.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 75
-    },
-    {
-      "title": "When Google’s AI Told a Teen to Cut Off Her Parents - WSJ",
-      "url": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
-      "source": "WSJ",
-      "publishedAt": "2026-12-16T01:20:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "GOOGL"
-      ],
-      "score": 65
     },
     {
       "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns - The New York Times",
@@ -824,18 +824,45 @@
       "summary": "Nvidia suspends China shipments of export-compliant AI chips as scrutiny intensifies and Chinese tech companies are uncertain of supply."
     },
     {
-      "title": "Google launches Gemini AI agent to compete with Meta, OpenAI - The Seattle Times",
-      "url": "https://www.seattletimes.com/business/google-launches-gemini-ai-agent-to-compete-with-meta-openai/",
-      "source": "The Seattle Times",
-      "publishedAt": "2026-12-15T21:20:34.000Z",
+      "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports - Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/",
+      "source": "Reuters",
+      "publishedAt": "2026-12-15T22:05:49.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [
-        "OpenAI",
-        "GOOGL"
+        "NVDA"
       ],
       "score": 65
+    },
+    {
+      "title": "Oracle OpenAI Data Centers Worth $180bn Face Permit Delays - Construction Review",
+      "url": "https://constructionreviewonline.com/oracle-openai-data-centers-worth-180bn-face-permit-delays/",
+      "source": "Construction Review",
+      "publishedAt": "2026-12-16T03:30:36.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "OpenAI"
+      ],
+      "score": 55,
+      "summary": "Oracle OpenAI data centers in New Mexico and Wisconsin have no delivery dates, as power, pipeline, and permit hurdles hold back two giant builds."
+    },
+    {
+      "title": "Eastland County commissioners approve OpenAI data center tax break after Dec. 14 meeting - KTXS",
+      "url": "https://ktxs.com/newsletter-daily/eastland-county-commissioners-approve-openai-data-center-tax-break-after-dec-14-meeting",
+      "source": "KTXS",
+      "publishedAt": "2026-12-16T03:18:59.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "OpenAI"
+      ],
+      "score": 55,
+      "summary": "Eastland County commissioners unanimously approved a tax abatement and reinvestment zone for proposed OpenAI data centers after a public meeting Dec. 14 where residents raised concerns about the project’s potential"
     },
     {
       "title": "Microsoft Azure outage hits over 30 regions due to RDAgent failure - TechGig",
@@ -879,18 +906,18 @@
       "score": 55
     },
     {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model - TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-15T21:34:10.000Z",
+      "title": "Google launches Gemini AI agent to compete with Meta, OpenAI - The Seattle Times",
+      "url": "https://www.seattletimes.com/business/google-launches-gemini-ai-agent-to-compete-with-meta-openai/",
+      "source": "The Seattle Times",
+      "publishedAt": "2026-12-15T21:20:34.000Z",
       "kind": "news",
-      "tier": 2,
+      "tier": 1,
       "tickers": [],
       "related": [
-        "NVDA"
+        "OpenAI",
+        "GOOGL"
       ],
-      "score": 55,
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+      "score": 55
     },
     {
       "title": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing - Business Insider",
@@ -1027,19 +1054,6 @@
       "score": 55
     },
     {
-      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
-      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-15T13:57:29.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55
-    },
-    {
       "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
       "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
       "source": "CNBC",
@@ -1094,10 +1108,10 @@
       "score": 55
     },
     {
-      "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports - Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-2026-12-15/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-15T05:49:44.000Z",
+      "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips - WSJ",
+      "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
+      "source": "WSJ",
+      "publishedAt": "2026-12-15T08:03:00.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -1105,23 +1119,55 @@
         "NVDA"
       ],
       "score": 55
-    },
-    {
-      "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters - CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-15T05:26:24.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55,
-      "summary": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, two people familiar with the matter said."
     }
   ],
   "general": [
+    {
+      "title": "To boost AI capacity, Pentagon requests $50 billion for computing power - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNThyLXN3WndhZDMwX3NVLTBKaUhreGpvNDYwWUpiQ3pLX2o1V2w0R01OclFueVI0akVFNFQzR19wY3Foa294YmRmUnp6MkxiMk5wb0ZGMEZKREcwYVUwekdXYktSMHdBQzlIbk9fNzFwckdSMm5GUERpTDdWWEsxQXZxR0NGc1NuYkRNTzF3SXh4WlF0d1F0WGQ1WnQtM28xVXdnU3U1aU9udHJ0bnBxUm42Ti1IaTA0aElPb1FEYXE?oc=5",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-16T03:28:59.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T03:22:41.000Z",
+      "kind": "news",
+      "summary": "Copper rebounded from a one-year low as investors weighed supply disruptions to China, while concerns lingered over artificial intelligence spending and Federal Reserve tightening.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Solar Group GCL Shares Tumble on Probe by Chinese Regulator",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/solar-group-gcl-shares-tumble-on-probe-by-chinese-regulator",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T03:08:27.000Z",
+      "kind": "news",
+      "summary": "The shares of subsidiaries of GCL Group plunged on Wednesday, after the energy company said the firm and its chairman Zhu Gongshan were under investigation by China’s securities regulator.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Trump, Xi and Europeans differ over global AI rules - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-16T03:05:47.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
     {
       "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - AP News",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
@@ -1157,12 +1203,12 @@
       "score": 60
     },
     {
-      "title": "Billionaire Villar’s Vista Land Pays Bond, Dodges Major Default",
+      "title": "Billionaire Villar’s Vista Land Pays Bond, Dodges Default",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/billionaire-villar-s-vista-land-pays-bond-dodges-major-default",
       "source": "Bloomberg",
       "publishedAt": "2026-12-16T02:32:56.000Z",
       "kind": "news",
-      "summary": "Vista Land & Lifescapes Inc., the Philippine property developer controlled by billionaire Manuel Villar, has averted a potential default after repaying a bond due Dec. 7, although concerns linger over its ability to service a much larger debt burden.",
+      "summary": "Vista Land & Lifescapes Inc., a major Philippine property developer controlled by billionaire Manuel Villar, has averted a default by making a last-minute payment on a bond, although concerns linger over its ability to service a much larger debt burden.",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1178,7 +1224,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
@@ -1190,7 +1236,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Stonepeak's Naghdy on Asia's AI Infrastructure Build-Out",
@@ -1202,18 +1248,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
-    },
-    {
-      "title": "To boost AI capacity, Pentagon requests $50 billion for computing power - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNThyLXN3WndhZDMwX3NVLTBKaUhreGpvNDYwWUpiQ3pLX2o1V2w0R01OclFueVI0akVFNFQzR19wY3Foa294YmRmUnp6MkxiMk5wb0ZGMEZKREcwYVUwekdXYktSMHdBQzlIbk9fNzFwckdSMm5GUERpTDdWWEsxQXZxR0NGc1NuYkRNTzF3SXh4WlF0d1F0WGQ1WnQtM28xVXdnU3U1aU9udHJ0bnBxUm42Ti1IaTA0aElPb1FEYXE?oc=5",
-      "source": "The Washington Post",
-      "publishedAt": "2026-12-16T02:11:04.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Bill Gates says Stanford economists ‘lack awareness’ about AI, tells them to never write … - The Times of India",
@@ -1224,7 +1259,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Asian Coal Hits Three-Year High as China Cold Snap Boosts Demand",
@@ -1236,7 +1271,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "China Telecom-Backed DITO Misses Debt Interest Payment",
@@ -1534,35 +1569,11 @@
       "score": 50
     },
     {
-      "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-15T23:30:11.000Z",
-      "kind": "news",
-      "summary": "For the first time in about two years, the bond market’s favorite recession indicator is close to flashing a warning sign — except this time, it’s not really scaring anybody.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
       "title": "Why AI Data Centers Are Building Their Own Power Plants Next to the Gas Wells - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeEg4NzhwWkhuZGI5NFVIZUU5UVNsVFZSYzh6dy1XbmlJUXY0VlNjS0R2NktqQlFtdC1mYlBFd29fTkF0MUF1UjJJYThud21sT3hQV3hqVDRFVGlSLU5EQnhSUF9tTVFxYV9OWFk4QTRnQTBSZ0psNFU4emFpNVlNMHliYjBzazRQT2czOHJjVFQtMm9ZUFlDMnNiaXhVakgxOTh2UnpEVnBaVGNsaGZRZTJUdG9MQkVMQVBMMQ?oc=5",
       "source": "The Motley Fool",
       "publishedAt": "2026-12-15T23:30:02.000Z",
       "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Trump Predicts ‘Very Positive’ Change for Cuba in Next Two Years",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/trump-predicts-very-positive-change-for-cuba-in-next-two-years",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-15T23:25:31.000Z",
-      "kind": "news",
-      "summary": "President Donald Trump predicted “very positive” changes for Cuba in the next two years, after previously floating the possibility of a US military intervention to remove the nation’s Communist regime.",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1596,17 +1607,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1FjaDNvOTVzMzRTdXVINnVYTTcwNm9hR1FwMkFqN1AtdlhfYVk4UFJjTXlLSG9BU0ExTUpDU0JxX3B1VHlwXzg1OHB2SS11VkcwZHloWTJvbnJlTnltUVpXeE5zWDhoOEhQMC13eDIwb0lZcnBrNTBQWVRCM1JVVG1la3JLWGdoTkpybmM3M2ZaMk5zWXU0OVlUT1E1UTM1Q1JRTllCb0RMYzBsNTIxZUJ3?oc=5",
       "source": "Bloomberg",
       "publishedAt": "2026-12-15T23:15:35.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Trump, Xi and Europeans differ over global AI rules - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-15T23:10:50.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -1717,10 +1717,6 @@
     {
       "source": "reddit-x",
       "error": "HTTP 429 for reddit search.rss"
-    },
-    {
-      "source": "google-news:SMNEY",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=Siemens%20Energy%20turbines%20AI%20data%20center&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }

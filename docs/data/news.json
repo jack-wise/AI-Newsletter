@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:32:59.404Z",
+  "generatedAt": "2026-12-16T17:02:21.430Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -678,10 +678,52 @@
   ],
   "related": [
     {
+      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California - CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-16T16:55:36.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 75,
+      "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal."
+    },
+    {
+      "title": "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T16:49:54.000Z",
+      "kind": "news",
+      "summary": "Alphabet Inc.’s Google said Wednesday it will allow parents and schools to opt out of using artificial intelligence tools as part of a settlement with the Federal Trade Commission, the primary US privacy regulator.",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "GOOGL"
+      ],
+      "score": 75
+    },
+    {
+      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-16T16:39:42.000Z",
+      "kind": "news",
+      "summary": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "GOOGL"
+      ],
+      "score": 75
+    },
+    {
       "title": "Inside the Commerce Dept. as it fast-tracked Nvidia while delaying others - The Washington Post",
       "url": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/",
       "source": "The Washington Post",
-      "publishedAt": "2026-12-16T16:18:52.000Z",
+      "publishedAt": "2026-12-16T16:35:11.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -732,18 +774,19 @@
       "score": 75
     },
     {
-      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T16:00:01.000Z",
+      "title": "Lutnick's Senate testimony to reportedly focus on his AI oversight, Nvidia chip controls (OPENAI) - Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4683452-lutnicks-senate-testimony-to-reportedly-focus-on-his-ai-oversight-nvidia-chip-controls",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-16T16:51:58.000Z",
       "kind": "news",
-      "summary": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
-      "tier": 1,
+      "tier": 2,
       "tickers": [],
       "related": [
-        "GOOGL"
+        "NVDA",
+        "OpenAI"
       ],
-      "score": 75
+      "score": 65,
+      "summary": "Lutnick faces a Senate hearing on Nvidia chip sales to China; The Information says his AI concerns delayed OpenAI"
     },
     {
       "title": "$200M Nvidia Chip Heist Busted in California Cargo Sting - The Tech Buzz",
@@ -793,19 +836,6 @@
       "publishedAt": "2026-12-16T15:01:04.000Z",
       "kind": "news",
       "summary": "“Jensen is not worth half Nvidia,” says Pierre Ferragu, managing director at New Street Research. “What’s priced into the stock price goes far, far beyond the risk of Jensen moving on,” Ferragu says on “Bloomberg Surveillance.” (Source: Bloomberg)",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 65
-    },
-    {
-      "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-16T14:45:00.000Z",
-      "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [
@@ -873,7 +903,7 @@
       "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
       "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
       "source": "Axios",
-      "publishedAt": "2026-12-16T13:31:19.000Z",
+      "publishedAt": "2026-12-16T12:59:48.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -913,7 +943,7 @@
       "title": "EU Court Annuls Decision to Probe Nvidia’s Run:ai Takeover - WSJ",
       "url": "https://www.wsj.com/world/europe/eu-court-annuls-decision-to-probe-nvidias-run-ai-takeover-78405205",
       "source": "WSJ",
-      "publishedAt": "2026-12-16T12:28:00.000Z",
+      "publishedAt": "2026-12-16T12:30:57.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -923,17 +953,71 @@
       "score": 65
     },
     {
-      "title": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans | The 10-Point for Dec. 16 - WSJ",
-      "url": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6",
-      "source": "WSJ",
-      "publishedAt": "2026-12-16T10:50:00.000Z",
+      "title": "Nvidia wins EU fight over AI startup, but regulators see a larger victory - Courthouse News",
+      "url": "https://www.courthousenews.com/nvidia-wins-eu-fight-over-ai-startup-but-regulators-see-a-larger-victory/",
+      "source": "Courthouse News",
+      "publishedAt": "2026-12-16T17:02:04.000Z",
       "kind": "news",
-      "tier": 1,
+      "tier": 3,
       "tickers": [],
       "related": [
         "NVDA"
       ],
-      "score": 65
+      "score": 55,
+      "summary": "Europe’s competition watchdogs can still scrutinize buyouts of small companies that don"
+    },
+    {
+      "title": "Police Recover $200M Stolen Nvidia Chips From Truck - Manufacturing.net",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTGZuN29TbW55M2dIU3NoOUFuQnE3dXg0blNGN1VmUDExcnFYeFNIY2gzQnlyMDMxclBJaTNFVEpEYnR4Y3poNndpUmdFUWhYUlNoUjF3Q2xpZFRnNkhKZ3k0MkUxOElLOWpWdExROG03ZjFEQ0xRT2tITU9XTkRBWTlMSVd5cTNNS1l5UnlXa1Bwc0J1Mk0zVjhUa1JzTUdXUTI0Wm13Z0lnMTEzTlFxaTMtVVcwOEphMFE?oc=5",
+      "source": "Manufacturing.net",
+      "publishedAt": "2026-12-16T16:54:14.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
+    },
+    {
+      "title": "Michael Burry switches Nvidia bearish bets for calls as AI rebound hedge - Proactive financial news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdXVCblNEbFkzWkdEdHhJVllYQ2RtbmtwQm5RQ3U2NENTNjczZWcyaHdGdEdXNGxuWlB1bDJYbHVQbnpVZUpSb1loRDU3ZTZadWRaZUtlYmI5RDBUQkJ6WFduWWpMdkFzUTFJbEdpNWtxeFBkMzMyZ1RnSzlWRDFNMUtlYTA3Z1ZObS0yRXg4RFlYbTBpMGFqU2NudjdfNlNUaGJCRUYyTEFMZVhOVUxLVWlZOUhFbm80TjJiUEFFTGxfbFNmR0RYcmRfcFV4NFhjV1h1eE5hRDh6bm8?oc=5",
+      "source": "Proactive financial news",
+      "publishedAt": "2026-12-16T16:50:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
+    },
+    {
+      "title": "OpenAI’s First In-House AI Chip Champs Nvidia’s Vera Rubin - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbVFCeE5Cc0NFMzQ0U0lqOC1tUk00aGFVLXl0M0lOS25UNmZGbWgxSTNpYmJqYmlpSHVfNlRrVDRHeGUxSE41TXE4SF9kWnRRc0xqVk50ZE4xZTVEaHZ5OHFPTGY1S3ZHWUFOcWozbzl1X2JLLUNDdlI1WXdXRzJTOXNyazRuME1QRkJscmRYaEFleEV1?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-16T16:25:25.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA",
+        "OpenAI"
+      ],
+      "score": 55
+    },
+    {
+      "title": "Nvidia Stock Is Down 43% Since The Fed’s First Hike. Tech Spending Survived The Last Six - Trefis",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNajhTTll1MFRGMC1RaEhrdUtGSDVHNG5QY0NaU1phQkIzYndyZDAwdXY2R2dRT25uaUpaMlBIa29ZZ1ZEWV91WVJtZkMxZFlwMTVoTjVFUURMaDRGT2J0SFBUdVF1X0liVUFLSWJVV2VZWVBaMVFRMGlEZGtNeTl2LXlzSkNxdGlFV3RmUm82aEhEbFM5cnBzSXlmaWxRUGZPSVV4OTllZEtNQkFYaVA4RlN4eFlXYlRmUWtQeHlqWkE1VXVxMGxfT3R4YWlFaV95anJobDBwSnJtOWdqdFRUdA?oc=5",
+      "source": "Trefis",
+      "publishedAt": "2026-12-16T16:10:22.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
     },
     {
       "title": "Michigan Sues Meta, OpenAI Signs 3 Resellers: DesignRush AI Roundup - DesignRush",
@@ -945,99 +1029,6 @@
       "tickers": [],
       "related": [
         "OpenAI"
-      ],
-      "score": 55
-    },
-    {
-      "title": "As California lawmakers tighten AI rules, OpenAI tries to improve state defenses - Sacramento Bee",
-      "url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318574041.html",
-      "source": "Sacramento Bee",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "OpenAI"
-      ],
-      "score": 55
-    },
-    {
-      "title": "Police pursuing a fleeing tractor-trailer discover an estimated $200 million in stolen Nvidia chips - PBS",
-      "url": "https://www.pbs.org/newshour/nation/police-pursuing-a-fleeing-tractor-trailer-discover-an-estimated-200-million-in-stolen-nvidia-chips",
-      "source": "PBS",
-      "publishedAt": "2026-12-16T15:56:41.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55,
-      "summary": "Officers in Ontario, California, pulled over the truck on a freeway a week ago, according to police in Fontana. A cargo theft task force later found a second stolen trailer in Palmdale and has made two arrests so far."
-    },
-    {
-      "title": "Nvidia to halt China AI chip shipments? - Air Cargo Week",
-      "url": "https://aircargoweek.com/nvidia-to-halt-china-ai-chip-shipments/",
-      "source": "Air Cargo Week",
-      "publishedAt": "2026-12-16T15:53:27.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55
-    },
-    {
-      "title": "Nvidia Stock Faces Latest Ugly CEO Revelations - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVB6WmZTQVIwamhtNWppMnRpNWgyd25MbzdUMm91a0JiblY2WHJUc0VCdGQ5NXRIY0J2NTloYjlwR0pqTXlfdGhVbzBtd083YzF2QmtzM1JFem1UdS0wY2c0WWRVdU1Jc3dRc1l2ZnJlNEtyOWtpSS03RVNlN003c2F6VkphUEl2SGQ5WWExY3hXRWM?oc=5",
-      "source": "Investor's Business Daily",
-      "publishedAt": "2026-12-16T15:52:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55
-    },
-    {
-      "title": "Stolen Nvidia Chips Worth $200 Million Recovered From California Truck—Here’s What We Know - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdFZWNm1NemRicjBwd1pmSzhJaE40RnBZOGtwNjBXcDdza1hPQWt3S0NaNVkyRk9RSjVCNGw0Wll1Y0J5VGw1MUhZbHliaUpqVEJWMkdvbG51dDZBT184LTRXdlhmYThtMXZhLTNWdzJZcHVWYUpqcHQ2dU5DLUVwZl82alp5b3hVdl9YUk10NXljZXMxMF92WG1yMWR0Q2Fxal9ySlNRYTZtbjdncFpqSU53RWRjTDh5dUhmakNqSUItbThodTZEYWJKaHh4MW8xUjNlbG1qNjU?oc=5",
-      "source": "Forbes",
-      "publishedAt": "2026-12-16T15:50:21.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55
-    },
-    {
-      "title": "Exclusive-OpenAI faces resistance from banks in bid for additional credit, sources say - WKZO",
-      "url": "https://wkzo.com/2026/12/16/openai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say/",
-      "source": "WKZO",
-      "publishedAt": "2026-12-16T15:44:50.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "OpenAI"
-      ],
-      "score": 55,
-      "summary": "By Echo Wang and Milana Vinn NEW YORK, Dec 16 (Reuters) - OpenAI is facing resistance from some banks as it seeks additional credit ahead of a planned initial public offering, two people familiar with the matter said. OpenAI has approached banks in rec..."
-    },
-    {
-      "title": "Rapid7 Collaborates With NVIDIA to Bring AI Security Testing Capability to Metasploit - VMblog",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0RaZGYzLVRKcHFoLUVRbnhWLTZYVng4c1BNZlJaSHFXaHpxLWtiY256anc1cmhhMVRKcHhMQldyZ3hxdWs0dmw4NTR0LURGMmlrczRKd05IMTdWWTRoU0JPUXZrQzAzdnk4SUI2VGxQNWpQSmJjZGJhTXdnOU9QUUVyeDA2a2tHellsYTdYYTVsTHYyRlNHYWhUU0FNVVF6ZzE4QTdITFNoalZVRzZJ?oc=5",
-      "source": "VMblog",
-      "publishedAt": "2026-12-16T15:33:56.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
       ],
       "score": 55
     },
@@ -1054,6 +1045,19 @@
       ],
       "score": 55,
       "summary": "Dan Niles says he sold his entire Nvidia stake, warning AI spending could slow as OpenAI and Anthropic revenue growth falls from 75% to 47%."
+    },
+    {
+      "title": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans | The 10-Point for Dec. 16 - WSJ",
+      "url": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6",
+      "source": "WSJ",
+      "publishedAt": "2026-12-16T10:50:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
     },
     {
       "title": "EU has right to vet small deals but was too late in Nvidia case, court says - Reuters",
@@ -1084,12 +1088,82 @@
   ],
   "general": [
     {
+      "title": "A typical AI query uses about 0.3 watt-hours, but data center growth strains power and water - The Cool Down",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qSV93VjNROXQxRFgxYXFaYWkwN205NVY3c3NWZ1Q5WWxnTkZMQUZBNzhTVWgwWGlOUTZEc3JrM3M2cE5Cd0tIUWkyWWtGNW1GR3AxNzQwc2pUZWk4eE1SeGgtT2pOY0piVXZOWnhkX05RQ1RmSDZ1cnVfcW8zdw?oc=5",
+      "source": "The Cool Down",
+      "publishedAt": "2026-12-16T16:57:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "U.S. States Seek to Force Anthropic and Others to Cede Safety Oversight to Independent Evaluators - The Information",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQW5XRFNHZndsVFcwUEpZNElSOHhpNVVpOEV2T1F1cm85cGFVRkN1Ni16cENsNUM5VnFHV0dnUG1KaDBsRFlfWEtDQ2NfYUEyUnRtMzJTc3NhZ3lYWVh2MTljREFlb245X1N2WHdfZHpjMktkWXlyWWRYUDRfVDh2MDR4OFkydWJjc3MwX1ZMS3VaV1c0VDg2RUw2djRWZ21oMjBTZ1AzTmZTcndNbzUwaVNqNXUzbGcwbEV0MUtYT3ptLVJDdE1Xbw?oc=5",
+      "source": "The Information",
+      "publishedAt": "2026-12-16T16:55:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Raizen Launches $1.7 Billion Local Bond Sale in Debt Overhaul",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/raizen-launches-1-7-billion-local-bond-sale-in-debt-overhaul",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T16:53:38.000Z",
+      "kind": "news",
+      "summary": "Raizen SA is offering as much as 10 billion reais ($1.7 billion) in local bonds as the Brazilian sugar and fuels giant moves ahead with its out-of-court debt restructuring.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "1-2 Hikes Not Enough to Stop 'Steamroller of an Economy,' Says Win Thin",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/one-to-two-hikes-not-enough-says-win-thin-video",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T16:46:20.000Z",
+      "kind": "news",
+      "summary": "Fed officials voted unanimously to raise interest rates by a quarter percentage point last week in the second such move this year as they try to dent inflation that’s been above their 2% target for nearly six years. Win Thin, Chief Economist at the Bank of Nassau, discusses the US economy and his outlook for the Fed as they continue their inflation fight. (Source: Bloomberg)",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T16:44:53.000Z",
+      "kind": "news",
+      "summary": "OPEC’s top official said the group is “absolutely not” expecting a global oil surplus despite widespread forecasts that markets will be oversupplied.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
       "title": "Apple announces $8.5 billion deal with Micron for memory",
       "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
       "source": "CNBC",
-      "publishedAt": "2026-12-16T16:29:41.000Z",
+      "publishedAt": "2026-12-16T16:42:26.000Z",
       "kind": "news",
       "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Businessweek In January: The Year Ahead",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/businessweek-in-january-the-year-ahead",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T16:41:51.000Z",
+      "kind": "news",
+      "summary": "What’s next for Nvidia CEO Jensen Huang? The tech giant was on top of the world before revelations of an affair with an alleged Chinese spy rocked the company. In Businessweek’s The Year Ahead issue, reporters dive into the future of Nvidia and Huang, and what comes next for artificial intelligence. Brad Stone has more (Source: Bloomberg)",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1102,6 +1176,29 @@
       "publishedAt": "2026-12-16T16:20:39.000Z",
       "kind": "news",
       "summary": "US prosecutors have alerted Guggenheim Partners and insurance companies controlled by sports mogul Mark Walter that they’re no longer facing investigations after months probing failures to disclose billions of dollars of affiliated loans. Alex Rajbhandari reports on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Italy's Seco sees AI boom driving revenue up 39% in 2027 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcm5HRWhxeGY3bmNPNEhjc0hZOWxpNzcyX0h4TURHMVV1N3UxaWIzLVpUOTVUS2w2S1MyQllfdnNfUk5NQjdhTHV5d2xId3dQVkZLRU4wUGhoX3dvUjVtZ2VvLVhrNWc3Nm1yTUpBYWVzQlpiTTNmbmdQMDhLSmQwaXZrWmpjQ3ViMHNQVHV3Y0R2WElQazVhM3JZcXY3dmsyd0ZqMHFoVTN3dHNHOXNPbmU0MzA?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-16T16:18:31.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Altria, Japan Tobacco Sweeten Imperial Bid to £28.5 Billion",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/altria-japan-tobacco-offer-28-5-billion-for-imperial-brands",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T16:17:50.000Z",
+      "kind": "news",
+      "summary": "Altria Group Inc. and Japan Tobacco Inc. have submitted a sweetened offer worth £28.5 billion ($36.3 billion) for Imperial Brands Plc after the UK maker of Winston and Kool cigarettes rejected two earlier bids.",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1167,6 +1264,17 @@
       "score": 60
     },
     {
+      "title": "Drones can plan more energy-efficient urban routes using AI that maps winds in seconds - Tech Xplore",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnluWHRiYWI2VV9tZEwyMnNtUWcwVV85dldRakNwaEc4OU1sS2pVSWw1N0ZFLUJZR0dWT0pfaHE3cFhwemI4eUE2VmxtZmxBQXJrSmlBSWgzY1l0V3IzOHZEZFo2cG9zeEJHSXhjVG1zRURqT0RHeFhieERuUUxtV2p1Zw?oc=5",
+      "source": "Tech Xplore",
+      "publishedAt": "2026-12-16T16:20:06.000Z",
+      "kind": "news",
+      "tier": 2,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
       "title": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
       "source": "Bloomberg",
@@ -1176,7 +1284,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Lutnick ‘LFG’ Hearing to Amplify Calls for Tougher US Chip Curbs",
@@ -1188,7 +1296,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "France’s Economic Gloom to Persist Through Presidential Election",
@@ -1200,7 +1308,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Anthropic Engages in Creative Financing That Looks Circular - Bloomberg.com",
@@ -1211,7 +1319,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
@@ -1223,7 +1331,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations",
@@ -1235,7 +1343,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Strategist Amoroso Sees Market Pressures Persisting Into 2027",
@@ -1247,7 +1355,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "States Sue AI Developers Over ‘Increasingly Dangerous’ Models - WSJ",
@@ -1258,7 +1366,18 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
+    },
+    {
+      "title": "Senate Democrats unveil bill to tax AI data centers - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmZPNm5GRE9NRTlvV1Y3Nkd5RjNKT25HV2hPdDJFM19DUTAxSmlUR0NFTmpLWFZXeVFVaFNvcHhCQXR6XzdaemtRYmZyRkxBQ3lheVV0QVY4ZS1uaEpNdERSMjhHR3lNLXpvUEQ3YW1UdmdldkItRnpqSWZQc1pzdlhwLW1LMGPSAYwBQVVfeXFMUEZfaEFYZ0hRX1lJS1V0SmVKRVVmd1RwaXd3eWVWV3FJZzBuSEczUGlGQkRlYzJyY3FoTUZLTVZWcDVsZ2ZoTGQ0eWVUOXBldXRhWDdTcjc5cHRwamljV2kyVmsxZ0lYbEtZSWFFSW1CalQ3U3RBaC1IcFpWa2t3cVB0ZTBFaXM2eEYyaFM?oc=5",
+      "source": "The Hill",
+      "publishedAt": "2026-12-16T15:55:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
     },
     {
       "title": "S&P 500 Will Fall Short of Reclaiming Its Record High in 2027: Markets Pulse",
@@ -1268,17 +1387,6 @@
       "kind": "news",
       "summary": "The S&P 500 will gain about 9% next year, although it will fail to recapture 2026’s record high, and US Treasury yields will end 2027 nearly unchanged from current levels, according to the median estimates from the Markets Pulse survey’s year-ahead outlook.",
       "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 60
-    },
-    {
-      "title": "Drones can plan more energy-efficient urban routes using AI that maps winds in seconds - Tech Xplore",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdnluWHRiYWI2VV9tZEwyMnNtUWcwVV85dldRakNwaEc4OU1sS2pVSWw1N0ZFLUJZR0dWT0pfaHE3cFhwemI4eUE2VmxtZmxBQXJrSmlBSWgzY1l0V3IzOHZEZFo2cG9zeEJHSXhjVG1zRURqT0RHeFhieERuUUxtV2p1Zw?oc=5",
-      "source": "Tech Xplore",
-      "publishedAt": "2026-12-16T16:20:06.000Z",
-      "kind": "news",
-      "tier": 2,
       "tickers": [],
       "related": [],
       "score": 50
@@ -1484,18 +1592,6 @@
       "score": 50
     },
     {
-      "title": "Trump Woos Central Asian Leaders With Deals and G20 Prestige",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/trump-woos-central-asian-leaders-with-deals-and-g20-prestige",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-16T14:26:13.000Z",
-      "kind": "news",
-      "summary": "From prime spots in the Group of 20 family photo to a flurry of dealmaking, Central Asia and the Caucasus enjoyed unprecedented attention at the annual summit as President Donald Trump seeks to reshape US ties across the former Soviet Union.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
       "title": "Power-Ready Data Centers Could Bring AI Capacity Online Faster in 2027, HyperFRAME Research Finds - Business Wire",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZG1kUnpwcDdMODQ4ZnFKVGI3S0NGcHZNdGRSeXhUNl9iR2dvZmlSb0JOZW1Id3VqSkRsR0EwblNJLXd6T1BPLV9YVm53b2dyeWRwckxpXzJFa1p5QVdnX0FZdU5SRklFQ3BMRm01MkZvSmJ4SlpIVlJsTlJ4cndENHZlLWFmMWRsdmtvbjV2bXkxMWVGVVJIQUxIZ0xoaElJWDBzalBxb2s1ZmU4Tk9ERzlhWWRIa2xRQjVGalNwc01oRjFtZjB5eFFpTENweHNQS3NPYVhuOGY2OXl5WmlXQ1Z0MFFBMUM0?oc=5",
       "source": "Business Wire",
@@ -1574,108 +1670,16 @@
       "tickers": [],
       "related": [],
       "score": 50
-    },
-    {
-      "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5",
-      "source": "AP News",
-      "publishedAt": "2026-12-16T14:09:24.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "AI Labs’ Encryption Limits Rile Researchers Trying to Secure Web",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-labs-encryption-limits-rile-researchers-trying-to-secure-web",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-16T14:09:10.000Z",
-      "kind": "news",
-      "summary": "A group of security researchers is taking on AI giants over restrictions on encryption research, in a rift that has resurfaced old battles with the US government.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXMHU5SU5CLWpaenZHOVdDY1Z0QmVzc1h2VVp3bTlHRmFEeE5oOXNNZWk5QVRhbHI1a2N5NGNRczFZWmI4MUlaRlpYLXdGSm1qTG5FVXUxOWMyOFh2ajktczA0SGFCWUZhR1Rr?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-16T14:08:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Here’s what people are saying about AI doomsday fears, which went mainstream in 2026 - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWdiWW1OSEJzMHBWYk56Y3hkdVJQREJfc3o2dE5tZnNUc2IxYkc2cHNMNGZmRVpITldnamU2Q2NiM1MxcHc2YmU5V1NEU3BYTW03NTJicTFpQjZFaVhUTjl3WEJiYVpJUVRmeXBIaTVveTdFQVlCdXpzelV3aHRaUHA4OWFoWmd2TEE?oc=5",
-      "source": "AP News",
-      "publishedAt": "2026-12-16T14:03:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Global Remittances Buck US Migrant Curbs, War to Top $1 Trillion",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-remittances-buck-us-migrant-curbs-war-to-top-1-trillion",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "kind": "news",
-      "summary": "Increasingly stringent US immigration curbs and a war that’s disrupted Middle East economies have failed to halt global growth in remittances, according to new estimates published Wednesday.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Lutnick Avoiding ‘Responsibility for Anything,’ Says Sen. Tillis",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-avoiding-responsibility-for-anything-tillis-video",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-16T13:55:09.000Z",
-      "kind": "news",
-      "summary": "Senator Thom Tillis, a Republican from North Carolina, previews Thursday’s Senate hearing on Nvidia and what he wants to hear from Commerce Secretary Howard Lutnick. Tillis also says the “gap is widening” between Congressional Republicans and the White House on chip controls to China. He speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Europeans willing to trade AI performance for national control, report shows - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkg0TDR5aGdTcFIxamRVY2RQY3F1WUtGbjI2azJPZzJxY2dOVGJKLTQyY0dWcXNZNmY2bFcwZFM3VktzaEVxcmk0T1lqSjNvWkJGMlVsSWN5LXpNT3dpSjV1WXlaQ0F4Wk9iZkpXSG5sME05R1NGekdPT3I5U0pkSF9UXzN6aVRNMkFuX0JlbkVtdjMteW9WdG1TZl9DX0xaTUlweGF4TlZnTGR5b3hMRi1vYVphQkU?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-16T13:53:45.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T13:52:39.000Z",
-      "kind": "news",
-      "summary": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
     }
   ],
   "sourceErrors": [
     {
-      "source": "reddit:r/FRMI",
-      "error": "HTTP 404 for r/FRMI feed"
+      "source": "reddit-x",
+      "error": "HTTP 404 for reddit search.rss"
     },
     {
-      "source": "reddit-x",
-      "error": "HTTP 429 for reddit search.rss"
+      "source": "reddit:r/FRMI",
+      "error": "HTTP 429 for r/FRMI feed"
     }
   ]
 }

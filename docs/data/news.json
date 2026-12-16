@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:32:22.598Z",
+  "generatedAt": "2026-12-16T15:02:22.277Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -16,19 +16,6 @@
   ],
   "xStatus": "X via open-web discovery (oEmbed) + StockTwits — official X API off",
   "priority": [
-    {
-      "title": "FRMI Jan 2028 4.000 put (FRMI280121P00004000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-      "url": "https://ca.finance.yahoo.com/quote/FRMI280121P00004000/history/",
-      "source": "Yahoo! Finance Canada",
-      "publishedAt": "2026-12-16T08:49:44.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [
-        "FRMI"
-      ],
-      "related": [],
-      "score": 55
-    },
     {
       "title": "SEC filing: 4 — Fermi Inc.",
       "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026128511/xslF345X06/ownership.xml",
@@ -605,6 +592,20 @@
       "score": 25
     },
     {
+      "title": "Fermi Inc. Announces Executive Changes, Effective December 9, 2026",
+      "url": "https://www.marketscreener.com/news/fermi-inc-announces-executive-changes-effective-december-9-2026-ce7851d3d189f525",
+      "source": "MarketScreener",
+      "publishedAt": "2026-12-07T13:43:00.000Z",
+      "kind": "news",
+      "summary": "On December 1, 2026, the Board of Directors of Fermi Inc. (Company) appointed Carlos Aguilar as Chief Operating Officer of the company, effective as of December 9, 2026. Jacobo Ortiz Blanes, the ...",
+      "tier": 3,
+      "tickers": [
+        "FRMI"
+      ],
+      "related": [],
+      "score": 25
+    },
+    {
       "title": "Fermi America begins construction on Firebirds gas power plant",
       "url": "https://www.msn.com/en-us/news/other/fermi-america-begins-construction-on-firebirds-gas-power-plant/ar-AA2j1Z6z",
       "source": "Power Technology on MSN",
@@ -677,10 +678,38 @@
   ],
   "related": [
     {
+      "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T14:44:46.000Z",
+      "kind": "news",
+      "summary": "OpenAI said it’s been able to persuade more website owners to unblock its artificial intelligence assistant, a key development in its push to bring so-called AI agents into the mainstream.",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "OpenAI"
+      ],
+      "score": 75
+    },
+    {
+      "title": "Nvidia Promotes Healthcare Executive After Huang Affair With VP",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T14:38:14.000Z",
+      "kind": "news",
+      "summary": "Nvidia Corp. has given some of healthcare Vice President Kimberly Powell’s responsibilities to another executive on an interim basis while she’s on leave following revelations of an affair with Chief Executive Officer Jensen Huang, a person familiar with the matter said.",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 75
+    },
+    {
       "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
       "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
       "source": "CNBC",
-      "publishedAt": "2026-12-16T13:28:10.000Z",
+      "publishedAt": "2026-12-16T14:37:13.000Z",
       "kind": "news",
       "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
       "tier": 1,
@@ -688,18 +717,31 @@
       "related": [
         "OpenAI"
       ],
-      "score": 65
+      "score": 75
     },
     {
       "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’ - The New York Times",
       "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
       "source": "The New York Times",
-      "publishedAt": "2026-12-16T12:57:15.000Z",
+      "publishedAt": "2026-12-16T12:57:16.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [
         "NVDA"
+      ],
+      "score": 65
+    },
+    {
+      "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
+      "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+      "source": "Axios",
+      "publishedAt": "2026-12-16T12:56:39.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "OpenAI"
       ],
       "score": 65
     },
@@ -718,20 +760,6 @@
       "score": 65
     },
     {
-      "title": "Everyone Is Watching AI. Few Are Noticing How Cheap NVIDIA Has Become - The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/investing/markets/stocks/AVGO/pressreleases/9307737/everyone-is-watching-ai-few-are-noticing-how-cheap-nvidia-has-become/",
-      "source": "The Globe and Mail",
-      "publishedAt": "2026-12-16T12:40:26.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 65,
-      "summary": "Detailed price information for Broadcom Ltd (AVGO-Q) from The Globe and Mail including charting and trades."
-    },
-    {
       "title": "EU Court Annuls Decision to Probe Nvidia’s Run:ai Takeover - WSJ",
       "url": "https://www.wsj.com/world/europe/eu-court-annuls-decision-to-probe-nvidias-run-ai-takeover-78405205",
       "source": "WSJ",
@@ -745,52 +773,12 @@
       "score": 65
     },
     {
-      "title": "OpenAI CEO Sam Altman predicts an AI future where colds and flu 'will just be over' - The Cool Down",
-      "url": "https://www.thecooldown.com/green-tech/sam-altman-ai-cold-flu-prediction/",
-      "source": "The Cool Down",
-      "publishedAt": "2026-12-16T12:12:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "OpenAI"
-      ],
-      "score": 65,
-      "summary": "OpenAI CEO Sam Altman predicts AI could make catching a cold or flu a thing of the past, while his sweeping health, wealth and work forecasts drew backlash."
-    },
-    {
-      "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
-      "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-      "source": "Axios",
-      "publishedAt": "2026-12-16T12:01:46.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "OpenAI"
-      ],
-      "score": 65
-    },
-    {
       "title": "Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High",
       "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-pulse-with-francine-lacqua-12-16-2026-video",
       "source": "Bloomberg",
       "publishedAt": "2026-12-16T11:44:36.000Z",
       "kind": "news",
       "summary": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's guests: Bhanu Baweja, UBS Investment Bank Chief Strategist; Vanessa Holtz, Bank of America France CEO; Michael Murray, Frasers Group CEO. (Source: Bloomberg)",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 65
-    },
-    {
-      "title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal - Reuters",
-      "url": "https://www.reuters.com/world/china/how-nvidia-ceo-jensen-huang-got-entangled-china-chip-spy-scandal-2026-12-16/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-16T11:14:57.000Z",
-      "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [
@@ -851,7 +839,7 @@
       "score": 65
     },
     {
-      "title": "Nvidia has long shunned lavish holiday parties. Now it's formalizing festivities for remote workers. - Business Insider",
+      "title": "Nvidia Has Long Shunned Lavish Holiday Parties. Here's Why. - Business Insider",
       "url": "https://www.businessinsider.com/nvidia-frugality-lavish-holiday-parties-remote-workers-2026-12",
       "source": "Business Insider",
       "publishedAt": "2026-12-16T10:00:00.000Z",
@@ -865,18 +853,59 @@
       "summary": "Nvidia is helping remote workers organize holiday parties this year while sticking to its longstanding tradition of frugal festivities."
     },
     {
-      "title": "EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup - The Mighty 790 KFGO",
-      "url": "https://kfgo.com/2026/12/16/eu-court-backs-nvidia-in-fight-against-eu-antitrust-scrutiny-of-ai-startup/",
-      "source": "The Mighty 790 KFGO",
-      "publishedAt": "2026-12-16T09:04:50.000Z",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC",
+      "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+      "source": "BBC",
+      "publishedAt": "2026-12-16T14:46:00.000Z",
       "kind": "news",
-      "tier": 1,
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "OpenAI",
+        "GOOGL"
+      ],
+      "score": 55,
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+    },
+    {
+      "title": "Why are states suing OpenAI and Anthropic? Four want new frontier AI training halted - Nacionale",
+      "url": "https://www.nacionale.com/en/articles/why-are-states-suing-openai-anthropic-google-meta-halt-frontier-ai-training-lawsuit",
+      "source": "Nacionale",
+      "publishedAt": "2026-12-16T14:28:06.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "OpenAI"
+      ],
+      "score": 55
+    },
+    {
+      "title": "Naver's AI Factory Push: $9 Billion Infrastructure Backed by Brookfield Capital and Nvidia GPUs - BigGo Finance",
+      "url": "https://finance.biggo.com/news/34295980-2fef-4ebc-b221-2310cbefd926",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-16T14:25:00.000Z",
+      "kind": "news",
+      "tier": 3,
       "tickers": [],
       "related": [
         "NVDA"
       ],
-      "score": 65,
-      "summary": "BRUSSELS, Dec 16 (Reuters) - Europe's second-highest court on Wednesday ruled that the European Commission had the right to examine Nvidia's acquisition of AI startup Run:ai but said the request ​to do so had come too late. While the Luxembourg-based G..."
+      "score": 55,
+      "summary": "The division of roles in the global AI factory project being pursued by South Korea's Naver with Nvidia and Brookfield Asset Management has come into…"
+    },
+    {
+      "title": "AWS Taps STMicroelectronics for Laser Chips to Power AI Data Centres - Analytics India Magazine",
+      "url": "https://analyticsindiamag.com/ai-news/stmicroelectronics-to-supply-laser-chips-to-aws-for-ai-data-centres",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-16T14:12:07.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "AMZN"
+      ],
+      "score": 55
     },
     {
       "title": "Google Leads the World in AI Compute - Bismarck Brief",
@@ -893,61 +922,6 @@
       "summary": "The world’s most profitable company is the only company that currently controls an entire frontier AI technology stack from design to data center construction. It is Nvidia’s first major competitor."
     },
     {
-      "title": "Four US States Sue OpenAI, Anthropic, Google, Meta and SpaceX as 'Ultrahazardous' AI Developers - AI Weekly",
-      "url": "https://aiweekly.co/alerts/four-us-states-sue-openai-anthropic-google-meta-and-spacex-as-ultrahazardous-ai",
-      "source": "AI Weekly",
-      "publishedAt": "2026-12-16T14:00:13.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "OpenAI",
-        "GOOGL"
-      ],
-      "score": 55,
-      "summary": "Attorneys general from New Mexico, Rhode Island, Kentucky and New Hampshire filed a 110-page complaint in U.S. District Court for Rhode Island on December…"
-    },
-    {
-      "title": "OpenAI, Google, Anthropic among AI giants sued by four US states: Here's why attorneys are concerned - Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNnUzdFl6THBidjlUTlBQYi03S05JMTFlQnBSNVVVMmN1OXp5YVZqeVpUWnZpSUFVWl9zNldXWFVITk1zWjN2b0dTNEpVdWRfM3FRZnc0ektFbkRrSk9rQ29CMnR1VEVvSjE2TVE4WXFNU3k5ZmV4eXBmTi01QURyUG5qTjl6VzUzYkg2dlNIc2VaWG5kY00wMFJaSmNvX21NSGxGUFlzbkVZT29ZQ2l1SEVrVHJ0elg1RHhZM05SSGI3bkJYRGdCN1RLTXN0cFNvX1pyUjBOSG_SAd4BQVVfeXFMUFZzUlZDRkloSnNaNE5ac18tTHlNam1zQl9BUGRmaVVhenJwdERQdEZybkEySlRaQm9XRFlnTGVNUWNZZU9sS2hmQnFvQjdxT3l2Z1BfS0F2N0dzdU0zMk5KM19HREhqSGFDOHJBNUcyT0pQbzg0Yng4cHh6UDl3NmV3bm1DQmMweHc4MHFTbjQ2TUtRSjU4Q21KRjlEMzA0OGIzaUZTTHhrbzlIaERaT3l4TXk4MFFVWnlMRU5URGRKSEpUQ2xtWFZ1cGUzdEhESHNRejJlNWwyamkwYzdn?oc=5",
-      "source": "Firstpost",
-      "publishedAt": "2026-12-16T13:46:17.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "OpenAI",
-        "GOOGL"
-      ],
-      "score": 55
-    },
-    {
-      "title": "Nvidia Suspends Supplies of Several AI Chips to China - Caixin Global",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHBGclBtMGZMU1otbWF4NHRnRm1kUm01WDUxMUVkcUJ1V3NHOS00cTBPLVZtR28yME1pd3MxcXlqbTQ4TGNia0p2cXB5blM2TjFxU0UtWm9NNGpmc0EzMDZTWW5JQ0dPdU5udzVtZmtFQlVjMzg1YkY2b005RXFzbGtxckIwRm13SW04R0l6S0ZYNk9Kd0kyT2dzaVJGRUVfRXpMbGVRdnd4UkUx?oc=5",
-      "source": "Caixin Global",
-      "publishedAt": "2026-12-16T13:42:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55
-    },
-    {
-      "title": "EU court overturns Commission decision to review Nvidia's acquisition of Israeli AI firm - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONHNreF9pMEhHTktIM0ZSS3dqUlUyUmZHRnNnX2hyME5IUWdrZTh0RWVZMDJlUE9TczVKS1d5ZGRRNnduamNWMC1QaUJrd1lwQUFWVW83RGdseXRyeHJCRnhyRG9VYk1uZlNhWWo0Nm5zSERMNjlReGpoZ2VjVmRweGJ2WjZoa0RhLWJRbmFYUENjQVNibkZPbzJNNnlzb096RDdsV2JHUmwwT1htWnhDV2ViY2dsbEdBc3ppTjU0T2c?oc=5",
-      "source": "Anadolu Ajansı",
-      "publishedAt": "2026-12-16T13:41:31.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55
-    },
-    {
       "title": "Dan Niles exits Nvidia, warns AI boom could follow dot-com bust pattern (NVDA) - Seeking Alpha",
       "url": "https://seekingalpha.com/news/4683263-dan-niles-exits-nvidia-warns-ai-boom-could-follow-dot-com-bust-pattern",
       "source": "Seeking Alpha",
@@ -960,6 +934,21 @@
       ],
       "score": 55,
       "summary": "Dan Niles says he sold his entire Nvidia stake, warning AI spending could slow as OpenAI and Anthropic revenue growth falls from 75% to 47%."
+    },
+    {
+      "title": "OpenAI, Anthropic, Google, and others sued over knowingly developing unsafe AI: reports (ANT) - Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4683202-four-us-states-sue-openai-anthropic-google-and-others-to-halt-ai-training-report",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-16T12:19:22.000Z",
+      "kind": "news",
+      "tier": 2,
+      "tickers": [],
+      "related": [
+        "OpenAI",
+        "GOOGL"
+      ],
+      "score": 55,
+      "summary": "Four US state attorneys general sue OpenAI, Anthropic, Google and others, seeking to halt AI training until they demonstrate safe development."
     },
     {
       "title": "Nvidia Loses Half Its Value From Peak as Huang Scrutiny Deepens, Fresh Cyberattacks Hit Global Firms",
@@ -1004,19 +993,6 @@
       "summary": "Commerce Secretary Howard Lutnick will appear at a public hearing in front of the Senate Banking Committee to answer questions about his role in the Nvidi…"
     },
     {
-      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
-      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-16T03:13:54.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55
-    },
-    {
       "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China - The New York Times",
       "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
       "source": "The New York Times",
@@ -1036,19 +1012,6 @@
       "publishedAt": "2026-12-16T02:54:29.000Z",
       "kind": "news",
       "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55
-    },
-    {
-      "title": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips - WSJ",
-      "url": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d",
-      "source": "WSJ",
-      "publishedAt": "2026-12-16T02:00:00.000Z",
-      "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [
@@ -1082,16 +1045,115 @@
         "OpenAI"
       ],
       "score": 55
+    },
+    {
+      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-15T23:16:22.000Z",
+      "kind": "news",
+      "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
+    },
+    {
+      "title": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing - Business Insider",
+      "url": "https://www.businessinsider.com/openai-skydive-jony-ive-ai-device-2026-12",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-15T20:50:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "OpenAI"
+      ],
+      "score": 55,
+      "summary": "OpenAI hasn't unveiled its AI device with Jony Ive, but Skydive and other recent launches offer clues about how it might work."
+    },
+    {
+      "title": "Watch G20 Sounds Alarm on AI as Nvidia Shares Slide - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-tech-12-15-2026-video",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-15T19:14:52.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
     }
   ],
   "general": [
     {
+      "title": "Folio Photonics Raises $16M to Break AI’s Data Storage Bottleneck - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZEt4S1lKaDd1cTFwVC0tdk44bDRReHdHdG1TN2t4YkE3UnpGU3AxZThpcmJmUU9tYnVpME9RNndKc1JVT0RoeFlOWUV6c2tWVDBmVURkeDM2SlFHVzV1YlIybHEzdC1sZzVOUFY5SzN1TmVjUXlFbFp3WGtlN3N4QkFLRWdvSFc0WEtpbTdkUGIyN0RDcDRSblNBcDdhOW0tODFQU0tYZ0FJUTY2YkZGby1xNG54VEpTTG1icW91Xzk?oc=5",
+      "source": "Business Wire",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-16T14:58:27.000Z",
+      "kind": "news",
+      "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
       "title": "Apple announces $8.5 billion deal with Micron for memory",
       "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
       "source": "CNBC",
-      "publishedAt": "2026-12-16T14:31:16.000Z",
+      "publishedAt": "2026-12-16T14:53:36.000Z",
       "kind": "news",
       "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-16T14:45:46.000Z",
+      "kind": "news",
+      "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Apple (AAPL), Micron (MU) Announce $8.5 Billion Deal for 5G Modem Memory Product",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T14:36:00.000Z",
+      "kind": "news",
+      "summary": "Apple Inc. and Micron Technology Inc. said they have a $8.5 billion partnership to develop memory that can be integrated into Apple’s 5G cellular modems.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "As fellow leaders warn of AI dangers, Trump shrugs - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOblJDc1RuZlRtendwS0lqOXBhSXktXzI3V09WNzdpMEhuWVFoSTZ2bTFya3kyaGNuaURkQlA1RGlPNmFmNVhOZ0Vud2JlbmJLcjY0YXpEZWFJM1ppbVU5Yy1xLW5YQ1ZfS0JzT0hCenItcGhfOUI4MHZkVTd0UzV5OVpyUjkwMkVoSldENUlDZm9ucEl0eTBUZ0JKTQ?oc=5",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-16T14:32:42.000Z",
+      "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1110,6 +1172,40 @@
       "score": 60
     },
     {
+      "title": "Trump Woos Central Asian Leaders With Deals and G20 Prestige",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/trump-woos-central-asian-leaders-with-deals-and-g20-prestige",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T14:26:13.000Z",
+      "kind": "news",
+      "summary": "From prime spots in the Group of 20 family photo to a flurry of dealmaking, Central Asia and the Caucasus enjoyed unprecedented attention at the annual summit as President Donald Trump seeks to reshape US ties across the former Soviet Union.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFc2ZWJYX2d2bm9vcGJrY2tocmZxYjA2QzNVbkM5UEw1M25ld09JcHJhdGxjTFZVb0ZGT1VzSlpoOWw3ZjBON2xWVlBYcDUzSUZZTDFnQkpTN3Y4QlcwSFY5TzRzamtuWmttR0w1SEtsck12OWU2QTFwUWlKemRkeGxVelN2bWtPSy1GYXFpQ3dTTjYwM2lrWmJrWko?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-16T14:25:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Power-Ready Data Centers Could Bring AI Capacity Online Faster in 2027, HyperFRAME Research Finds - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZG1kUnpwcDdMODQ4ZnFKVGI3S0NGcHZNdGRSeXhUNl9iR2dvZmlSb0JOZW1Id3VqSkRsR0EwblNJLXd6T1BPLV9YVm53b2dyeWRwckxpXzJFa1p5QVdnX0FZdU5SRklFQ3BMRm01MkZvSmJ4SlpIVlJsTlJ4cndENHZlLWFmMWRsdmtvbjV2bXkxMWVGVVJIQUxIZ0xoaElJWDBzalBxb2s1ZmU4Tk9ERzlhWWRIa2xRQjVGalNwc01oRjFtZjB5eFFpTENweHNQS3NPYVhuOGY2OXl5WmlXQ1Z0MFFBMUM0?oc=5",
+      "source": "Business Wire",
+      "publishedAt": "2026-12-16T14:25:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
       "title": "New 'Star Wars' Title Was Nearly Pulled From the Game Awards After Leak",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak",
       "source": "Bloomberg",
@@ -1122,10 +1218,44 @@
       "score": 60
     },
     {
-      "title": "As fellow leaders warn of AI dangers, Trump shrugs - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOblJDc1RuZlRtendwS0lqOXBhSXktXzI3V09WNzdpMEhuWVFoSTZ2bTFya3kyaGNuaURkQlA1RGlPNmFmNVhOZ0Vud2JlbmJLcjY0YXpEZWFJM1ppbVU5Yy1xLW5YQ1ZfS0JzT0hCenItcGhfOUI4MHZkVTd0UzV5OVpyUjkwMkVoSldENUlDZm9ucEl0eTBUZ0JKTQ?oc=5",
-      "source": "The Washington Post",
-      "publishedAt": "2026-12-16T14:14:26.000Z",
+      "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
+      "source": "AP News",
+      "publishedAt": "2026-12-16T14:24:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "US Manufacturing Output Declines for First Time Since August",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-manufacturing-output-declines-for-first-time-since-august",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-16T14:19:05.000Z",
+      "kind": "news",
+      "summary": "US factory output unexpectedly declined in November for the first time in three months, a break from what has been a recovery in American manufacturing this year.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "AI anxiety moves from layoff worries to existential fears - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0lnbURHRUVkb0xsczAzN1VPNU93NGZwY3hNYWdVNDZ4NUtfaFRHbjgyNkUwaUl3cHVVbDVxUnJ4aVJhR2tHVkVHVWRYMjhFVldtZmNBZ0NXRUtxQ283dW0yRmdYdTZNelctMS1ET2Fka1ZFREFRb3BvUGdjNHIxT3VvY2hFcU1DeTdpSjBBNHhhX241N1NkbmVFTjRSeEtvbkh6bVpCaHM4MXVxS0RnYXJSX0lldzdLcUx2QmFR?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-16T14:18:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "The AI gas buildout is very large and very speculative - Axios",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fTENhMWJvOWprZkQ4MlREeF8tcktLU2xUdnhJQ24zVTJIUGlfY19YRHp1WjA4dmhxS3JFNE9pS1NjT09XSHFKM2Y4MnhvREJFbm13cXV0SFBQdmZ1Mmh1bVlJWDgtZWI0X0cyZDNjenBQWW1w?oc=5",
+      "source": "Axios",
+      "publishedAt": "2026-12-16T14:10:36.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -1145,22 +1275,21 @@
       "score": 60
     },
     {
-      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T14:06:43.000Z",
+      "title": "Here’s what people are saying about AI doomsday fears, which went mainstream in 2026 - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWdiWW1OSEJzMHBWYk56Y3hkdVJQREJfc3o2dE5tZnNUc2IxYkc2cHNMNGZmRVpITldnamU2Q2NiM1MxcHc2YmU5V1NEU3BYTW03NTJicTFpQjZFaVhUTjl3WEJiYVpJUVRmeXBIaTVveTdFQVlCdXpzelV3aHRaUHA4OWFoWmd2TEE?oc=5",
+      "source": "AP News",
+      "publishedAt": "2026-12-16T14:03:00.000Z",
       "kind": "news",
-      "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
       "tier": 1,
       "tickers": [],
       "related": [],
       "score": 60
     },
     {
-      "title": "Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week - The Information",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTJvM2FaQlFjQ0tGak5URmg4NUk4ZXVYdlk4XzNJbkREYUJuOGtIMzhxeEVDM0wteXRjV1ZhQ1NfTHZtcmNMN1o4M2dFbEFYNlhyTUEwbGk5YTBPMllsa2hzNHRPZWxmbzRPOHluaHNvLVFVXzZmbnFtWUhRT3Aya3I4dlpSd1FfS3ZwZmNUd2liNHJE?oc=5",
-      "source": "The Information",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5",
+      "source": "AP News",
+      "publishedAt": "2026-12-16T14:03:00.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -1177,7 +1306,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "States Sue AI Developers Over ‘Increasingly Dangerous’ Models - WSJ",
@@ -1188,7 +1317,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Lutnick Avoiding ‘Responsibility for Anything,’ Says Sen. Tillis",
@@ -1200,7 +1329,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Europeans willing to trade AI performance for national control, report shows - Reuters",
@@ -1211,7 +1340,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
@@ -1223,7 +1352,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
@@ -1234,7 +1363,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Bloomberg Brief 12/16/2026",
@@ -1246,7 +1375,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Somalia Amends Laws to Allow for Closed-List Electoral System",
@@ -1258,7 +1387,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Four states sue US and Chinese AI giants in demand for safety oversight - The Guardian",
@@ -1269,7 +1398,18 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
+    },
+    {
+      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-16T13:44:49.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
     },
     {
       "title": "AI adoption to boost demand for IT support, CompTIA research shows - PR Newswire",
@@ -1280,7 +1420,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "US Retail Sales Flat as Cheaper Gas Masks Broad Strength",
@@ -1292,17 +1432,6 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
-    },
-    {
-      "title": "AI anxiety moves from layoff worries to existential fears - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0lnbURHRUVkb0xsczAzN1VPNU93NGZwY3hNYWdVNDZ4NUtfaFRHbjgyNkUwaUl3cHVVbDVxUnJ4aVJhR2tHVkVHVWRYMjhFVldtZmNBZ0NXRUtxQ283dW0yRmdYdTZNelctMS1ET2Fka1ZFREFRb3BvUGdjNHIxT3VvY2hFcU1DeTdpSjBBNHhhX241N1NkbmVFTjRSeEtvbkh6bVpCaHM4MXVxS0RnYXJSX0lldzdLcUx2QmFR?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-16T13:32:13.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
       "score": 50
     },
     {
@@ -1310,17 +1439,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOa2NJOHR3NlkzVGNVVHdXUk9sQjJVTkduOXdxb1lMcmtZX09yakRpWHZqV2xfQ3hodWFiR2ZteWxVajIzaFpBcGdkQVJNdEtqZ2Y4MzMybllaUlVZRTRKNmdISm5oQTFHbHpnV2dMQk5kNFhQRHpDWDE5UkFKdmgwQm84Rl9LVmxkYm9tSzd0NF8wMzVvMnQ3OWt4MGN5eUpMREVWc2NocTAxb0RUX083SHhfdjVERy1MRVFkR2hxQndzMHU4LWFYM0dFUmphOXB5Ry1Xd3JBTExGWHQtZWJLOTBvdGs4WWQ4aHlyU3diS1IzQVNRRWpEX3hnTjRTVDJLTHc?oc=5",
       "source": "The Detroit News",
       "publishedAt": "2026-12-16T13:27:48.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-16T13:26:09.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -1364,17 +1482,6 @@
       "score": 50
     },
     {
-      "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
-      "source": "AP News",
-      "publishedAt": "2026-12-16T13:16:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
       "title": "Saudi’s PIF to Unite EA and Savvy to Create Video Game Giant",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant",
       "source": "Bloomberg",
@@ -1411,17 +1518,6 @@
       "score": 50
     },
     {
-      "title": "Doctronic and Utah's Office of Artificial Intelligence Policy Renew Regulatory Sandbox - Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS2I3UmNHeHFHREVGSzVqT2loTkJ4emY0ZUxkU3hDaEVKU1AwNHg0NUlrc1lQTDhwb3RKQUdpdjhwSVEtTVU5MHdROXJPX2lZbGdQWWdYbEtSRnRkQlZZRnFwbDY4UnJ6OUVrOWFCZE1fbS12UmxnM2J0VEpiYmRGb3oyOTlEY0Z0QVhndXpna0U1SjZWaktmZjNBLVlZYTJHS1pxWWZVV3l5SnRYQVk3ZnRUTHBmc0pXTWYxb3dSSjNjdkFSQUhlWS1Fd3VNcTFNcTF6QUVId1lVZw?oc=5",
-      "source": "Business Wire",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
       "title": "Brazil Commodity Traders Get New Tool to Fend Off Farm Defaults",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/brazil-commodity-traders-get-new-tool-to-fend-off-farm-defaults",
       "source": "Bloomberg",
@@ -1446,12 +1542,12 @@
       "score": 50
     },
     {
-      "title": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade",
+      "title": "Tech Stocks Lead US Market Rebound as Anthropic Shares Rally",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
       "source": "Bloomberg",
       "publishedAt": "2026-12-16T12:57:58.000Z",
       "kind": "news",
-      "summary": "US equity futures rose as technology stocks advanced in overnight trading, buoyed by speculation over Anthropic PBC’s next artificial intelligence model.",
+      "summary": "US stocks rose on Wednesday as a rally in Anthropic PBC helped boost the artificial intelligence trade following a sharp selloff.",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1565,17 +1661,6 @@
       "score": 50
     },
     {
-      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFc2ZWJYX2d2bm9vcGJrY2tocmZxYjA2QzNVbkM5UEw1M25ld09JcHJhdGxjTFZVb0ZGT1VzSlpoOWw3ZjBON2xWVlBYcDUzSUZZTDFnQkpTN3Y4QlcwSFY5TzRzamtuWmttR0w1SEtsck12OWU2QTFwUWlKemRkeGxVelN2bWtPSy1GYXFpQ3dTTjYwM2lrWmJrWko?oc=5",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-16T12:22:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
       "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI - Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5",
       "source": "Reuters",
@@ -1585,97 +1670,16 @@
       "tickers": [],
       "related": [],
       "score": 50
-    },
-    {
-      "title": "UL Solutions Certifies First Medium-Voltage Solid-State Transformer Under AI Data Center Power Program - Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdDU5dFotY1dJM0FrZHhjZEVQTVdfU1pJdFNrYVRmNFlKWk9kRmtZMGFSM29WdWw4NXFjV3VtRHhPdGFiY19uT3JYcHo0alo1OTJ2SVVCMWRkNmw2bHVMQlNnclJ3SHd3SkNMSHNIdEtrWFd0RjE1Qmpianh0ano4SHlNLTdXQ3NuY0w5OXl1dmdsNzFIVW45S1Z1UmFvUXVwOWhzSTc4bnFTLW10UFhrcVM5ZEx5QldZbEMtaUdsaVE5cUNyd250YTl0SW9MTlRRN3JfYnZBWWtsWi10VVJtVVhGM0k3dTJVQ19yR2VNd1M?oc=5",
-      "source": "Business Wire",
-      "publishedAt": "2026-12-16T12:15:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Wall Street under pressure as 2026 gains slip away",
-      "url": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T12:10:11.000Z",
-      "kind": "news",
-      "summary": "Wall Street is under pressure as the major averages are on the verge of losing their gains for the year.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTm9ZZlhVTU9fVWJlY1c1UnhqSVdBQmFSWGl1YWxpTllYeEFfTjR6czc4cU92VTNuUW5FMld2MzAwWXZFNlZPa2c0NDFGU1ZRc05LWHptaDlYMWFfVWVMQl9sYkZYZFZUTWZjUFdWNG1IaTRRUmgyTjdmeDBYTGxlWUEwMmxEY3NYcUJ3UThveTl3c3NfWF81QjhpT1hITjctems5clZOaXBGZ0h2RFhBWDhwZWgxNnRqTVcwNjM1b2NNV0JfalNnTzF4Q3Y3dnBKVFY0NjdfNGE1ZG1QZy1ReEd0ZlB5bWk3N2VyMGFPekpIY1Nj?oc=5",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-16T12:05:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/washington-signals-embrace-of-a-strong-dollar-now-fueled-by-ai",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-16T12:02:50.000Z",
-      "kind": "news",
-      "summary": "Trump’s past concerns about export competitiveness give way to a focus on inflation and investment.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "South Korea’s Pickle AI Agent Is a Homegrown Rival to Meta’s Muse",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/south-korea-s-pickle-ai-agent-is-a-homegrown-rival-to-meta-s-muse",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-16T12:02:01.000Z",
-      "kind": "news",
-      "summary": "The homegrown service was created by a small group of engineers",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "What does Trump's new power over the Copyright Office mean for AI? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JqbVBCZWlxLUlVcm9iMjZqaV82dXZ3ZlRKRUVzZzdueHpnQnpTWldsanltWklKRGVLNktTQ1pkTVl0UHQzN3lLVGVSc214emc2UzhTNlR0Q1BlTGxKQUFhbjg1RjhyWVVJU3lkWGwzcXJxb2dtc212SmlUa0xTRlF2TFFUOGg1TW9TcUd3UHBWLTRGakt4bVByZFh0NFNrMVBFdnN5NW5jVUhQbWc?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-16T12:00:09.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T12:00:01.000Z",
-      "kind": "news",
-      "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
     }
   ],
   "sourceErrors": [
     {
-      "source": "reddit-x",
-      "error": "HTTP 404 for reddit search.rss"
+      "source": "reddit:r/FRMI",
+      "error": "HTTP 404 for r/FRMI feed"
     },
     {
-      "source": "reddit:r/FRMI",
-      "error": "HTTP 429 for r/FRMI feed"
+      "source": "reddit-x",
+      "error": "HTTP 429 for reddit search.rss"
     }
   ]
 }

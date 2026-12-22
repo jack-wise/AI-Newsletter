@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:32:20.559Z",
+  "generatedAt": "2026-12-22T14:55:52.668Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -16,6 +16,21 @@
   ],
   "xStatus": "X via open-web discovery (oEmbed) + StockTwits — official X API off",
   "priority": [
+    {
+      "title": "SEC filing: 4 — Fermi Inc. (FORM 4)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2071778/000090514826005426/xslF345X06/form4.xml",
+      "source": "SEC EDGAR",
+      "publishedAt": "2026-12-21T22:38:25.000Z",
+      "kind": "filing",
+      "tier": 0,
+      "tickers": [
+        "FRMI"
+      ],
+      "related": [],
+      "score": 75,
+      "formExplanation": "An insider transaction report — an officer, director, or 10% holder bought, sold, or was granted company stock.",
+      "summary": "An insider transaction report — an officer, director, or 10% holder bought, sold, or was granted company stock."
+    },
     {
       "title": "$FRMI list your averages here:",
       "url": "https://stocktwits.com/mikesterz7/message/672208215",
@@ -35,23 +50,8 @@
         "FRMI"
       ],
       "related": [],
-      "score": 81,
+      "score": 71,
       "summary": "$FRMI list your averages here:"
-    },
-    {
-      "title": "SEC filing: 4 — Fermi Inc. (FORM 4)",
-      "url": "https://www.sec.gov/Archives/edgar/data/2071778/000090514826005426/xslF345X06/form4.xml",
-      "source": "SEC EDGAR",
-      "publishedAt": "2026-12-21T22:38:25.000Z",
-      "kind": "filing",
-      "tier": 0,
-      "tickers": [
-        "FRMI"
-      ],
-      "related": [],
-      "score": 75,
-      "formExplanation": "An insider transaction report — an officer, director, or 10% holder bought, sold, or was granted company stock.",
-      "summary": "An insider transaction report — an officer, director, or 10% holder bought, sold, or was granted company stock."
     },
     {
       "title": "SEC filing: 144 — Fermi Inc.",
@@ -414,49 +414,10 @@
       "summary": "A notice of proposed sale — an insider's declaration of intent to sell restricted shares (filed before the sale)."
     },
     {
-      "title": "FRMI Feb 2027 11.000 put (FRMI270219P00011000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-      "url": "https://ca.finance.yahoo.com/quote/FRMI270219P00011000/history/",
-      "source": "Yahoo! Finance Canada",
-      "publishedAt": "2026-12-22T05:22:12.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [
-        "FRMI"
-      ],
-      "related": [],
-      "score": 45
-    },
-    {
-      "title": "FRMI Dec 2026 1.000 call (FRMI261224C00001000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://ca.finance.yahoo.com/quote/FRMI261224C00001000/",
-      "source": "Yahoo! Finance Canada",
-      "publishedAt": "2026-12-21T23:35:57.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [
-        "FRMI"
-      ],
-      "related": [],
-      "score": 45
-    },
-    {
       "title": "FRMI Feb 2027 14.000 put (FRMI270219P00014000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
       "url": "https://ca.finance.yahoo.com/quote/FRMI270219P00014000/chart/",
       "source": "Yahoo! Finance Canada",
       "publishedAt": "2026-12-21T22:17:16.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [
-        "FRMI"
-      ],
-      "related": [],
-      "score": 45
-    },
-    {
-      "title": "FRMI Feb 2027 10.000 call (FRMI270219C00010000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://ca.finance.yahoo.com/quote/FRMI270219C00010000/",
-      "source": "Yahoo! Finance Canada",
-      "publishedAt": "2026-12-21T20:30:53.000Z",
       "kind": "news",
       "tier": 3,
       "tickers": [
@@ -702,7 +663,7 @@
       "title": "Analysis | New Senate intelligence chief prepares to target Nvidia, AI industry - The Washington Post",
       "url": "https://www.washingtonpost.com/business/2026/12/22/senate-intelligence-chief-takes-aim-ai-industry/",
       "source": "The Washington Post",
-      "publishedAt": "2026-12-22T14:07:54.000Z",
+      "publishedAt": "2026-12-22T14:36:12.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -722,8 +683,21 @@
       "related": [
         "NVDA"
       ],
-      "score": 75,
+      "score": 65,
       "summary": "Tepper's fund was adding to both stocks as recently as last quarter. Micron's last slump shows why it may have more to lose if the AI boom fades."
+    },
+    {
+      "title": "Congress passes AI chip export bill in wake of Nvidia scandal; heads to Trump’s desk | Sunrise - The Hill",
+      "url": "https://thehill.com/video-clips/congress-passes-ai-chip-export-bill-in-wake-of-nvidia-scandal-heads-to-trumps-desk-sunrise-6_eed_knp-e/",
+      "source": "The Hill",
+      "publishedAt": "2026-12-22T13:08:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 65
     },
     {
       "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
@@ -736,19 +710,6 @@
       "tickers": [],
       "related": [
         "OpenAI"
-      ],
-      "score": 65
-    },
-    {
-      "title": "Congress passes AI chip export bill in wake of Nvidia scandal; heads to Trump's desk | Sunrise - The Hill",
-      "url": "https://thehill.com/video/congress-passes-ai-chip-export-bill-in-wake-of-nvidia-scandal-heads-to-trumps-desk-sunrise/12485568/",
-      "source": "The Hill",
-      "publishedAt": "2026-12-22T12:52:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "NVDA"
       ],
       "score": 65
     },
@@ -903,17 +864,17 @@
       "summary": "House of Representatives voted to approve legislation following pressure for a crackdown on Chinese access to technology in the wake of Jensen Huang’s affair"
     },
     {
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "source": "Reuters",
-      "publishedAt": "2026-12-22T08:50:36.000Z",
+      "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-22T14:38:17.000Z",
       "kind": "news",
-      "tier": 1,
+      "tier": 3,
       "tickers": [],
       "related": [
-        "OpenAI"
+        "NVDA"
       ],
-      "score": 65
+      "score": 55
     },
     {
       "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access. - International Business Times",
@@ -944,6 +905,19 @@
       "score": 55
     },
     {
+      "title": "Nvidia and 2 AI Chip Stocks in Focus After Intel China Orders - Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-2-ai-chip-stocks-141040769.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-22T14:10:40.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
+    },
+    {
       "title": "Money Matters: Congress Passes AI Chip Export Restrictions Amid Nvidia Scandal & Americans are Taking on Less Holiday Debt this Year - WKMG",
       "url": "https://www.clickorlando.com/video/news/2026/12/22/money-matters-congress-passes-ai-chip-export-restrictions-amid-nvidia-scandal-americans-are-taking-on-less-holiday-debt-this-year/",
       "source": "WKMG",
@@ -956,20 +930,6 @@
       ],
       "score": 55,
       "summary": "Money Matters: Congress Passes AI Chip Export Restrictions Amid Nvidia Scandal & Americans are Taking on Less Holiday Debt this Year"
-    },
-    {
-      "title": "Reuters: Intel to rival Nvidia with major Chinese AI chip deals - Silicon Republic",
-      "url": "https://www.siliconrepublic.com/business/reuters-intel-rival-nvidia-major-china-ai-chip-commitments",
-      "source": "Silicon Republic",
-      "publishedAt": "2026-12-22T13:41:15.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 55,
-      "summary": "Intel may rival Nvidia by winning a major commitment to offer AI chips to the Chinese market."
     },
     {
       "title": "Sen. Chris Van Hollen Slams OpenAI, Anthropic Over Plans to Sell Access to Unreleased AI Models: ‘Corpora - Benzinga",
@@ -1081,19 +1041,6 @@
       "score": 55
     },
     {
-      "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-21T19:12:02.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "GOOGL"
-      ],
-      "score": 55
-    },
-    {
       "title": "US Senate passes export-control bill amid Nvidia concerns - The Guardian",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
       "source": "The Guardian",
@@ -1105,9 +1052,116 @@
         "NVDA"
       ],
       "score": 55
+    },
+    {
+      "title": "OpenAI expands access to experimental AI after rogue agent incident - CNBC",
+      "url": "https://www.cnbc.com/video/2026/12/21/openai-expands-access-to-experimental-ai-after-rogue-agent-incident.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-21T18:26:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "OpenAI"
+      ],
+      "score": 55,
+      "summary": "CNBC’s MacKenzie Sigalos reports on OpenAI’s decision to give businesses access to cutting-edge AI technology hours after disclosing an incident involving rogue AI agents, as the company grapples with cybersecurity risks and mounting pressure to commercialize its technology."
     }
   ],
   "general": [
+    {
+      "title": "The Morning Download: Company Leaders Face Pivotal Year for AI - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON0VQQTVBYkxmU2VMRHFiMjZrZ0N2a3ljODB4TlJRNjM5UG96YjlDeTRISnpwRzBObWVQalIwS1pXQWxaME5kZ0xSWGtoY0VqOTItS2o3YjRsdklUNGp6OFdXM2dqZlBpaWtaUzBrX3VzZDYxeGVHZHNTSEJXcFZtS0ZseFNQRlBDNkUxSERIRlQtNXFENGtLODhpMmpxelJGaF80QQ?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-22T14:51:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "UK Data Strengthens Benign End to Year",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/uk-data-strengthens-benign-end-to-year-video",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-22T14:48:02.000Z",
+      "kind": "news",
+      "summary": "Bloomberg's Morwenna Coniam speaks with Anna Edwards and Tom Mackenzie about the UK third-quarter GDP growth on Bloomberg's \"The Opening Trade.\" (Source: Bloomberg)",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Mozambique Says IMF Deal Held Up by Civil Servant Reforms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/mozambique-says-imf-deal-held-up-by-civil-servant-reforms",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-22T14:44:47.000Z",
+      "kind": "news",
+      "summary": "Mozambique’s long-awaited deal for a new International Monetary Fund program has been delayed because the Washington-based lender’s reform proposals clash with local legal requirements, with authorities now targeting a deal by March.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "After dozens of Ivy Leaguers used AI to cheat, some confessed and apologized - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUUR0clpQWEU3VjBUTzVob3RBZzhFRXEyNFU0eHVFT2ZmTlBZR3UxSHVNcVFlTDZtMDlkanRiVkJvWDBXOEpXSnFZVGdZMEhfQ19vVVNhNTA5U2VlNk95MGdadXNDR2NXVG1TUkNwcDhmVU9aazJENnVHaVR2Mjg5azV1QlhMNU9CQ192R2NQTnp5T1lKN0JUZk5nTlhpTThwdTVFLVhaMlM5YTJRQWk2ajZTQUk0WXp0eGc?oc=5",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-22T14:42:58.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/stocks-set-to-snap-advance-on-stricter-chip-rules-video",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-22T14:41:39.000Z",
+      "kind": "news",
+      "summary": "US equity futures fell on Wall Street, on track to snap their best four-day rally since April 2025 as Congress moved to restrict China’s ability to access artificial intelligence chips, risking reprisal by Beijing. Phil Orlando, Chief Equity Strategist at Federated Hermes joins to discuss. (Source: Bloomberg)",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-22T14:38:33.000Z",
+      "kind": "news",
+      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "AI changed work in 2026 – just not how most predicted - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05bWZ1UUluU1hTbjU4VFRNRDBTclREVUVaeTVHMWR6MTBJaF9lbklRdlFiWVJaeEtLMGdXUjRUUnpRSmo5aDNFWDBVZ3h1ejNzTGplMTVSaklGWk1fNkFpQVdTTDNhSHZKV0t0bDBWUS1NOUw1djN6dWM4TQ?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T14:35:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Nigeria to Proceed With $2.5 Billion Floating LNG Project",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/nigeria-to-proceed-with-2-5-billion-floating-lng-project",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-22T14:26:52.000Z",
+      "kind": "news",
+      "summary": "Nigeria’s state-owned oil company and a unit of Nigerian energy company UTM Offshore Ltd reached a final investment decision on a $2.5 billion floating liquefied natural gas project, as Africa’s top crude producer seeks to boost gas exports and curb flaring.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
     {
       "title": "Paraguay Plans $2 Billion Global Bond Sale in Post-Crisis Test",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/paraguay-plans-2-billion-global-bond-sale-in-post-crisis-test",
@@ -1115,6 +1169,29 @@
       "publishedAt": "2026-12-22T14:19:16.000Z",
       "kind": "news",
       "summary": "Paraguay’s government is preparing to sell about $2 billion in global bonds within the next two months in its first major test of foreign investor appetite after a bank scandal brought down the president in November.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Italy’s €2 Billion Ukraine Defense Package Includes Eurofighters",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/italy-s-2-billion-ukraine-defense-package-includes-eurofighters",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-22T14:17:56.000Z",
+      "kind": "news",
+      "summary": "Italy’s latest military aid package to Ukraine includes 12 Eurofighter jets and is valued at as much as €2 billion ($2.14 billion), according to people familiar with the matter.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "White House AI task force says US already has laws to protect Americans - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-22T14:05:40.000Z",
+      "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1132,34 +1209,12 @@
       "score": 60
     },
     {
-      "title": "After dozens of Ivy Leaguers used AI to cheat, some confessed and apologized - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUUR0clpQWEU3VjBUTzVob3RBZzhFRXEyNFU0eHVFT2ZmTlBZR3UxSHVNcVFlTDZtMDlkanRiVkJvWDBXOEpXSnFZVGdZMEhfQ19vVVNhNTA5U2VlNk95MGdadXNDR2NXVG1TUkNwcDhmVU9aazJENnVHaVR2Mjg5azV1QlhMNU9CQ192R2NQTnp5T1lKN0JUZk5nTlhpTThwdTVFLVhaMlM5YTJRQWk2ajZTQUk0WXp0eGc?oc=5",
-      "source": "The Washington Post",
-      "publishedAt": "2026-12-22T14:03:08.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 60
-    },
-    {
       "title": "More Software Firms Agree to Higher Funding Costs to Extend Debt",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/more-software-firms-agree-to-higher-funding-costs-to-extend-debt",
       "source": "Bloomberg",
       "publishedAt": "2026-12-22T14:02:33.000Z",
       "kind": "news",
       "summary": "Two more software firms have priced new US leveraged loans at higher rates than the debt they’re replacing, highlighting costlier maturity extensions for junk-rated borrowers.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 60
-    },
-    {
-      "title": "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjNsT1c3SERqejlPNU96dGVHaVB0MW9NRkxwWXV0ejNOb2doZG9DVzZud2FGb2lDejhIR2ZFWDF1SHdEVDhmYXN5cllOV19qdXVPaXFLVVB3VTRyb0M3MWl0UEdhN3cyQURCTld5OTJQMkxyZVM2SXRRXzFIaWtCTHBVdDVYeW9JYmhMdXJaRndOXzNOanFhZE8xVE00UzgxdU5SWVVqNDFhdTQzOVFGU2tBN0VvSEZuSFU1ZGhSMmh1R3VuRC1SM1pjWURnaDl5eG5ZalExM3hDbHdpMjBRUTZXdEgzd1hFWVJqRmhuaW5PYWZJeWdzYQ?oc=5",
-      "source": "The Motley Fool",
-      "publishedAt": "2026-12-22T14:00:02.000Z",
-      "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1305,18 +1360,6 @@
       "score": 50
     },
     {
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-22T12:26:53.000Z",
-      "kind": "news",
-      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
       "title": "Aluminum’s 50-Day Squeeze Puts LME Under Growing Pressure",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/aluminum-s-50-day-squeeze-puts-lme-under-growing-pressure",
       "source": "Bloomberg",
@@ -1389,7 +1432,18 @@
       "score": 50
     },
     {
-      "title": "Caterpillar Heads for Weakest Year Since 2018 on AI Bust Fears",
+      "title": "Caterpillar Heads for Weakest Year Since 2018 on AI Bust Fears - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlZZLXZDQ2RjVW80UktxVkxSWDlNQVlCZzVhYS13bGplVXg2ZU9Ddk1yajJiMTk0SWtCQlVGSEUydDZYanhlY1NjUzNFdmVNUlBjNXBWR0E2ajF0YVlZMmFYak5PVkN3OWhocTQxc3N3aHUyR1gzSXkzOVFCZFVyQ2hQbU1DTm9DRFV3alRMb1lJZ0hLX0xnUnFoUk96UExlWThSNmNSbEZpaUZhS2RMTlBFOA?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
+      "title": "Caterpillar Heads for Worst Year Since 2018 on AI Bust Fears",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/caterpillar-heads-for-weakest-year-since-2018-on-ai-bust-fears",
       "source": "Bloomberg",
       "publishedAt": "2026-12-22T12:00:00.000Z",
@@ -1437,12 +1491,34 @@
       "score": 50
     },
     {
+      "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSTN1NFVxWXA1dWdrLWQ0eWRtWHZvMnFydzVsckFzU1JXWDhheld6c1l1RnFtT1h3U0Yxd0dlTWVBV2I5bFA2YU9vTUJ6a2xDMkFQVS1yQnpMYWRwX1J0VHpPQVlNMGVvUEpHOXVPODFuc0ZFTkN1U29FdnhUdk1aYUFtS2RCbU5NYWJ6MmJDNHZqQk9sRDFMR2djeEtUSHVpSjRWOGl0aWJmQkFYbkhGaEY5QWl0cjdnSU1QaXFlVURuM1JjRENlUml4SVl1el9GMUFmTlhHNG82UQ?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T11:38:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
       "title": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/new-us-chip-curbs-undercut-trade-truce-daring-china-to-hit-back",
       "source": "Bloomberg",
       "publishedAt": "2026-12-22T11:30:31.000Z",
       "kind": "news",
       "summary": "US lawmakers have moved to dismantle a key pillar of Donald Trump’s trade truce with China by passing the toughest measures yet to deny Beijing access to advanced chip technology. The question now is how hard Xi Jinping will hit back.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
+      "title": "AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zSFh4THBmUzVCeC1nSUgxT2pZNDFjTDJacXl0eEc0RWpCSUZ2QmtvQTlxYXRNYVVrc1JNMTBlZzd6X1N2ZVcwcFQ1bEZ1al9IbE11bDZlSnE2RUh5?oc=5",
+      "source": "The Jerusalem Post",
+      "publishedAt": "2026-12-22T11:26:04.000Z",
+      "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1472,18 +1548,6 @@
       "score": 50
     },
     {
-      "title": "AI’s Debt Binge Goes Into Overdrive With $1 Trillion More Expected",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-22T11:02:36.000Z",
-      "kind": "news",
-      "summary": "The relentless borrowing for AI risks pushing interest rates higher.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
       "title": "US hospitals are pushing AI. Nurses say it makes everything worse - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTTBLeVhrdG51Vm05d1QtMVViQi1IVGJqN0ItLUxTcUNiclFyT3hQMElTZFVUb2ZxLWtsZmgyU3pieDhyZnFQYXh1dUFVVnJKLVBZS0Noc1hlUlhLTzkxaUxFZ0ZjdTNub3otd3FNMExqMU50VUxXcUdNamdFVWQ3b2JSbWh6QQ?oc=5",
       "source": "The Guardian",
@@ -1500,30 +1564,6 @@
       "source": "The Guardian",
       "publishedAt": "2026-12-22T11:02:00.000Z",
       "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Cocoa Markets Misread El Niño Hit on Ecuador, Export Group Warns",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/cocoa-markets-misread-el-nino-hit-on-ecuador-export-group-warns",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-22T11:00:00.000Z",
-      "kind": "news",
-      "summary": "Cocoa markets are failing to factor in the true impact of a record El Niño on global supplies due to a misreading of Ecuador’s latest harvest, says the head of a cocoa export group in the No. 3 producing nation.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Chile Local Corporate Bond Issuance Climbs to Highest Since 2019",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/chile-local-corporate-bond-issuance-climbs-to-highest-since-2019",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-22T11:00:00.000Z",
-      "kind": "news",
-      "summary": "Chilean companies sold debt on the local market at the fastest pace since before the pandemic last month, as tight credit spreads and robust demand encouraged borrowers to tap the market.",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1608,100 +1648,16 @@
       "tickers": [],
       "related": [],
       "score": 50
-    },
-    {
-      "title": "Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVhIQ2ZxYnBHWEVHRHU5RmRsNmZHOVk2WEtsQTVKUVR6ZDhDOWw1UzM5VTVlU1QwT2k5VHp6YWRUSkRiaVpUUjhneDhFMkFERHQtZWgxZEdLdlQxR0JpY2lQWlJNc0dJazU0QmJJaEpBNllQVzFRaGZ1S2RTRFRmbUVNdGhqWjBMNS1LR0s2VDFFU1FGSHBnTnFFb2Z0UHRRZWVfdk44OXAzTkN6cGE2aXBn?oc=5",
-      "source": "WSJ",
-      "publishedAt": "2026-12-22T09:54:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-22T09:39:35.000Z",
-      "kind": "news",
-      "summary": "US equity futures fell on Wall Street, on track to snap their best four-day rally since April 2025 as Congress moved to restrict China’s ability to access artificial intelligence chips, risking reprisal by Beijing.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "AI Slop Faces Gen Z Backlash as 53 Percent Reject AI-Generated Content - The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdV9vY0tldmVncUVKYVdaRGNTZVNvZjJyLWl5cHZ3V21FSkktOHM1WjBSTEV4Y2pWMFE0WE1QczZydk9ZX25meThVb0dGVmpNUm9NNFoyV3VoNlJCdC1sWGdMZkdTRkg4SnRfc21yQlZmeEZCMmpvR3FGWDFuTDhrZmF5R2JUSExRWXpabWd5U3VxdXZYTzZuNFVNeEFSWTdYRzc5UnZreVJvY01zd0M0NGczSk8yWmNaSXpURUFpNFQzdFl6MWFB?oc=5",
-      "source": "The Hollywood Reporter",
-      "publishedAt": "2026-12-22T09:20:06.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "SAP in Talks to Buy Pigment in Biggest Deal Under CEO Klein",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-22T08:39:49.000Z",
-      "kind": "news",
-      "summary": "SAP SE is in exclusive talks to acquire Pigment, a French startup developing artificial intelligence software for enterprises that was valued at $2.3 billion in an October financing round.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "India’s CtrlS, Yotta Raise Over $500 Million Data Center Loans",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-s-ctrls-yotta-raise-over-500-million-data-center-loans",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-22T08:36:48.000Z",
-      "kind": "news",
-      "summary": "Indian data center operators CtrlS Datacenters Ltd. and Yotta Data Services Pvt. have raised more than $500 million combined in rupee-denominated loans from state-owned Indian Bank, according to people familiar with the matter.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "AI is making cyberattacks faster and more sophisticated. 5 ways to protect yourself - WRAL",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1o1WlpiMGdsY09ZTXhmN1JwNDB1Ylh3MjNGSFJRZHdhSG52MVdGZnB5Wm56SnZaejdOVVNfVG1TSk5VTi1UTlczOVhEOFlpTHpmZ0k0V0lwblIzdV9OVk1IOXZtVGl1NXg1RGEyOGJnT2dreTBGLUFNS25GV3NRY0VySWpwa0JleEIza2NCdHBCQ2c?oc=5",
-      "source": "WRAL",
-      "publishedAt": "2026-12-22T14:24:54.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Rhysida's agentic offensive framework: From OpenCode to ransomware operations - Atos",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeFF4LUhzOWR4M21vOWtlczNhQVNPQUpEdGYyTzRad1VjOEM5SzlxSnZWNkhrVG5VSUFoRnVwLUNfSXFsZHV5ckgwTEJWZy1pdm05d0pXTUlVZnVQeDNBTmdzYmQyQWFudUgySjlqQW96c0ZLM3ZZdllLUHk0MWJ4MG9zcDZpcnlKX0VxeGpvbXhtUW1ueWExRFpncDI5Q19tS0R5b3dXTGVfLTFaYUE?oc=5",
-      "source": "Atos",
-      "publishedAt": "2026-12-22T14:14:03.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
     }
   ],
   "sourceErrors": [
     {
-      "source": "reddit-x",
-      "error": "HTTP 404 for reddit search.rss"
-    },
-    {
       "source": "reddit:r/FRMI",
-      "error": "HTTP 429 for r/FRMI feed"
+      "error": "HTTP 404 for r/FRMI feed"
     },
     {
-      "source": "google-news:NVDA",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=NVIDIA%20AI%20data%20center%20OR%20GPU%20supply&hl=en-US&gl=US&ceid=US:en"
+      "source": "reddit-x",
+      "error": "HTTP 429 for reddit search.rss"
     }
   ]
 }

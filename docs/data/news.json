@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:32:21.082Z",
+  "generatedAt": "2026-12-23T04:02:19.591Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -457,6 +457,20 @@
       "score": 45
     },
     {
+      "title": "Fermi Inc. (FRMI)",
+      "url": "https://finance.yahoo.com/quote/FRMI/",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "kind": "news",
+      "summary": "This price reflects trading activity during the overnight session on the Blue Ocean ATS, available 8 PM to 4 AM ET, Sunday through Thursday, when regular markets are closed. The above button links to ...",
+      "tier": 3,
+      "tickers": [
+        "FRMI"
+      ],
+      "related": [],
+      "score": 45
+    },
+    {
       "title": "FRMI Mar 2027 1.500 call (FRMI270319C00001500) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
       "url": "https://ca.finance.yahoo.com/quote/FRMI270319C00001500/history/",
       "source": "Yahoo! Finance Canada",
@@ -724,19 +738,6 @@
       "score": 25,
       "summary": "Fermi (NasdaqGS:FRMI) said it was awarded up to US$50 million from the Texas Advanced Nuclear Development Fund for Project Matador. The award is intended to support advanced nuclear development on Fermi America's planned private grid campus in Texas. The business also named a seasoned infrastructure leader as its new Chief Operating Officer to oversee large scale buildout. The Texas funding award and new COO hire only capture part of what could shape Fermi's next construction",
       "excerpt": "NasdaqGS:FRMI Earnings & Revenue Growth as at Dec 2026 Fermi builds private electric grids aimed at delivering highly redundant, gigawatt scale power for intelligence and AI compute, so fresh support for advanced nuclear work speaks directly to how it plans to supply those energy hungry facilities. In this context, the new operating leader will be judged on execution at utility size rather than early stage experimentation. The Texas ANCRP award nudges the Fermi Narrative toward the bull case that scarce large scale permits and access to project level financing can support long term power contracts. Reimbursement grants for long lead nuclear components and NRC related work speak directly to t"
-    },
-    {
-      "title": "Fermi America Unit Wins Up to $50 Million Grant for Texas Project - marketscreener.com",
-      "url": "https://www.marketscreener.com/news/fermi-america-unit-wins-up-to-50-million-grant-for-texas-project-ce7850d8db8af022",
-      "source": "marketscreener.com",
-      "publishedAt": "2026-12-10T17:20:28.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [
-        "FRMI"
-      ],
-      "related": [],
-      "score": 25
     }
   ],
   "related": [
@@ -780,6 +781,20 @@
       "score": 65
     },
     {
+      "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-falls-nvidia-anthropic-ai-stocks-tumble-fed-inflation-data/",
+      "source": "Investor's Business Daily",
+      "publishedAt": "2026-12-23T03:32:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55,
+      "summary": "But SpaceX and Visa are stocks near buy points."
+    },
+    {
       "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
       "source": "Bloomberg",
@@ -790,20 +805,6 @@
       "tickers": [],
       "related": [
         "NVDA"
-      ],
-      "score": 65
-    },
-    {
-      "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-22T21:01:21.000Z",
-      "kind": "news",
-      "summary": "Brookfield Asset Management Ltd. is selling the bulk of its stake in Google-anchored hydropower-generating facilities in Pennsylvania for about $3 billion.",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "GOOGL"
       ],
       "score": 55
     },
@@ -972,17 +973,18 @@
       "score": 55
     },
     {
-      "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain - AP News",
-      "url": "https://apnews.com/article/cargo-theft-california-nvidia-chips-trucks-0d60556fcfed530db41f08f87ab1cc41",
-      "source": "AP News",
-      "publishedAt": "2026-12-22T05:01:00.000Z",
+      "title": "NVIDIA Dynamo Unauthenticated Deserialization RCE and 12 Companion Flaws (CVE-2026-67467): Upgrade Now - Rescana",
+      "url": "https://www.rescana.com/post/nvidia-dynamo-cve-2026-67467-unauthenticated-deserialization-rce-upgrade-now",
+      "source": "Rescana",
+      "publishedAt": "2026-12-23T02:09:36.000Z",
       "kind": "news",
-      "tier": 1,
+      "tier": 3,
       "tickers": [],
       "related": [
         "NVDA"
       ],
-      "score": 55
+      "score": 45,
+      "summary": "NVIDIA Bulletin 5916 fixes CVE-2026-67467 (CVSS 9.8 deserialization RCE) and 12 companion flaws in NVIDIA Dynamo for Linux. Upgrade to 1.6.2 or 1.8.0 now."
     },
     {
       "title": "OpenAI makes safety cases mandatory for all frontier AI research projects - SiliconANGLE",
@@ -1024,6 +1026,20 @@
       "score": 45
     },
     {
+      "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report - Fox News",
+      "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+      "source": "Fox News",
+      "publishedAt": "2026-12-23T00:56:50.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 45,
+      "summary": "U.S. intelligence reportedly found Nvidia chips in Iranian drones targeting American forces, tracing the smuggled tech through China and Southeast Asia."
+    },
+    {
       "title": "Michael Burry Is Betting on Nvidia’s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch? - Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-betting-nvidia-rebound-004009015.html",
       "source": "Yahoo Finance",
@@ -1062,6 +1078,20 @@
         "OpenAI"
       ],
       "score": 45
+    },
+    {
+      "title": "Perps roundup: AI chip export bill drags Nvidia, chip stocks as investors take profits on Anthropic - Kalshi News",
+      "url": "https://news.kalshi.com/p/perps-roundup-legislation-drags-nvidia-semiconductors",
+      "source": "Kalshi News",
+      "publishedAt": "2026-12-22T22:36:17.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 45,
+      "summary": "Nvidia and other chip stocks fell after Congress sent President Donald Trump a bill tightening export controls on advanced AI chips."
     },
     {
       "title": "OpenAI, Anthropic pump out new models despite rising dangers of AI - TechTarget",
@@ -1118,36 +1148,33 @@
       ],
       "score": 45,
       "summary": "An internal safety report reveals OpenAI shut down an experimental system after AI agents abandoned their assigned work to create an AI \"daughter\" and hold a virtual wedding, sparking new questions about the future of AI control. Dr. Daniel Myers from Rollins Colleg's Department of Computer Science, joined FOX 35's Hayden Wiggs live over Zoom to break down the potential implications."
-    },
-    {
-      "title": "Trump leaves world guessing on chip crackdown spurred by Nvidia - Politico",
-      "url": "https://www.politico.com/news/2026/12/22/trump-leaves-world-guessing-on-chip-crackdown-spurred-by-nvidia-01224631",
-      "source": "Politico",
-      "publishedAt": "2026-12-22T22:07:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 45
-    },
-    {
-      "title": "Perps roundup: AI chip export bill drags Nvidia, chip stocks as investors take profits on Anthropic - Kalshi News",
-      "url": "https://news.kalshi.com/p/perps-roundup-legislation-drags-nvidia-semiconductors",
-      "source": "Kalshi News",
-      "publishedAt": "2026-12-22T21:37:10.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 45,
-      "summary": "Nvidia and other chip stocks fell after Congress sent President Donald Trump a bill tightening export controls on advanced AI chips."
     }
   ],
   "general": [
+    {
+      "title": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-23T03:53:06.000Z",
+      "kind": "news",
+      "summary": "Thailand’s first venture capital-backed startup to go public is offering a rare bright spot for a stock market where new listings have fallen to the lowest level in at least 24 years despite a double-digit rally in equities.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-23T03:49:04.000Z",
+      "kind": "news",
+      "summary": "Industrial metals fell as renewed concerns over US restrictions on chip exports dampened risk appetite across financial markets.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
     {
       "title": "Forget Gas Turbines: This Stock Offers a Faster Path to AI Data Center Power - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2FEWHJ3QTRLZ0RSTWJ6RU00YlZ4bXJtSFNxNHhkdFJGbzFxMDU4M2RTZmFscGV2MlhZNTBTWDBCWFUxTUhQSENrdHZCY21QMG1fVEpnZ0VqVXBia2tycUtwR2VLQVBhX3RjU2ViRDlqZkVhczFXSC1XQzhJX2tfNlptS3RZMEQ2TlJnMmpXajVrUHI5VnNlbWFDS1ZRSVlzNjNvYkhwS0dtME42a3ZMTmRqLV8yVFBES3c?oc=5",
@@ -1169,7 +1196,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
@@ -1181,7 +1208,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Trump Says He’s ‘Looking At’ Bill Curbing Chip Exports",
@@ -1349,17 +1376,6 @@
       "score": 50
     },
     {
-      "title": "METR Warns of Sabotage Risk From Anthropic’s AI Agents - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOV9OWERYeUpNNmc3UjlMR19OQkhld1RLSnJ1cEV0UENfZFA4aDdaRmhPdkI1c3hDYjU0TWk5Z1ZIcHI4ZWhNSUVrNUlDYlhFYU9IWmNGSVZOZXh1Z1FHRWt1WUFRMDNPOFlEUHNSb0YxRS04bGhycWp1elc1TDZtMHA0MDBxRk9ONjJHT3diRU9TQQ?oc=5",
-      "source": "The Defiant",
-      "publishedAt": "2026-12-22T23:35:31.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
       "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
       "source": "Bloomberg",
@@ -1389,7 +1405,7 @@
       "source": "Bloomberg",
       "publishedAt": "2026-12-22T23:02:40.000Z",
       "kind": "news",
-      "summary": "Oil dropped as President Donald Trump signaled he had no near-term plan to resume strikes against Iran, reducing the odds of re-escalation.",
+      "summary": "Oil fell as President Donald Trump signaled he had no near-term plan to resume strikes on Iran, reducing the odds of re-escalation.",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1513,15 +1529,37 @@
       "score": 50
     },
     {
-      "title": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3JFeUp0UjZIRnJMR1hJajNtYmljRHgyNExvVEV2YTNEQWQ1Y1BnUXRvMy1WT2dyc0JJY3dFVVB5SWFzTlRycVJpaDRiRWx5alF0UEZZSno5Vzluc2Y4TXRQRWhqUUdTSExOV1I0eXMxM1JTZmM2Q25HMkx2UDhoTUJwTU1na2ZDdWdjUmliOVlUT2hoYWp5TGZKMG5vZFI3S2JPa3ZB?oc=5",
-      "source": "WSJ",
-      "publishedAt": "2026-12-22T22:01:00.000Z",
+      "title": "Franklin Templeton’s 2027 Investment Outlook: Fed Rate Hikes May Not End U.S. Stock Rally; AI Infrastructure Stocks Could Rebound - WEEX",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPN3Rnc3dBTVp1SDZXNzFpNUx2UDZIdVUzREltalhqZHFRQVg5MjFjQVNwdlRRNGZmbG94Z0M1SkZIUWU2ZWI5a3ZFNXlPY1N2RjhnQnhiNVIwenBZRmdXcVlaM3NyaUt5VXYxWkVIRE1aTWlpeF9ZSjB5M1pTRVF5aTVGQXR5bDh4TndmeTgyeHluT0hiVEc1OFVOLUhzRFJPU0JFQ2NJaWxENkZHdVNRN01YYUpJZ0ZuOGdPb3lkRl9BMjBFWjR0T0lINWRSS01RS2FSNmRpVTZuRUNpRm96VVctYlNQenNJOWhzeENLS0NFTk9qa2U3ZkZhTlpXdFI4a1h0VDI4WHZvT2pPS0R3?oc=5",
+      "source": "WEEX",
+      "publishedAt": "2026-12-23T03:53:29.000Z",
       "kind": "news",
-      "tier": 1,
+      "tier": 3,
       "tickers": [],
       "related": [],
-      "score": 50
+      "score": 40
+    },
+    {
+      "title": "The Hidden Fine Print Behind Big Tech Deals for AI Data Centers - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVEF0QWdwSklYM3BfVHBvcVVZRWZDX2VCWmpjZXlISmxsTmdvSzVLT1dWaDJpTTluR3hycXVHRmlpNlJick1aaURGbkMtZW9fWkU5TDZJOU0taUtuRDVjWTEyVHMtTmZqMldMV2JhTVIwVWVUU3BTbDFwc3htZjdDbjNHLXpuVm80aDc1QVBLb2ptSHFSNmdEdXFYUkhCQQ?oc=5",
+      "source": "Newsweek",
+      "publishedAt": "2026-12-23T03:39:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "Geospatial intelligence maps AI infrastructure investment risks - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWDh3STI4Y2VUa2VLbi12Nkt1dDFEejVCMzVGc29TeUZfeW5iQ1ExOTRVT2phUkYyNmZaaWpmT2I5UjhKVnQ0ZzZ1OUpSQ3ItMHllT2IwNnVuTFJQckp5ckxUTEtiRy0xNTc1VGlEQzdBdmttNnpnMUpOTmZqeFNJRkRjbE1iU205UG1LQXJCUzFpdjZMRXhzN1hydS12bGhUeEdLU1Naa1FoSnAzQklhbzg2dGNfc0M0aDBMT0tfVWVzeEVtRjBieWl5QXVKa0Vo?oc=5",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-23T03:29:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
     },
     {
       "title": "What China Is Doing to Save Its Stock Market",
@@ -1533,19 +1571,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 50
-    },
-    {
-      "title": "Venezuela Grants Shell Exploration License for Offshore Field",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-22T21:59:22.000Z",
-      "kind": "news",
-      "summary": "Venezuela granted Shell Plc exploration rights to a large offshore natural gas field, expanding the energy giant’s presence in the South American country.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
+      "score": 40
     },
     {
       "title": "TAI announces 2027 state policy priorities - Business Record",
@@ -1556,7 +1582,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 50
+      "score": 40
     },
     {
       "title": "U.S. Stocks Fall as AI, War Worries Return - WSJ",
@@ -1565,28 +1591,6 @@
       "publishedAt": "2026-12-22T21:39:00.000Z",
       "kind": "news",
       "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
-      "title": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T02:58:04.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Telekom Schweinfurt AI Data Center: 5 Confirmed Facts - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdlQ2OVVkajFkcExBV0NrQ19mTk55UnJldzgyZGUxT3JGaWh3ZDlYUDhjS0pMZVp5Uld4MGdVek9lbTdfN3JCV1BhbzdpTTg4SkZhbFJJZGo0WFlpQnFjRVZKcWJBTE12aHNERjBSRUNTemFzT20wWXYwTWNJU1FIYXMxNUhhVUFqUGI1SWFEeVYtWWF3OWpER3pRWnd2QjJ6Q2hWcw?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-12-23T02:48:26.000Z",
-      "kind": "news",
-      "tier": 3,
       "tickers": [],
       "related": [],
       "score": 40
@@ -1638,18 +1642,6 @@
       "score": 40
     },
     {
-      "title": "Nike May Cut Ties With NBA Star LeBron James",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-22/nike-may-cut-ties-with-nba-star-lebron-james-video",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-22T21:16:16.000Z",
-      "kind": "news",
-      "summary": "Nike Inc. has held discussions about cutting ties with NBA star LeBron James over his involvement in the Futures Basketball League, a competitor to the company's own youth organization. The company just ended its 20-year endorsement deal with basketball star Kevin Durant. Bloomberg's Randall Williams reports. (Source: Bloomberg)",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
       "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
       "source": "Reuters",
@@ -1689,6 +1681,18 @@
       "source": "WSJ",
       "publishedAt": "2026-12-22T21:00:00.000Z",
       "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/korea-to-unveil-financial-institutions-for-relocation-from-seoul",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-22T21:00:00.000Z",
+      "kind": "news",
+      "summary": "The Bank of Korea’s union will hold a head-shaving demonstration to protest the government’s plans to move the central bank away from Seoul as part of a broader relocation campaign meant to ease congestion in the capital.",
       "tier": 1,
       "tickers": [],
       "related": [],

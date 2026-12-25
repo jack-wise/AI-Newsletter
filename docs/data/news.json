@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:32:16.303Z",
+  "generatedAt": "2026-12-25T21:32:55.762Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -392,20 +392,6 @@
       "summary": "A notice of proposed sale — an insider's declaration of intent to sell restricted shares (filed before the sale)."
     },
     {
-      "title": "Fermi Inc. (FRMI)",
-      "url": "https://finance.yahoo.com/quote/FRMI/press-releases/",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-24T13:54:00.000Z",
-      "kind": "news",
-      "summary": "The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...",
-      "tier": 3,
-      "tickers": [
-        "FRMI"
-      ],
-      "related": [],
-      "score": 35
-    },
-    {
       "title": "Nasdaq Composite Stock in Focus: Fermi (NASDAQ:FRMI): The Story Behind Energy Development - Kalkine Media",
       "url": "https://kalkinemedia.com/us/stocks/artificial-intelligence/nasdaq-composite-stock-in-focus-fermi-nasdaqfrmi-the-story-behind-energy-development",
       "source": "Kalkine Media",
@@ -441,6 +427,20 @@
       "source": "Yahoo! Finance Canada",
       "publishedAt": "2026-12-23T04:15:13.000Z",
       "kind": "news",
+      "tier": 3,
+      "tickers": [
+        "FRMI"
+      ],
+      "related": [],
+      "score": 35
+    },
+    {
+      "title": "Fermi Inc. (FRMI)",
+      "url": "https://finance.yahoo.com/quote/FRMI/latest-news/",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-23T00:30:00.000Z",
+      "kind": "news",
+      "summary": "The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...",
       "tier": 3,
       "tickers": [
         "FRMI"
@@ -1665,12 +1665,12 @@
   ],
   "sourceErrors": [
     {
-      "source": "reddit:r/FRMI",
-      "error": "HTTP 404 for r/FRMI feed"
+      "source": "reddit-x",
+      "error": "HTTP 404 for reddit search.rss"
     },
     {
-      "source": "reddit-x",
-      "error": "HTTP 429 for reddit search.rss"
+      "source": "reddit:r/FRMI",
+      "error": "HTTP 429 for r/FRMI feed"
     }
   ]
 }

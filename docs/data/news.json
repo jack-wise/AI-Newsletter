@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:02:28.992Z",
+  "generatedAt": "2026-12-27T12:31:58.342Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -16,6 +16,19 @@
   ],
   "xStatus": "X via open-web discovery (oEmbed) + StockTwits — official X API off",
   "priority": [
+    {
+      "title": "FRMI Jan 2027 4.500 put (FRMI270115P00004500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://ca.finance.yahoo.com/quote/FRMI270115P00004500/chart/",
+      "source": "Yahoo! Finance Canada",
+      "publishedAt": "2026-12-27T07:48:21.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [
+        "FRMI"
+      ],
+      "related": [],
+      "score": 55
+    },
     {
       "title": "SEC filing: 4 — Fermi Inc. (FORM 4)",
       "url": "https://www.sec.gov/Archives/edgar/data/2071778/000090514826005426/xslF345X06/form4.xml",
@@ -472,6 +485,19 @@
       "score": 35
     },
     {
+      "title": "FRMI Feb 2027 15.000 put (FRMI270219P00015000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://ca.finance.yahoo.com/quote/FRMI270219P00015000/history/",
+      "source": "Yahoo! Finance Canada",
+      "publishedAt": "2026-12-24T02:17:13.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [
+        "FRMI"
+      ],
+      "related": [],
+      "score": 25
+    },
+    {
       "title": "Fermi Inc. Rebounds 10% Despite UBS Target Cut - StocksToTrade",
       "url": "https://stockstotrade.com/news/fermi-inc-frmi-news-2026-12-23/",
       "source": "StocksToTrade",
@@ -528,20 +554,6 @@
       ],
       "related": [],
       "score": 25
-    },
-    {
-      "title": "'We need to be compensated': Texas Tech chair pushed Fermi America for lucrative deals - KVII",
-      "url": "https://abc7amarillo.com/news/local/gallery/we-need-to-be-compensated-texas-tech-chair-pushed-fermi-america-for-lucrative-deals-data-center-cody-campbell-toby-neugebauer-project-matador-double-eagle-rick-perry?photo=3",
-      "source": "KVII",
-      "publishedAt": "2026-12-21T11:33:28.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [
-        "FRMI"
-      ],
-      "related": [],
-      "score": 25,
-      "summary": "KVII serves the Amarillo, Texas and Panhandle region with local news, sports and weather for the city and surrounding towns, including Canyon, Hereford, Borger, Pampa, Dalhart, Dumas, Childress, Perryton, Clarendon, Texas; Guymon, Oklahoma; and Clovis, Portales, Tucumcari, New Mexico."
     },
     {
       "title": "Fermi (FRMI) Stock May Be Below Fair Value On Texas Nuclear Funding - Simply Wall St",
@@ -603,21 +615,6 @@
       "summary": "The wedding photos are in. So are the findings of OpenAI's investigation."
     },
     {
-      "title": "Nvidia’s Risky Bet To Challenge OpenAI And Anthropic - Cointribune",
-      "url": "https://www.cointribune.com/en/nvidias-risky-bet-to-challenge-openai-and-anthropic/",
-      "source": "Cointribune",
-      "publishedAt": "2026-12-27T11:05:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA",
-        "OpenAI"
-      ],
-      "score": 55,
-      "summary": "Nvidia is betting on its AI models to compete with OpenAI and Anthropic, at the risk of weakening the companies that finance its growth."
-    },
-    {
       "title": "Nvidia’s AI Model Bet Is on Specialists, Huang Says - The Defiant",
       "url": "https://thedefiant.io/frontier/ai/nvidia-s-ai-model-bet-is-on-specialists-huang-says",
       "source": "The Defiant",
@@ -643,6 +640,35 @@
       ],
       "score": 55,
       "summary": "Michael Burry is bearish on most AI stocks. What makes this chipmaker different?"
+    },
+    {
+      "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now - The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/26/prediction-a-usd3-000-investment-in-nvidia-made-today-will-be-worth-this-much-12-months-from-now/",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-26T17:01:01.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55,
+      "summary": "Nvidia stock has the potential to double by the end of 2027."
+    },
+    {
+      "title": "Nvidia’s Risky Bet To Challenge OpenAI And Anthropic - Cointribune",
+      "url": "https://www.cointribune.com/en/nvidias-risky-bet-to-challenge-openai-and-anthropic/",
+      "source": "Cointribune",
+      "publishedAt": "2026-12-27T11:05:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA",
+        "OpenAI"
+      ],
+      "score": 45,
+      "summary": "Nvidia is betting on its AI models to compete with OpenAI and Anthropic, at the risk of weakening the companies that finance its growth."
     },
     {
       "title": "TSMC Holds 75% of Foundry: Nvidia, AMD, Apple Rely - shattered.io",
@@ -755,17 +781,18 @@
       "summary": "From next-generation AI chips and advances in robotics to growing competition and regulatory scrutiny, here are the challenges facing Nvidia in 2027."
     },
     {
-      "title": "Nvidia in 2026: AI chip breakthroughs, growing competition and what lies ahead in 2027 - Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-2026-ai-chip-breakthroughs-070017535.html",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-27T07:00:00.000Z",
+      "title": "Amazon said to be eyeing Meta, OpenAI for AI shopping assistants - Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686743-amazon-eyeing-meta-openai-ai-shopping-assistants",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-26T13:33:32.000Z",
       "kind": "news",
-      "tier": 3,
+      "tier": 2,
       "tickers": [],
       "related": [
-        "NVDA"
+        "OpenAI"
       ],
-      "score": 45
+      "score": 45,
+      "summary": "Amazon seeks potential AI shopping tie-ins with Meta and OpenAI, but talks are slow amid data concerns and fee negotiations, the FT reports."
     },
     {
       "title": "OpenAI’s rogue model must do better, just like me | Brief letters - The Guardian",
@@ -901,19 +928,6 @@
       "score": 35
     },
     {
-      "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now - Nasdaq",
-      "url": "https://www.nasdaq.com/articles/prediction-3000-investment-nvidia-made-today-will-be-worth-much-12-months-now",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-26T17:21:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 35
-    },
-    {
       "title": "NVIDIA Wants to Build AI Models, Not Just the Chips That Run Them - Yahoo Tech",
       "url": "https://tech.yahoo.com/ai/articles/nvidia-wants-build-ai-models-164134955.html",
       "source": "Yahoo Tech",
@@ -969,17 +983,6 @@
   ],
   "general": [
     {
-      "title": "AI is a governance problem, not an IT project - The HR Director",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnFVZ3VxRFFaWWVlNW5nQTJETFlvNTN4UFROZnB2am9qUDhHTlE2eFFkQXZieWtPbU5JWFR6Rm1ST0k2eWIzM2NUcHZLdGhOS1M3NHB1MGNLTEpuMGlsYnNmMVdQYkR0MEtTbFFCZEZBU01DS093VVhRSzcwZ1J5Umk5UU84RXJPVjFqUzJCV292MEZ6aGV4dzBtUENNUQ?oc=5",
-      "source": "The HR Director",
-      "publishedAt": "2026-12-27T11:01:15.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
       "title": "The Book Club: ‘Empire of AI’ timely, eye-opening, and more reader reviews - The Denver Post",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN0E4U0J4ck5VaTJYa0FxVEJTc2tvMFBPQ0tHYkppM3l5ZklROFhhWThkbVk4VUJ4VGpxT19IY1N3Sk9NVjZBYXdHMDJjS2FLQ24yWEhBMWRscVBoOHVScmFJN0xVT0ZkQ21Ibl81SDNsMjVfX2dWTHBldW05cGZfOXVvWEw?oc=5",
       "source": "The Denver Post",
@@ -1024,7 +1027,7 @@
       "score": 50
     },
     {
-      "title": "Luca Guadagnino’s ‘Artificial’ and the Man-Children of Tech - The New York Times",
+      "title": "The Man-Children of ‘Artificial’ - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXlxMnlNd05CNzJoUzZPenFFTkgyU3VrcFN6R1Z2Qm5WTTNxZXk4LWZxaEE5MGRsMTluX3B5OGRtTVZMaE10TFdPYTdNUUNOVnFIVkNZZVdEQ210T04waVBBWEVwX1p4bUxpSjNIT21VUmJyUUxmLUlFTFZ1RDVQa0VKR0VPeVhRZ2ZGdEhnR040SG80ZmRETFNHYw?oc=5",
       "source": "The New York Times",
       "publishedAt": "2026-12-27T10:01:26.000Z",
@@ -1040,6 +1043,30 @@
       "source": "The Straits Times",
       "publishedAt": "2026-12-27T10:00:00.000Z",
       "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
+      "title": "China Completes Its US Trade-Barrier Investigations",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-27T09:31:17.000Z",
+      "kind": "news",
+      "summary": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
+      "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-27T09:13:02.000Z",
+      "kind": "news",
+      "summary": "The race to be the leader in the next-generation memory chips just got more intense.",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1091,10 +1118,10 @@
       "score": 50
     },
     {
-      "title": "100% of Wall Street Analysts Agree: This AI Stock Is a Buy Heading Into 2027 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUZuWlEzRlZGdHhiRnlJbE5pblBpSjFIZXpxMVptYllyNVlibVpOTWQ1djFHb29DNTY1SWo4dGZTbFhQbzUxb3ItZ21EbFdaQkpEeFltUWxGcTlrMldiWmZBTHkybE8wWXg4WldSRlhmRk11OE0zeV9feGswblFsWGt3Ql9qb3lYRXJsZ1BmMGlKb3pLUE1DWE12bw?oc=5",
+      "title": "What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkptQkh3Q0VaVFh4cXE0aHM0c1hhdkFtaGpUUlQydHh1VmVPRGdBOU13VkxjWWdiajRXa3lnVXV2VEx1Qm54VVl4QXJvM1lXZ0JJOVZ5b0FhcFl4Umg2MXdZS1lLYWNYN3hqSkphVmEyR1RpTUxwM0NWRnB4NU1ZbXRXRm5aZnByejBvb1ZweXF0VjhiX0E?oc=5",
       "source": "Yahoo Finance",
-      "publishedAt": "2026-12-27T11:40:02.000Z",
+      "publishedAt": "2026-12-27T12:20:02.000Z",
       "kind": "news",
       "tier": 3,
       "tickers": [],
@@ -1102,10 +1129,32 @@
       "score": 40
     },
     {
-      "title": "From asking AI questions to letting it run our lives: How 2026 changed our relationship with AI - Telegraph India",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZkt6eUhucFU3N1NBQ2lOVnF4UmxYckxvSHRxdXlwcUJCbDBqWXN4QUFlNEhRYU9KWHFJQU1CWkU0T0M1eGJiakNjNzVtQ3AxbWFpUy16WDV0ZUJTQjRFUDU0QmVROFVPY2NKWG1VWmpQUFJCaW5EZ1VBZDlfRnYyOXBqYnl4eFJCMzcyeTdmUVA0SEdIejI2QTRFWHpqMHlrYVhDQ2loZXhibnItYmdYNVA0d1BLNFI1OUgtTVZCQkM5QWlra0dXRHJsSlRac29jZFJSWFRESEFDY2FvZmRRdnNLSUNSWTRtYmdBaGZYRWZ1NGg5TVloYWFWd9IBgAJBVV95cUxOVXlQSC1ITXMzSmJXNzQ0bmhaeVRjUDZPNDFMUnhleDd3bHFpbGpoeDQ2UlJzNDB5NjI3X3Rzb1J1akN2S2hUVTRtU0w3dGJ5N2FiRWY0OEk3ejVVTFVpY2JpZjI4aHU1NDFuYkg5eTlfRVJObVRhdE5JZ3h6MERtUFJyR1NxOU04Y2JFUm1vUU8zRklPTVRuX0EzSlJsa2tDejIwVkRkSFowLWhyaDVIRWZTSTVFcDdZM3luNnV4Zi03WVN2ZGVZMXRVUDZQa0tXcG9mYmx2TjAyZ0h6dGVseHVaVkpHbTIzaU0wQVlxZnh6SHdkQlNBaHI3ZDFtWFZO?oc=5",
-      "source": "Telegraph India",
-      "publishedAt": "2026-12-27T11:07:38.000Z",
+      "title": "Cyberattack at Mistral AI: the French artificial intelligence giant alerts its users - French Breaches",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDN2WTBVWDBkS2w4MjZGSTJsZEVmREtlUzBlR3pmTm56OTlXbmY5TmFBM1ExeGJPTk9qYWlZUVA0b2c5c2NqMzRIamN1RzNfa0U5dEh1cTFraW5sUTJxTmNCRUhVWEI5S2FfVjIzTEdNTGJHSTNNMjB3aVZOMFIwMGs3RU5RVXAtYXY1cVE5RHdhN0lDbXpBc0M3TlB4ZUdfd0tTUFM4eGJDWXRZMTBMRC13OUYxUnBQM2c?oc=5",
+      "source": "French Breaches",
+      "publishedAt": "2026-12-27T12:10:52.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "How AI helps identify canola-killing clubroot strains in days instead of months - Yahoo News Canada",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NTFJNWlpSMzllSDNaa25NbjJZWW91eFFneWxpelNuTUR5azE3emlCY1d5R2d3bjRUYjNYSzZ6Z19MWDh2bkV4MUtTRXdaM2FQUzBod1BiczhKZmpQZFh1NUxfaTQtVkpkMWZpdzZOeHB0VUJRYXFjR2dIQVhRdw?oc=5",
+      "source": "Yahoo News Canada",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "100% of Wall Street Analysts Agree: This AI Stock Is a Buy Heading Into 2027 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUZuWlEzRlZGdHhiRnlJbE5pblBpSjFIZXpxMVptYllyNVlibVpOTWQ1djFHb29DNTY1SWo4dGZTbFhQbzUxb3ItZ21EbFdaQkpEeFltUWxGcTlrMldiWmZBTHkybE8wWXg4WldSRlhmRk11OE0zeV9feGswblFsWGt3Ql9qb3lYRXJsZ1BmMGlKb3pLUE1DWE12bw?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-27T11:40:02.000Z",
       "kind": "news",
       "tier": 3,
       "tickers": [],
@@ -1139,17 +1188,6 @@
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQml5U1h5cG9jdnpHV214UmxCMGdLbEJFaXNSZEEyMTJUWmdkYnJPc3NEb2ZDVDYzeW9NZGZlaFE4c3cyNGRUR2ZOWVppOGtiaXpGVVZvUjZPRlZsYTY5ZTBab1lqdGpBX21vdjhkMG1xbjJIUGhDaWhLb0lNWEpnMXFrRXppdTNSeEI1d2J1RWpRUm13R19SajN3U1U5R3hVVVlWcFZraENZREh2OVdIUVZWV2h2dkpGTnZvQnJ2YjFYODZNLW1TQllLc3BPQzFLTmlYZUJ4bTZYS09LbGhOLWF4TlR2SHdac1ROOTJMaXJkaUFGelhHalFLOS10VXhYbnN6UkdPTQ?oc=5",
       "source": "The Daily News | Texas' Oldest Newspaper",
       "publishedAt": "2026-12-27T05:33:13.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Japan automakers to roll out AI-powered driving systems - The Japan Times",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnNrMV9zWHZDSHpNOVhlYXlxMEFfYVJLX0hvSnZyekp5bmVoTFBEXzVRNlVrTXU1RTA5M3R3LW9JZWtUbjZZYkpFUjJRNUdQTUphbnFOTFVUWS16VkFqaEQ2akVtVjB6NHpZSUxtNzJzMXkxbjVFaXBDaXBNdW1CUHlWdko5Ung0YTJkcHRUeGtRcFhRY0dSXzhn?oc=5",
-      "source": "The Japan Times",
-      "publishedAt": "2026-12-27T05:10:00.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -1252,6 +1290,17 @@
       "score": 40
     },
     {
+      "title": "Intelligence, now at a premium: Why AI companies are reserving their best models for select customers - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmtIUWtHTWtXWmhPbXhCaG5DUUlUMlBMRV9fNi1WRFYtNUkxNHhCeEEyUUZGWDJYREdfT0JFVmZ1aW5sNDZwMjZrNjVDR0NUWk1vUWM5Q0tETnRqLXNRUi1KS2FPbmhoUm1tNkRaazRJLTBJQUVyOFFFd1k0aTZScS16clhweDlXTVFIY1NITUgybGpCalRqaFppdzhIOGVhUWdjSzhFOHZQQkt3N3RsZkoyZjhVaDAtWEhVUFpMQ3QydXhoZHfSAcwBQVVfeXFMTTZFaGdHRXhwd1lZb0RtMkI4S3NfdVZlUl93M0FlUUozRUp5ZTF5QXhfcVZxeGRXQ0xYNXVXMTdhbkFEcTZDdEZFdXBWVVNtYTljV1FvUW02aEpvdExaRjNEdTlYcURpQ3lOUVpPOUZQZ2I4Z2FUMXB1Um5HWnNuZkE2M0tiWXdpT1JwYlYxdnRXTXZFcEdfY3IyN2ZzRmNYbXhiYTUxWUh2SnBoa0paRlJ6b3BMcFhTX0JZVzZBbk1mSnZ6emRZeEM4RFdF?oc=5",
+      "source": "The Indian Express",
+      "publishedAt": "2026-12-27T00:25:53.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
       "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
       "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
       "source": "Bloomberg",
@@ -1268,17 +1317,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3R4NFhubTJLaHJ2THFEYkJGLUxMRm10LXhONmJnYzRUX2NLTVR0STg3clN1QXcyaFgzdHotUWk1Rnk1a1kzTDBjUk9KWnBEcnBUcVF0Z1ctN2c5NS1DNXM5SnhnM0RneUpYRWk4NlhpTmV3T1FpQy1nZE5ET3BPOFI2b0R1QWMtelVTSlc2OHQzWDJSMnVTRC00MGdocG1xOGk0RGloZw?oc=5",
       "source": "The Business Times",
       "publishedAt": "2026-12-26T23:00:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work - The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM244QVFab01uVHB3OTFtN1dZeEphWE9zdEo3R2M2U1IzeTcySnZuYXd4QjVVSmpSVnQ0OEJkeGpBMGl3NzAxU0pvRUdtdU9Ya0ZIR2k3RTI0UktYSEtjcmxoY3BLWmJFQmk1TEdCdW1Id2VvWXRpNFBNTDhqWGJuTTU1Nmc3Qms5VTJLa2ZwaDNSYWNqU3hOamZ2QVJuU3ZwSkZRNE1zOA?oc=5",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-26T19:10:36.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -1324,17 +1362,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
       "source": "The New York Times",
       "publishedAt": "2026-12-26T15:30:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Andy Jassy says Amazon is 'pretty far along' with some AI agents - The Next Web",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MdHV3TmI1anliYnl0ODlleGpody1oWGRZNmFKUDFmM29UalZEMC1yNkZFVmxTYV9SeUc2UGMxV1VfaWIwUWQxWUZtbk5NZFpLWm9nZ0pJUGxsS0M4QUZYaWxwMDJXNTdOdjdOR051V05mNndLa3g3SmdSY2pRYUU?oc=5",
-      "source": "The Next Web",
-      "publishedAt": "2026-12-26T15:27:37.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -1424,16 +1451,15 @@
       "score": 40
     },
     {
-      "title": "Konecta, Lenders Find Deal to Cut €1.1 Billion Debt, Raise Money",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-26T12:17:06.000Z",
+      "title": "From asking AI questions to letting it run our lives: How 2026 changed our relationship with AI - Telegraph India",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZkt6eUhucFU3N1NBQ2lOVnF4UmxYckxvSHRxdXlwcUJCbDBqWXN4QUFlNEhRYU9KWHFJQU1CWkU0T0M1eGJiakNjNzVtQ3AxbWFpUy16WDV0ZUJTQjRFUDU0QmVROFVPY2NKWG1VWmpQUFJCaW5EZ1VBZDlfRnYyOXBqYnl4eFJCMzcyeTdmUVA0SEdIejI2QTRFWHpqMHlrYVhDQ2loZXhibnItYmdYNVA0d1BLNFI1OUgtTVZCQkM5QWlra0dXRHJsSlRac29jZFJSWFRESEFDY2FvZmRRdnNLSUNSWTRtYmdBaGZYRWZ1NGg5TVloYWFWd9IBgAJBVV95cUxOVXlQSC1ITXMzSmJXNzQ0bmhaeVRjUDZPNDFMUnhleDd3bHFpbGpoeDQ2UlJzNDB5NjI3X3Rzb1J1akN2S2hUVTRtU0w3dGJ5N2FiRWY0OEk3ejVVTFVpY2JpZjI4aHU1NDFuYkg5eTlfRVJObVRhdE5JZ3h6MERtUFJyR1NxOU04Y2JFUm1vUU8zRklPTVRuX0EzSlJsa2tDejIwVkRkSFowLWhyaDVIRWZTSTVFcDdZM3luNnV4Zi03WVN2ZGVZMXRVUDZQa0tXcG9mYmx2TjAyZ0h6dGVseHVaVkpHbTIzaU0wQVlxZnh6SHdkQlNBaHI3ZDFtWFZO?oc=5",
+      "source": "Telegraph India",
+      "publishedAt": "2026-12-27T11:07:38.000Z",
       "kind": "news",
-      "summary": "Private equity firm ICG has agreed to hand control of outsourcing firm Konecta to its founders and its lenders, in a deal that will cut all of the company’s senior loans and inject money, according to a statement on Saturday.",
-      "tier": 1,
+      "tier": 3,
       "tickers": [],
       "related": [],
-      "score": 40
+      "score": 30
     },
     {
       "title": "Data centers, nuclear policy and 'techno-optimism': How NH's tech scene is evolving - New Hampshire Public Radio",
@@ -1522,27 +1548,20 @@
       "tickers": [],
       "related": [],
       "score": 30
-    },
-    {
-      "title": "The Philippines and Pax Silica—How America’s artificial intelligence ambitions are colliding with its colonial past - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWE56MlByekJId0swLWxPQWhSWXR4REl2Vl9kUm40T2VILXFQOTd3eDJLRzVDMkFjNE9hSXhTQmxoS2xCT1ZwZ3BmTVNWenZibVVlQmpFV2tBMTNxbTlLLU4xVDM1WHNnbEFsVjFFaEI2T2t3NG5rTGJVTDRLY1J2VjZ0eWIzZS00c1VJVEs3RzJMeUtWNVY2MmQySElGdmpTOElYV3IyTlJOUlNGM0hCYUE5ZVZLQUhCZkNRU0psYmpSVndrQ3Y0bzY0amxnT0VEb2xYSXJvYmxjODJLVkNYQXNIanZpbUNrZnNKNGMyVWJLekxPQUtkVm83S1R5YUVqSGFQcUFtMXJnTzBzM1HSAZMCQVVfeXFMUGdQNWMzZmh2SDliRWNqUmdSaExoSW84dzdvN2U1LWotMWxPU1d6NzN3UTEwX1pPcklBLWJJaV9RNExXU0IwT3RWWElaR1NEUURUTDJZVG1rQjlONm00VHZCQTd0MU1YSXVDeGlNR1pVaWVhSzdQV0hvUlpNVEc4ZXJwNG96M1RQOWY0TUlwVWtiUkRZWE5MT0dHTmY1elR1NUVZcWZSUHA0NFZEeXdVamU2bmhNRHR0a3VNa2VZQ0JiM2hlMlRRWmh1RFlsblg4anFBdm5TQ29qS0dZYjFiRXM0NlFNbjN2eFctUnNKMkhLbXJLVWpacHBzOHFJWm9TV20wTDdnb3FjcnJOY0c1aTVuaFU?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-27T10:00:09.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 30
     }
   ],
   "sourceErrors": [
     {
-      "source": "reddit-x",
-      "error": "HTTP 404 for reddit search.rss"
+      "source": "reddit:r/FRMI",
+      "error": "HTTP 404 for r/FRMI feed"
     },
     {
-      "source": "reddit:r/FRMI",
-      "error": "HTTP 429 for r/FRMI feed"
+      "source": "reddit-x",
+      "error": "HTTP 429 for reddit search.rss"
+    },
+    {
+      "source": "google-news:FRMI",
+      "error": "HTTP 429 for https://news.google.com/rss/search?q=%22Fermi%20America%22%20OR%20%22Project%20Matador%22&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }

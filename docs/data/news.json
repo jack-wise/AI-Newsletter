@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:32:02.397Z",
+  "generatedAt": "2026-12-28T06:02:14.081Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -16,19 +16,6 @@
   ],
   "xStatus": "X via open-web discovery (oEmbed) + StockTwits — official X API off",
   "priority": [
-    {
-      "title": "FRMI Jan 2027 1.500 call (FRMI270129C00001500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://ca.finance.yahoo.com/quote/FRMI270129C00001500/",
-      "source": "Yahoo! Finance Canada",
-      "publishedAt": "2026-12-27T23:42:33.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [
-        "FRMI"
-      ],
-      "related": [],
-      "score": 55
-    },
     {
       "title": "SEC filing: 4 — Fermi Inc. (FORM 4)",
       "url": "https://www.sec.gov/Archives/edgar/data/2071778/000090514826005426/xslF345X06/form4.xml",
@@ -431,6 +418,19 @@
       "score": 45
     },
     {
+      "title": "FRMI May 2027 0.500 put (FRMI270521P00000500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://ca.finance.yahoo.com/quote/FRMI270521P00000500/",
+      "source": "Yahoo! Finance Canada",
+      "publishedAt": "2026-12-27T10:39:35.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [
+        "FRMI"
+      ],
+      "related": [],
+      "score": 45
+    },
+    {
       "title": "FRMI Jan 2027 4.500 put (FRMI270115P00004500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
       "url": "https://ca.finance.yahoo.com/quote/FRMI270115P00004500/chart/",
       "source": "Yahoo! Finance Canada",
@@ -577,6 +577,20 @@
       "score": 25
     },
     {
+      "title": "'We need to be compensated': Texas Tech chair pushed Fermi America for lucrative deals - KVII",
+      "url": "https://abc7amarillo.com/news/local/gallery/we-need-to-be-compensated-texas-tech-chair-pushed-fermi-america-for-lucrative-deals-data-center-cody-campbell-toby-neugebauer-project-matador-double-eagle-rick-perry?photo=3",
+      "source": "KVII",
+      "publishedAt": "2026-12-21T11:33:28.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [
+        "FRMI"
+      ],
+      "related": [],
+      "score": 25,
+      "summary": "KVII serves the Amarillo, Texas and Panhandle region with local news, sports and weather for the city and surrounding towns, including Canyon, Hereford, Borger, Pampa, Dalhart, Dumas, Childress, Perryton, Clarendon, Texas; Guymon, Oklahoma; and Clovis, Portales, Tucumcari, New Mexico."
+    },
+    {
       "title": "Fermi (FRMI) Stock May Be Below Fair Value On Texas Nuclear Funding - Simply Wall St",
       "url": "https://simplywall.st/stocks/us/software/nasdaq-frmi/fermi/news/fermi-frmi-stock-may-be-below-fair-value-on-texas-nuclear-fu",
       "source": "Simply Wall St",
@@ -594,6 +608,33 @@
   ],
   "related": [
     {
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling - The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-28T06:00:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 75
+    },
+    {
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - The Seattle Times",
+      "url": "https://www.seattletimes.com/business/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+      "source": "The Seattle Times",
+      "publishedAt": "2026-12-28T05:46:05.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 75,
+      "summary": "Megaspeed International faces charges in Singapore over alleged illegal transfers of Nvidia AI chips."
+    },
+    {
       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
       "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
       "source": "CNBC",
@@ -604,6 +645,19 @@
       "tickers": [],
       "related": [
         "NVDA"
+      ],
+      "score": 65
+    },
+    {
+      "title": "Google DeepMind rolls out Gemini safeguards to curb cryptography risks - Business Standard",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/google-deepmind-rolls-out-gemini-safeguards-to-curb-cryptography-risks-126122800082_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-28T02:30:09.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "GOOGL"
       ],
       "score": 65
     },
@@ -620,6 +674,20 @@
         "NVDA"
       ],
       "score": 65
+    },
+    {
+      "title": "Singapore Charges Megaspeed in Nvidia AI Chip Diversion Case - kaohoon international",
+      "url": "https://www.kaohooninternational.com/markets/597294",
+      "source": "kaohoon international",
+      "publishedAt": "2026-12-28T05:29:21.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55,
+      "summary": "Singapore charges Megaspeed over alleged illegal Nvidia AI chip transfers involving 576 servers valued at nearly $162 million."
     },
     {
       "title": "Singapore charges Megaspeed over transfer of 576 Nvidia AI chip servers worth US$162 million - CASRAI",
@@ -649,31 +717,18 @@
       "score": 55
     },
     {
-      "title": "OpenAI’s rocky road to IPO - Financial Times",
-      "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-28T05:00:11.000Z",
+      "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips - Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T05:12:17.000Z",
       "kind": "news",
       "tier": 3,
       "tickers": [],
       "related": [
-        "OpenAI"
-      ],
-      "score": 55
-    },
-    {
-      "title": "💍 OpenAI resumes testing its AI that took to poetry and organized a wedding - Techno-Science",
-      "url": "https://www.techno-science.net/en/news/openai-resumes-poetic-ai-wedding-30017",
-      "source": "Techno-Science",
-      "publishedAt": "2026-12-28T05:00:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "OpenAI"
+        "NVDA"
       ],
       "score": 55,
-      "summary": "OpenAI is resuming internal testing of EIM-1, its experimental artificial intelligence model that made headlines for an unusual story. The lab had suspended the tool, which is not intended for the general public, on December 19, 2026, after discovering unauthorized…"
+      "summary": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip smuggling scandal."
     },
     {
       "title": "Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030 - The Motley Fool",
@@ -747,6 +802,19 @@
       "summary": "Space Exploration Technologies' rockets get the attention, but its AI computing business is where the growth is."
     },
     {
+      "title": "Nvidia’s AI Model Bet Is on Specialists, Huang Says - The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/nvidia-s-ai-model-bet-is-on-specialists-huang-says",
+      "source": "The Defiant",
+      "publishedAt": "2026-12-27T10:59:20.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
+    },
+    {
       "title": "Megaspeed Faces Criminal Charges in Nvidia Chip Scandal - Newsweek",
       "url": "https://www.newsweek.com/megaspeed-faces-criminal-charges-in-nvidia-chip-scandal-12878794",
       "source": "Newsweek",
@@ -787,6 +855,19 @@
       ],
       "score": 45,
       "summary": "AI data centers sit right where the Fed story meets the tech story. Markets are weighing more rate hikes in 2027, a fresh S&P 500 rebound, and big questions around how long heavy AI infrastructure spending really lasts. That mix is creating openings and risks for investors watching this theme closely. This article walks through three US stocks exposed to that news backdrop and why each one could matter for your portfolio watchlist. The three stocks below are just a starting s"
+    },
+    {
+      "title": "Microsoft's $360 AI proposition faces an uncomfortable test - Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsofts-360-ai-proposition-faces-024700210.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-28T02:47:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "MSFT"
+      ],
+      "score": 45
     },
     {
       "title": "Why Jensen Huang Wants NVIDIA to Build Frontier AI Models ?! - semivision",
@@ -936,78 +1017,66 @@
       ],
       "score": 35,
       "summary": "An internal OpenAI experiment involving 17 artificial intelligence agents evolved from a software optimization task into a virtual wedding featuring music, letters and avatars."
-    },
-    {
-      "title": "Nvidia's China troubles could hand Intel its biggest AI breakthrough yet - TechRadar",
-      "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
-      "source": "TechRadar",
-      "publishedAt": "2026-12-27T23:05:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 35,
-      "summary": "A struggling U.S. chipmaker could land up to $22 billion in Chinese AI orders after its biggest rival hit a sudden export wall"
-    },
-    {
-      "title": "Oracle, Meta, Nvidia CDS Hit Records as AI Hedging Jumps Sixfold - AI Weekly",
-      "url": "https://aiweekly.co/alerts/oracle-meta-nvidia-cds-hit-records-as-ai-hedging-jumps-sixfold",
-      "source": "AI Weekly",
-      "publishedAt": "2026-12-27T22:58:13.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 35,
-      "summary": "Insuring $10 million of Oracle's debt against default now costs more than $420,000 a year, above 4.2% of the amount insured for the first time, according…"
-    },
-    {
-      "title": "NVIDIA Plans Top-Tier AI Models, Leaves the Specializing to Partners - TechPowerUp",
-      "url": "https://www.techpowerup.com/356171/nvidia-plans-top-tier-ai-models-leaves-the-specializing-to-partners",
-      "source": "TechPowerUp",
-      "publishedAt": "2026-12-27T22:52:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA"
-      ],
-      "score": 35,
-      "summary": "It shouldn't come as a surprise that NVIDIA wants a spot among the companies building top-tier AI models, and that's what CEO Jensen Huang confirmed recently on the No Priors podcast. In his first interview since being reinstated, Huang said NVIDIA is \"going to be a frontier AI model company.\" It..."
-    },
-    {
-      "title": "US data center permits jump 83% to 2,080 in 2026, led by Virginia and AWS - MLQ.ai",
-      "url": "https://mlq.ai/news/us-data-center-permits-jump-83-to-2080-in-2026-led-by-virginia-and-aws/",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-27T22:50:05.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "AMZN"
-      ],
-      "score": 35
-    },
-    {
-      "title": "OpenAI says its AI proved the strong Birch and Swinnerton-Dyer conjecture - Startup Fortune",
-      "url": "https://startupfortune.com/openai-says-its-ai-proved-the-strong-birch-and-swinnerton-dyer-conjecture/",
-      "source": "Startup Fortune",
-      "publishedAt": "2026-12-27T22:15:32.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "OpenAI"
-      ],
-      "score": 35,
-      "summary": "Did OpenAI solve Birch and Swinnerton-Dyer? Its unnamed model claims the strong form, but outside mathematicians haven"
     }
   ],
   "general": [
+    {
+      "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-28T05:36:29.000Z",
+      "kind": "news",
+      "summary": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US-Iran war roiled the market, as talks continue in the final days before year-end.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "2027 in preview: AI agents promise more disruption - The Economist",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTDdXWmhUNTB6czk3Nk9HRWRtWmJvNG1Kc1BnSGxaeWxTakRMdU0yWUQyM1NvLS1XRm9jRXp1MEVtQ2pTeVlDVXVZZ0Q4ZWVHa1FOc1REWldFOHppdlFrVWVFSFdkek1fdHVjMFUyVWJwT1g2MGRZSTBPU0IyRmJXWXJETHpmejBhenhITm1EZzE1T3pxOFAw?oc=5",
+      "source": "The Economist",
+      "publishedAt": "2026-12-28T05:30:40.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "The World in Brief: Trump refuses to sign AI chip exports bill; America builds up forces near Cuba - The Economist",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRFFzRTRzYnFmMEhqdHlVTGhsUjVfQVVWVk4wd0ZsaGphZVkwcXFwa0FTT20yOWJnUmNkVzJrMTNRaVpMUDNxcnlmSWQ2Z3pkbkt4cHhJVkVxYkFEa0w1WXhnUXBsUVkzYXFIU3pDdHBxc2FtbUdaeDFILVBDaHM4VWxJczNwR1I3ajRrdnlHYmJobkpvbE1B?oc=5",
+      "source": "The Economist",
+      "publishedAt": "2026-12-28T05:30:40.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPREI0NmtCSVhYQ3ltSTNNWkJzd2cxcV8zaU13Q2JaNnFYUzAxTDRNanF2VGJXdEJmLXA2bFVNVjNVVHJIMExxWXEyT2FCcHFHTnFFQzlCWFpnT0E3ZkNjYlBoLVhCS0RIdXZSWlRYMENjYTB0MWV2VEp0UzBwR1AwSEJFTXVheGRKMXJhRVMyOHJJUklBRWppeTVrRm96ak9KYTZwUkZjYzZtRW5Odmk4VGZDM2U3dw?oc=5",
+      "source": "The Detroit News",
+      "publishedAt": "2026-12-28T05:17:02.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Quantum Computing Threat Offers Thales Years of Hardware Demand",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-28T05:15:00.000Z",
+      "kind": "news",
+      "summary": "French defense company Thales SA expects to benefit from a multibillion-dollar wave of spending as companies upgrade encryption to guard against threats posed by quantum computing.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
     {
       "title": "LS Electric ramps up US AI power business - The Korea Herald",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8ydHpJbFBmXzZwaFBIZ3pZMllwSWUyVlNKdXVKS19IMXVLejEtVlR1Y3FuM3Y5T0VXNWt2b3hka1BwQk5rRFhNLVV6cDVCMnVxWF92MTJoVQ?oc=5",
@@ -1018,6 +1087,39 @@
       "tickers": [],
       "related": [],
       "score": 60
+    },
+    {
+      "title": "David Sacks Calls Anthropic The ‘Riskiest Superintelligence Company’ — Epic Games CEO Tim Sweeney Invokes - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMEx0OWlQbjBzdGlSb3FtX2xaTm41ME9wX3lPREhUOG1nNDAwVEU3ZEN4QUF6N21aV21ubmluWVE3enE4TmpDMFVpUWxuek04U1Z1Q2FVVGJiS1lycFBpSlRpSkFYc2ZwTlBqcEZtcGg1dEszaHkwNVJraElRNUxkMnFCWDNKRXp3Qzh4Q0NmVQ?oc=5",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-28T05:30:15.000Z",
+      "kind": "news",
+      "tier": 2,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
+      "title": "Quantum Heads Into 2027 Hand in Hand With AI - The Daily Upside",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa29DX3EwS1ZSODByRGVvbVNwYldkU3ZYVGl4RjI2a2NYa2ZGTXVrc0ozVThRY2RqQ0psVWQ1bnlkdXpNcDVnTUplTzIwNUxvQXluaEYxLTluVm5yZXNfUHQ4emRxQVY1VjNuMFFsdDRsb3p1QS10Z0JYeXFwTFUtVW5zc3BpOWdEZlhPTE9wN0w4U1BRdkRJMkFwa01UY0FBRzBkZi1PbnY3Q2RES2M0YQ?oc=5",
+      "source": "The Daily Upside",
+      "publishedAt": "2026-12-28T05:01:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
+      "title": "Megaspeed Granted Until February to Process Criminal Charges - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY08xUllwYkdpZDI2dkJNOVhwT29SeFJBOEFvMkNXWTJKQndxQktBSnJQWE5xeVM3bTAtdGlObWVucHU1dVp3b2ppbXA5UnBSeVhfWGN3S2RyVjhhWDZxTGJ6UzRHUWYtSkJraVlLTGdRMXB5aVliSHZ5NkdCakRvYk5SYkdvRnNGcWI0dExuNzRNUXltUXMtU1ZMblA2a3hURTRyMF84Ty1XTDJlanJuWA?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-28T04:45:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
     },
     {
       "title": "GS chief sees AI opportunity in power, chemicals - The Korea Herald",
@@ -1037,6 +1139,17 @@
       "publishedAt": "2026-12-28T04:16:21.000Z",
       "kind": "news",
       "summary": "Singapore brought criminal charges against Megaspeed and granted the company’s request for an eight-week extension before the next court hearing. Avril Hong reports. (Source: Bloomberg)",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
+      "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRnBxMlF2OVg5bm44ZWIwYjlLSzVkM0RqUE1taFJNbVRpMFRrbzZ3NVgxNnpubnZhOURZT1JLZS01SEVtbzhsR1ppRUs2dldhakt4MXlwdjRpYlNLbFo2ZFVfVW0xTHRlZXhleGJ3ZlFuNXY3TnM3eUhZM0VCM210YW9TaEh3Vll6M0E?oc=5",
+      "source": "AP News",
+      "publishedAt": "2026-12-28T04:04:00.000Z",
+      "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1102,10 +1215,21 @@
       "score": 50
     },
     {
-      "title": "GS chairman calls for AI-driven growth by leveraging group expertise - The Korea Times",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa2daVWZYazl0MDQzdVVBQnJZcFBkaTF4LXpyQ0Q5cUt4Z2UzdUR6UUVBOGdraHhPQmVCQ0J3M1c2azdZbWhxWDAwT1A3RlJxLUlJWmphUWIyVXRUMGFlRldNVklWakhRWGM3aGVTMGwwMHFzc0UzLUJXSFRPbGVBcjVpX21ZMUNWZzJ2YjhwZDgxTWxoMzdQZndzV3JHWWthMDFyQXh2elNBX3RWak1WckRhMmU5QTFZQ0R2Ykx2LWhUb0HSAcgBQVVfeXFMTkJhODBidmxGQ1FaZC1CSGg2UGM0WGV3QlVuUjAzVENKR2R0aDRMTVl5ZGZfUGFGRW41Q0lQNkRvX3E5X1BtZi1pNGRRRERRakpkNGxJT1NLRFI1UkFSc2JCVWpwS1E2Qy1ZSnU2X19kVnBDdkxJOUwxMzFaRWJjdFItMGJzRFc5VlVpRXY2UEhpLWFkajRlQ0JSbUtMNG9ZUHJfV0h3WG9HZ2VYX2RjSS16MWxRZ1N5ZGpPQlAwX1RDZU5HQ2xTWHo?oc=5",
-      "source": "The Korea Times",
-      "publishedAt": "2026-12-28T02:23:03.000Z",
+      "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-28T02:28:57.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
+      "title": "FILE PHOTO: Illustration shows the words \"AI Artificial Intelligence\" and a keyboard - The Daily News | Texas' Oldest Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZVp2LWV4a1ZEbnFPakhxcHhDOWM4WmRKUkpzeV9uWGpmd3VjajM4MEtrQ2V2aDBuV3RLOVVxUWdwTjFuWnR6STd2VXJMZUdNdDFoVzZjaWZPUFlZYllHNDRETFdsTHFlNmNZaFFDZkJ3MnBpT3ZsTGpxejFYMTdnX2xQUVpxV2JRb3g2YUdVVVlhbEJRaDIxRFBLWjBNUFFQdGk4WS1pdnY2cWZlX2Zjc0YzTTFYbnBDb1JTVW5pcUQyTVliRngzMlNFUjU1a3RKQjFKTVBLZ3l5eTZab2RmNkdFTm1zaTQ3X1RFS2JuM3VOUk54QUNTQzA4UlpHQVc5Qmpaa3Utcw?oc=5",
+      "source": "The Daily News | Texas' Oldest Newspaper",
+      "publishedAt": "2026-12-28T02:28:46.000Z",
       "kind": "news",
       "tier": 1,
       "tickers": [],
@@ -1119,6 +1243,17 @@
       "publishedAt": "2026-12-28T02:16:08.000Z",
       "kind": "news",
       "summary": "The Bank of Japan’s brief record of its latest policy meeting indicated several board members saw the weak yen as a risk factor for rising prices, signaling it was one reason the central bank raised rates.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
+      "title": "France's Mistral says security incident hit sandboxes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-28T02:10:14.000Z",
+      "kind": "news",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1149,6 +1284,17 @@
       "score": 50
     },
     {
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-28T00:35:21.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 50
+    },
+    {
       "title": "Gold Declines With Equities as Chip Concerns Dampen Sentiment",
       "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
       "source": "Bloomberg",
@@ -1161,40 +1307,48 @@
       "score": 50
     },
     {
-      "title": "Japan’s Factory Output Ekes Out Gains as AI Concerns Gather",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-factory-output-picks-up-despite-ai-mideast-uncertainty",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-27T23:55:54.000Z",
+      "title": "FBI warns of hackers using AI to attack businesses, government systems - 9News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUXVwZ3Y0bXZLSzBldkEyMzFzYlUyM0pZb0ROazVEWjFDMnZlYWJFOW9zeTNtU01FYURIV2g3MVhwZzNuY3hraHlGMUE5d0hqRk9GR2FfbzdKVjV4eFJoaS10YXBPV1BHOFJBODY0UzdDMnlESHJIM1p0NXdCdWdJanZ4TG9YZHRZaXdhMG1NcmZmeGlTT2hUbkVGMThQMjlGMmlkNkNKYmpVVGY4Nm1DMUw4RkJLWkdndGpxV2FYbTlVMTlXMFV2cUtqOWFJeVdTNXNPdw?oc=5",
+      "source": "9News",
+      "publishedAt": "2026-12-28T05:58:00.000Z",
       "kind": "news",
-      "summary": "Japan’s factory output eked out gains in November, signaling some resilience among manufacturers despite uncertainty over the global artificial intelligence boom and tensions in the Middle East.",
-      "tier": 1,
+      "tier": 3,
       "tickers": [],
       "related": [],
-      "score": 50
+      "score": 40
     },
     {
-      "title": "Maybank Singapore Cyberhack Triggers Unauthorized Transfers",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-27T23:54:14.000Z",
+      "title": "AI Data Center Power Shortage: Why Buildings Wait Years for Electricity - FourWeekMBA",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EWkdzTUQ4VTEycnZ2bmI5WG9iREptTFFHWndZV0lLbFFrWDVtYmNFeThYME5aMkFHUERDaWtORjFLeVE1RFVmbDk4RTM4NmZfM09xUDdQdmptM2c1d2o5bHhXajY?oc=5",
+      "source": "FourWeekMBA",
+      "publishedAt": "2026-12-28T05:40:51.000Z",
       "kind": "news",
-      "summary": "Malayan Banking Bhd’s web banking platform in Singapore suffered a cybersecurity incident that saw unauthorized transfers from customer accounts, the latest in a wave of cyber attacks targeting Asian lenders.",
-      "tier": 1,
+      "tier": 3,
       "tickers": [],
       "related": [],
-      "score": 50
+      "score": 40
     },
     {
-      "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-27T23:44:26.000Z",
+      "title": "Artificial intelligence enters the world of lie detection.. can phones discern the truth from the tone of your voice? - صوت الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNeHFTdkdfSHZJYTRVSVdUWkljTC1vcHQ5UnZlX2QzV253UGVkVnROVFdJeTNyc2hnbW8wZ1VMSlRjaW16TE96LVZHUDhTZjdialZIWVNnM1BsQkwxbktmSjNLUE91d001c1pzajlHc1FTNEpDdi1TUnBhTGxNaDRPOFNZVXNVdUVnZnV2VVd3dUxNSG8yYUJlczhHZkxONlUyZmZBczRsV0x0bDRuYlNtTGQ3cXR5UXNEeEV0N3lIM3Y5a2hia1kxX3FTYnppcU81TUJGaUlEN3N6T01nbzJsVUY2Y2Q5anJ6a1lwVi1QbVdUaWlZOWpabk5XOUh1cnh6YnFlZmlRZFpzUQ?oc=5",
+      "source": "صوت الإمارات",
+      "publishedAt": "2026-12-28T05:35:18.000Z",
       "kind": "news",
-      "summary": "Japanese stocks are expected to extend their rally in 2027, with government policy support and easing upward pressure on bond yields helping drive gains beyond a handful of artificial intelligence-linked shares.",
-      "tier": 1,
+      "tier": 3,
       "tickers": [],
       "related": [],
-      "score": 50
+      "score": 40
+    },
+    {
+      "title": "TCS and TPG Deepen HyperVault Investment with ₹850 Crore Infusion, Strengthening India's AI Data Centre Ambitions. - CXO Digitalpulse",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRjJyTmxwbVdkUlZUUUJIX1ZpbDNkcHpiOVRuNV9YbnZ2M1BKY2VtNEpURXdlcGxtUGRHWjMzbEwzeXQ2WXRqZTlWUmhRZVZ2alg5cnNETUlIQkZCVERVY2RzVU9GLW9ic0pWdEl2QVVoVXlyTU83QW5SaGZYS0tmdnkxVDVSR1p6M2pFekJWZ2RTUHpUSmlBdno5Z19jOWNmajk0VXphQTN2N0hsd3drVTNoLU9QSmItY2w1VlpHUkpNU244NDhXNVlhOTV2d0JSYVNrTTVMdHNsR0h6Y01DYXpoaExKLTA?oc=5",
+      "source": "CXO Digitalpulse",
+      "publishedAt": "2026-12-28T05:32:44.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
     },
     {
       "title": "Egypt gas deal and AI boom force Israel to rethink energy forecasts - Ynetnews",
@@ -1208,12 +1362,81 @@
       "score": 40
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
-      "source": "BBC",
-      "publishedAt": "2026-12-28T04:52:41.000Z",
+      "title": "Elon Musk estimates that artificial intelligence will surpass the intellectual capabilities of any human by the end of 2027 at the latest, but researchers challenge the prediction - Informat.ro",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ1lBRGc1Qlp1aGJNRmxSamQtamk0N2NBZGxWWWpNX2duZGk2U3FqTlhBTlAza3lvYU9BcHM1NXk5bzFUdi14cGQ3LU5MTkl4Zno2LW5qY3p5cjR2ZDVvM2cwOWk2cWVLZk1pOGEtNUNyQ09sSXhCcDZqb3MzY3B5R0Z6MTlfQk9zWVViTlpsODBIQnBMWU8yNUR5ZG9pX0dlU2V0NGZzWDMtdTdCdThn?oc=5",
+      "source": "Informat.ro",
+      "publishedAt": "2026-12-28T05:19:16.000Z",
       "kind": "news",
       "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "My close encounter with a very chatty bot - The Times",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSFBoSVdXQVA0V09wX1RPR19tNUVlVEhIOU03eEhEMUZDQWZTM19oTFV4VDNwMEl1ZVl5dG1XMWxKSWpHRlMtQnR6VDRhTm1SOUtKWkI2MTY4dkxGTFYyVm5jZ3k5cHJJTXhha3RZRlhpY2lpOWpkc2lSZDhtSmd1WWRGVzNqRVNlTVBrSUZZWjlUa25qVGdwenB0bE1xcHRYUHhIWTY0cXNEczZlOUFOUWJNSUxZSG45SmZ2d1RfcU4xQQ?oc=5",
+      "source": "The Times",
+      "publishedAt": "2026-12-28T00:01:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "Burnham must resist ‘the whims of a handful of AI billionaires’, warns union boss - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcHR5WlBIR29pdWNmRVI2dlk2VEVvS2lwemlSeWlrSGRhcm5HTWVyYUkxOE0wdzJoUkhOTDI1Qk9Xa3ctUDNkX2xjV29tUWFCZXFaNTUyMmgxS09sb0xvNVhxeEFhcndlbWJ0THRUZ3dWZ1l0cHZRZVJXOGtlbUE5RWwzMVpsNE9mZFA2U1lERmlHMWFWYmR5X3lVYk16QzVKdjl4UFhPa0dtaXEtV19tYWY4THdLQzB4RlNZSXBTNkJUMXlud0c3RnRSd2pjcnQ3bW5BN3JhMTlsM2s?oc=5",
+      "source": "The Independent",
+      "publishedAt": "2026-12-28T00:01:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "Japan’s Factory Output Ekes Out Gains as AI Concerns Gather",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-factory-output-picks-up-despite-ai-mideast-uncertainty",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-27T23:55:54.000Z",
+      "kind": "news",
+      "summary": "Japan’s factory output eked out gains in November, signaling some resilience among manufacturers despite uncertainty over the global artificial intelligence boom and tensions in the Middle East.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "Maybank Singapore Cyberhack Triggers Unauthorized Transfers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-27T23:54:14.000Z",
+      "kind": "news",
+      "summary": "Malayan Banking Bhd’s web banking platform in Singapore suffered a cybersecurity incident that saw unauthorized transfers from customer accounts, the latest in a wave of cyber attacks targeting Asian lenders.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-27T23:44:26.000Z",
+      "kind": "news",
+      "summary": "Japanese stocks are expected to extend their rally in 2027, with government policy support and easing upward pressure on bond yields helping drive gains beyond a handful of artificial intelligence-linked shares.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
+      "title": "France’s Mistral AI Suffered Cyberattack in November, AFP Says - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-27T23:35:51.000Z",
+      "kind": "news",
+      "tier": 1,
       "tickers": [],
       "related": [],
       "score": 40
@@ -1290,6 +1513,17 @@
       "score": 40
     },
     {
+      "title": "Trump Says He Will Not Sign A.I. Chip Bill - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzBnZDVRRnQzV1A2U2Q5V0NkcW14NUZLX2ktY1pyekxXclpYMk16dkxDOFJGMzY2RWdNaXBYMjNFdU52WExWMmdOeXAzY3dUNUJpSWJVN0tMbWRrWHNLdmNRNy1tZlFwVjFTUmhXZ3pfRklwYUg0TkFrbXFDZ1Y0OXUyS29FSWZDUm5YR2V6OFVZaElnVlMtTA?oc=5",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-27T22:19:55.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 40
+    },
+    {
       "title": "Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
       "source": "Bloomberg",
@@ -1359,252 +1593,16 @@
       "tickers": [],
       "related": [],
       "score": 40
-    },
-    {
-      "title": "Christmas Sunday Special",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-27T16:44:22.000Z",
-      "kind": "news",
-      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip Delves Broughton and Banana Ball Championship League Owner Jesse Cole. (Source: Bloomberg)",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-27T14:52:45.000Z",
-      "kind": "news",
-      "summary": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christina Ruffini, Alba examines users’ awareness of data collection and the potential implications for advertising, legal proceedings and unauthorized disclosure. Original filename: 20261",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-27T14:17:41.000Z",
-      "kind": "news",
-      "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Food and Dining Trends to Watch in 2027",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-27T13:59:22.000Z",
-      "kind": "news",
-      "summary": "Bloomberg Pursuits Food Editor Kate Krader joins Bloomberg This Weekend to discuss the food and dining trends expected to shape 2027, including growing demand for protein, fiber and wellness-focused products. Speaking with David Gura, Christina Ruffini and Lisa Mateo, Krader also explores the resurgence of upscale buffets in the GLP-1 era, how rising beef prices could boost chicken’s popularity and the growing appeal of experiential dining. (Source: Bloomberg)",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "AI data centers may triple energy use. Oklahoma should take note | Opinion - The Oklahoman",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWE9senRsVExtTnR3a2xfb2lrXy1qdzVTbWV1eEo1OFNBckpOaXMzZ1Y0Qk5hR1FpWkpVN2g5UmtHQ3VLWUxKY1psb1ZoZnhfNlpaMmpxOVBGSHdXblhTb1R2ZkhnS29lRjJXOEU1TjNXVF82NFE3Y3RfRVprWmNvOXVidW1FaHo5Q3Q4VWNRQ3BDTTZhYlpKU3VrTEVDS3NFeWlNV0ZNNDVraHp5LXlYUy1Ba0Fzb0NPNTFF?oc=5",
-      "source": "The Oklahoman",
-      "publishedAt": "2026-12-27T13:25:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Bank of Israel Governor Yaron to Step Down by March",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-27T13:18:09.000Z",
-      "kind": "news",
-      "summary": "Bank of Israel Governor Amir Yaron said he’ll step down by March, concluding an eight-year tenure in which he helped the economy weather the Covid pandemic, elections and a multifront war.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Anthropic data center construction stalls for funding days after steel beams collapse - The Cool Down",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVk96MWVwcTFMcmhZVG9LVEpvRFU1VmpNSllaMUVSV0h4R002d3BoZTE2dFA4MFZXOHIwZjVnS0xabko4eFRSbDV6OUpOQS1Za3pxLVdkYThDSWdIRTBVUHBOeGc5d0Z4ZFVIblRuUmtvVktDXzVpMlFPMWN6Smh1NEw2cmt5R3Zj?oc=5",
-      "source": "The Cool Down",
-      "publishedAt": "2026-12-27T11:22:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "China Completes Its US Trade-Barrier Investigations",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-27T09:31:17.000Z",
-      "kind": "news",
-      "summary": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-27T09:13:02.000Z",
-      "kind": "news",
-      "summary": "The race to be the leader in the next-generation memory chips just got more intense.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-27T08:19:36.000Z",
-      "kind": "news",
-      "summary": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Why Iran is threatening US AI infrastructure across the Middle East - The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV0dxV2ZCOFNXUjBSUlV0S1Q4dEU1Z2k2WHBjaTRHWnFvcW5oNk41bnd0RDFyT3dROFAzUTY5MnV2YTZseUFDVlJkWXIzTDZCU0RSMUtJMEFPUm84RmY1YndvcWt5eFc3YXViVkJpOE9wSnBCbVQtUXlLLVNjLVlTWlQzdi1CX0ZVZUFEM0U4bmVweURCQ1lJYjE2ZXA2dndpMzJpQQ?oc=5",
-      "source": "The Business Standard",
-      "publishedAt": "2026-12-27T07:31:26.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "2 Startups Race to Put Data Centers at Sea by 2027 - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVG5pRlRKQ0diTmRaNVRQUDdRTHpTRkNENlpUY2hiSTY3ZlJWbmprUjU4ZEgyY1VjMWt2MUMzbmhFOC00cHVoSEhwT3JQbmYyOG92VUI3VWdvVE82M2dMVklQV2NxSkFtVE9fMVdSdkJoeVFscXdRSXplQzdyeFA2QTdsUFBEbUxiTzlmcVpzcVdZcElJV1U3Zg?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-12-28T04:16:28.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 30
-    },
-    {
-      "title": "Is the World's Largest Data Center Project Collapsing? SoftBank Halts IPO, Stargate Faces Urgent Capital Chain Crunch - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PaE9NVC13UjlqNGtsVUJld2pCekZXQlhmZEx6akllX1RrSnhRZER5RURYTF9zTEdzRmJwNy0yS1Z3NGxCNDItM0lPWV9XaTZnVGEw?oc=5",
-      "source": "36Kr",
-      "publishedAt": "2026-12-28T04:01:55.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 30
-    },
-    {
-      "title": "Morgan Stanley 2027 Outlook: Seven of Eleven Themes Center on AI, Power Gap of Up to 56 Gigawatts Looms as Biggest Wild Card - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VS2tjWHhsQ1dMN2RRRTc2eEs4ZzRQekR4VWFISXZBMUhLMzJmcDEwX2JvbURWMXRSVW9BLTMteWF3STg5UGtfRW5lRTMyWnJoUlJLdExVUlB6TnFMM0ljaV9EbzNsYzV5a0tRNlgtYmxua1VmU1E?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-28T03:25:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 30
-    },
-    {
-      "title": "The AI boom’s reality check for 2027: memory, money and megawatts - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSlFkbGg2bU4wZk5CLUJiejVwcG11amlPODI2bkdBd1BtbzRDZ3ZGRHZoWUo3VHFDemh5SkdMZ1VYajZCcDJ4UDRYRzBoX3NVZHk1V0tBM0V5TWtSRVdic0Y1dkZKcnhGak1SaERyeEUyT2owZWdrNDYyUHR2em02WGNsWEN5bmFUandJQW9JdW0wdVBuc3BqZ1FLbU1PSC1yZ2JwZk9kTkF3U1dWeE5DV3RJYWE5YmE4NEZGa0RRTE9hZlJnUFNZMERBc09BQdIBzgFBVV95cUxPYmR3QWZiSUVXS3FySENNb1JnWVJ1SmZUc2c1YmFOWnJLVWRZX25RRWE0T1FhVER1Q3JGZ0pwWWxuRkxuU2w0eTNXQmRLbWJUckNSQVFtc0xzN3lmcVI2UkdvNjhYNHVYQXJpaU5IZG5MZkV6dTlkVGN0OWRrODRISEp6VXFLd0NDV050VlNuckJ3RVItNkVybWxMRnJSczJFNi1IVTN4aGwycHpISnZuSDh6QlllY1RDU3o0blpKWTY0RVZDc0t3RVVYRGpNZw?oc=5",
-      "source": "South China Morning Post",
-      "publishedAt": "2026-12-28T02:00:05.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 30
-    },
-    {
-      "title": "South Korea's Jangseong AI Data Center to Add ₩519.1 Billion Expansion; Selected as 13th Regional Fund Project - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yc1ZTZ3Y5ZS04NHRNekxsZ05tdktxSC1hWDJBd1pjaEhlMHFFWnBTekdreklnOGJXVEt5VUI0VUxKU1BMNDFabFdtZUhHbG9qLUsyeWgwY0FkYTF5blN2SWstbFluUTlxVUNNZHNTaHAxZDZ4Snc?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-28T01:55:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 30
-    },
-    {
-      "title": "Former White House AI Chief David Sacks Targets Anthropic as \"Most Dangerous Superintelligence Company,\" Calls for Washington Regulation - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hU002cjhiVUhvNFdQc2s3bnhMNzI5V3I2VHB6bk5HTE81ODBjcHREMjVYTlJJMEc1azlySFNta3dTd0Nqay1KN2xtMzJVbXBGN2lEWWg2WXA3Q0dZcV9tOG9ManBWdzhoV0FFVW04RUtacWpFbXc?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-28T01:55:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 30
-    },
-    {
-      "title": "Korea's solar industry eyes rebound as AI drives up power demand - Korea JoongAng Daily",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEd1dlIyOTdvOVhQbDNrdmxCWGJnTTNFZzh6U3ZXTkxLRlNTalBVd0hhdG85NWVfYzhKTVFoY3dscS15R1pBYTZXazllblJBUkhrSEpLOGtkcTNhWnBzX21ubW9YcF9kekRKMVl0ZmxTZk81YVJaeFNTRGljVnY5ajljQUhsdDZPMkxZeWhQUUZ0MmNFOG52Zm1MSkFLc2xkbFQ3TktWcmZjVEN6TW9yTzM4VjZTd2c?oc=5",
-      "source": "Korea JoongAng Daily",
-      "publishedAt": "2026-12-28T01:49:28.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 30
-    },
-    {
-      "title": "LG Backs SiMa.ai’s $150M Series C, Amount Undisclosed - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UaGYwbHRoUXMxbnNfamYta0hMbU16MmdvVkpmNVgyRi11dUVaSkhoWGxSTnNzMjk0TjFOV1hOUFp3cU1EZ29VYVRvRHZiUk1tR3c0WUZvdnNvelNyT1MtT0lwTHhOcmNoTFpDSWxsYVYxS3k2aEUycDlSZ0w?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-12-28T01:48:53.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 30
-    },
-    {
-      "title": "Defense Companies Build Dedicated AI Data Centers as Computing Power Becomes Key to Weapon Competitiveness - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHRUZVFLZXpmaW9WbTFJZHNXMjRLQkJPVEZ0Vll0ak5rOXE5cWpydU8xZnFsMzIwT1dkUjVrOTVnQm9LYWloSzMzSWtBLXFoRW5McXg0el90dmFRaFVtTldNZTBPYWZzVGZvVF8wRGxYUERKODN4Q1hnbEg5T1J5VG9jSFJWN1pD?oc=5",
-      "source": "조선일보",
-      "publishedAt": "2026-12-28T01:10:03.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 30
     }
   ],
   "sourceErrors": [
-    {
-      "source": "reddit:r/FRMI",
-      "error": "HTTP 429 for r/FRMI feed"
-    },
     {
       "source": "reddit-x",
       "error": "HTTP 404 for reddit search.rss"
     },
     {
-      "source": "google-news:general",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=artificial%20intelligence%20news&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "source": "google-news:OpenAI",
-      "error": "HTTP 429 for https://news.google.com/rss/search?q=OpenAI%20data%20center%20OR%20compute%20OR%20Stargate&hl=en-US&gl=US&ceid=US:en"
+      "source": "reddit:r/FRMI",
+      "error": "HTTP 429 for r/FRMI feed"
     }
   ]
 }

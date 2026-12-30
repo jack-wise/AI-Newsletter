@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:32:23.914Z",
+  "generatedAt": "2026-12-30T03:02:11.938Z",
   "siteTitle": "AI Newsletter",
   "tagline": "AI & AI-infrastructure news, refreshed every 30 minutes",
   "priorityTickers": [
@@ -581,19 +581,6 @@
       "score": 35
     },
     {
-      "title": "FRMI Jan 2027 0.500 call (FRMI270115C00000500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-      "url": "https://ca.finance.yahoo.com/quote/FRMI270115C00000500/chart/",
-      "source": "Yahoo! Finance Canada",
-      "publishedAt": "2026-12-27T10:54:27.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [
-        "FRMI"
-      ],
-      "related": [],
-      "score": 35
-    },
-    {
       "title": "FRMI Jan 2027 4.500 put (FRMI270115P00004500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
       "url": "https://ca.finance.yahoo.com/quote/FRMI270115P00004500/chart/",
       "source": "Yahoo! Finance Canada",
@@ -665,6 +652,19 @@
   ],
   "related": [
     {
+      "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips - The Information",
+      "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+      "source": "The Information",
+      "publishedAt": "2026-12-30T02:39:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [
+        "OpenAI"
+      ],
+      "score": 75
+    },
+    {
       "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
       "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
       "source": "Reuters",
@@ -675,7 +675,7 @@
       "related": [
         "NVDA"
       ],
-      "score": 75
+      "score": 65
     },
     {
       "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code - Bloomberg.com",
@@ -758,6 +758,34 @@
       "score": 65
     },
     {
+      "title": "Google's AI Chip Production to Rival NVIDIA's Next Year - 조선일보",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/30/W4UKTFSCGVDVLPBH5YPXEF4GBA/",
+      "source": "조선일보",
+      "publishedAt": "2026-12-30T02:11:12.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA",
+        "GOOGL"
+      ],
+      "score": 55,
+      "summary": "Googles AI Chip Production to Rival NVIDIAs Next Year Googles TPU sales and AI-driven software migration weaken NVIDIAs CUDA dominance, reshaping the HBM market"
+    },
+    {
+      "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal - Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-30T02:11:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [
+        "NVDA"
+      ],
+      "score": 55
+    },
+    {
       "title": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes - Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/ai/articles/aws-raises-nvidia-b200-rental-020534426.html",
       "source": "Yahoo Finance",
@@ -825,19 +853,6 @@
       ],
       "score": 55,
       "summary": "Anthropic is ramping up its purchases of custom AI chips."
-    },
-    {
-      "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-29T19:17:00.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [
-        "GOOGL"
-      ],
-      "score": 55
     },
     {
       "title": "Nvidia Bull vs. Bear: What Has to Go Right (or Wrong) for the Stock in 2027 - The Motley Fool",
@@ -991,21 +1006,6 @@
       "score": 55
     },
     {
-      "title": "Google's AI Chip Production to Rival NVIDIA's Next Year - 조선일보",
-      "url": "https://www.chosun.com/english/industry-en/2026/12/30/W4UKTFSCGVDVLPBH5YPXEF4GBA/",
-      "source": "조선일보",
-      "publishedAt": "2026-12-30T01:09:37.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "NVDA",
-        "GOOGL"
-      ],
-      "score": 45,
-      "summary": "Googles AI Chip Production to Rival NVIDIAs Next Year Googles TPU sales and AI-driven software migration weaken NVIDIAs CUDA dominance, reshaping the HBM market"
-    },
-    {
       "title": "Google Scales Up Chip Business to Challenge NVIDIA, Launching 700 Billion Yuan AI Computing Power \"Star Wars\" - 36Kr",
       "url": "https://eu.36kr.com/en/p/4133966429480449",
       "source": "36Kr",
@@ -1061,22 +1061,54 @@
       ],
       "score": 45,
       "summary": "Nvidia joined 139 startup deals in 2026, according to TechCrunch's year-end tally of PitchBook data. That beats its 67 deals in 2025 and 54 in 2024…"
-    },
-    {
-      "title": "OpenAI's AI Agents Got Married and Created a Daughter - Dapper and groomed",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Sd0VHOUtWYzZUQ3BoZmp5dFdoUVg4ZVZQSHpybDVjMEZBSktMc1BmdjRkTW0yN21HbWhwMm92UHZRVG4wb0hOaXBKSmVhLWpaSXd4U1ZwTGk2di0xR0Y1MkE4bzBiRV9peXUtdmFJbFBfRktu?oc=5",
-      "source": "Dapper and groomed",
-      "publishedAt": "2026-12-29T23:49:34.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [
-        "OpenAI"
-      ],
-      "score": 45
     }
   ],
   "general": [
+    {
+      "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-30T02:47:24.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Meta AI chief apologises for using dehumanising slur - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDBTbUZFZ2xHMFVWY3lUa2g0MTJMdV9nRWxudUdsV1A1TFBjbXBrbklURmtwaVRVeURoeXBIOUU3Mmdlb2xnMW1ld1hER0s3dUtaRzR5akd2Z21ZUW1CbjRpMWFWUzVRN1pkZ3hUR3VtcUFrYldPaGlyb2lUc013NzB1S2RCTkNjU2tTTFFqN0o4dUI2WF9aZjZ0U1NjMmExZW9LWll5b0RuNFFmd1ZKcjB1cjVWWE1RVEg2T0hRQnRBUEZPSGNMWEhaNFhfVHJN0gHWAUFVX3lxTE02Uk5XbG1BbGNfM3RNV01RRkFKeUh0TmtxQ25HcTl3R2NxNXB5WFhnekZPSVhtX25YR195V2U5cnMxNW5vMGM2MG9iQ3QzbVpvLS16WDRwd1RYVl9UT1R2RDBrbkVQYkpsRWowbDV6cU9NLW5wRlRyRkNsek1qLUJmNTVhNTJYNHZaOVhxSmpwUy1pQjJQUVl0bzh1cDlXV2R0Qy1oSHFSelhTc0c0d29VaEt6VFVLREljTmdXMGplX1pZZFFsOXFPbE56WFd1TUxTTjBiNUE?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-30T02:43:51.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-30T02:30:58.000Z",
+      "kind": "news",
+      "summary": "Reliance Industries is headed for its worst year since 2011, shedding more than 20%.",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
+    {
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNVTWFUakJZR1phaHRiYW1rZHdsWjRLQ2FyQlBEMHpndnNpR09XRVRsYWcxa0cwcGI3NjZTNjBYQmZBLVI1T3VvVTEwdnNCZ2ZNYTBNQ2xwNktXMGlxTEJlTVhOY0RibnpkVW5vTUd1bGQ2V0dlQlhkcUY5X1dwME8tVWNmalhKQXpxV2kzNWVqYW56ZzF1MlBmSEhuVkw1WmpSRC1aZkl3aWFKZEp6NFhJaTU?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-30T02:30:00.000Z",
+      "kind": "news",
+      "tier": 1,
+      "tickers": [],
+      "related": [],
+      "score": 60
+    },
     {
       "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
       "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
@@ -1087,7 +1119,7 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 60
+      "score": 50
     },
     {
       "title": "Ukraine’s drone chief is getting worried about AI use in warfare - The Japan Times",
@@ -1205,17 +1237,6 @@
       "score": 50
     },
     {
-      "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-29T22:50:13.000Z",
-      "kind": "news",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 50
-    },
-    {
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work - The Verge",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWh4aVB4MDljUWhzdlhmVTNtSWlZMVAwemgyeVg0Si1KVTcyeGVBS1M3N3hGR3FKOW5NbXlvblFRS2V6dVV0N2YtU1ZhbVk2NHRGTDR1TEM4NGhaT1ZJQ0Q5a0RvU2ZKZEZ3eHNianJrY094WWxIWEUtWGNpQWpDN1dJZjgzd05JbGsxNTU0Y3puSFlTaVE?oc=5",
       "source": "The Verge",
@@ -1250,12 +1271,12 @@
       "score": 50
     },
     {
-      "title": "Stocks Pare Losses as Investors Rotate Out of Tech: Markets Wrap",
+      "title": "Asian Stocks Mixed as 2026 Nears End, Bonds Steady: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
       "source": "Bloomberg",
       "publishedAt": "2026-12-29T22:20:55.000Z",
       "kind": "news",
-      "summary": "Asian equities pared their losses as buying interest emerged in defensive stocks, offsetting declines in technology shares. Treasuries steadied.",
+      "summary": "Asian equities were mixed on the final trading day of the year for many regional markets as the enthusiasm for the artificial intelligence trade that marked early 2026 gave way to uncertainty over potential curbs on the technology.",
       "tier": 1,
       "tickers": [],
       "related": [],
@@ -1341,15 +1362,26 @@
       "score": 50
     },
     {
-      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNVTWFUakJZR1phaHRiYW1rZHdsWjRLQ2FyQlBEMHpndnNpR09XRVRsYWcxa0cwcGI3NjZTNjBYQmZBLVI1T3VvVTEwdnNCZ2ZNYTBNQ2xwNktXMGlxTEJlTVhOY0RibnpkVW5vTUd1bGQ2V0dlQlhkcUY5X1dwME8tVWNmalhKQXpxV2kzNWVqYW56ZzF1MlBmSEhuVkw1WmpSRC1aZkl3aWFKZEp6NFhJaTU?oc=5",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-29T21:06:00.000Z",
+      "title": "Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc01KTzVuQUY4cDEtSGJhWXRLWV8xZEhmQ2dFd0x5QVBONllhejRMNkRuaWU5NWh6bWh5YmhMaEQ5SjlHNHN2XzRLbk1GMHZtZDFrdE4yWmpVZ3pkenhYUnJJamxJWDNXV2drZ2hIdC12b1MxSWtUNVY2RDk1NVphbVFnOVptTUpGNFJJYVlPTmprMFVmcHQ2U0hMa1k0U0VDSERrYnVHRE9CTVF1UnNFcXhwNGd3UQ?oc=5",
+      "source": "Newsweek",
+      "publishedAt": "2026-12-30T02:47:00.000Z",
       "kind": "news",
-      "tier": 1,
+      "tier": 3,
       "tickers": [],
       "related": [],
-      "score": 50
+      "score": 40
+    },
+    {
+      "title": "Asian stocks mixed as traders weigh AI outlook, Cuba and Fed - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3VsRWR4NzdCc2RDalhPOFhIM1A3dGhzbmFFYkhNbGVmTUZOZDBLa2xWVW5DeDdScVdfdG1XYll0Q1lOa3NXQXlXaVZhaXdhaVdoYWI3SWpKN3FHdllGRGFDUFVackNzVmd0WmRYQ1BiVi1FNkctSEpYZlRqWFM3WnVKYlBWNmlo?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "publishedAt": "2026-12-30T02:27:00.000Z",
+      "kind": "news",
+      "tier": 3,
+      "tickers": [],
+      "related": [],
+      "score": 40
     },
     {
       "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
@@ -1361,48 +1393,15 @@
       "tier": 1,
       "tickers": [],
       "related": [],
-      "score": 50
-    },
-    {
-      "title": "Congress calls on top tech CEOs to testify on AI regulation - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWV91Uk5EYVN6T24wMXpEVFFZUU1HUk1IcjltMjdVbGFpRkZnYThMRDQ5WmZNeVZobDZmWC1BTkV5NUs5ckVvd0hqWmI4QmJqMHNCYzBhNGNQWjkyRXF3T200M2cyYzFYeEZ1cTEwRTh4OHdRbXg3OExtX0drWWVnZ0JvM0JtU1ZmTnJWOWs0LXdNRFdIdWVTLThLSkY?oc=5",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-30T02:02:00.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
       "score": 40
     },
     {
-      "title": "Apple Spends Far Less on AI Than Rivals: Could This Be Its Biggest Advantage? - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb1hBeFpJTEVzME9POW1IbHpLTFFYekdPNVpObkl3NHJ1UEVJeldoUWV5YWhGNTRHTDI0WFRBZmZ0ZWxFdFVBUzhSNkxKNWJ4NGxWbmpGWXNZNzc0bnVVekM5M0xjUVh1b0RzX1hVZkVWQ3IwY0tnRTVrdXhZY2Jwcy1ReHVwanBfSGFwcXN5UVhneFBWX09QVUpMTlBybGZRdWxCUVp3?oc=5",
-      "source": "Coinpaper",
-      "publishedAt": "2026-12-30T01:50:51.000Z",
+      "title": "Nixon’s $39 million tax projection hinges on AI, franchise fees - The Augusta Press",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQWpkd2RUNnZLRDRsTHVOSzZSdVAtX3hqSy1Wb3gtOWgzdEszSWI4UEZndFpLTy1nZUJROVN5YTJOVTRXbEs0WktOdTVYdDJPRHRxZnAxWGZLbXhjOUFUSElfbmtNWXpFeGFyQ1pZdVdBR2E4THJCQWlTRmc1S21jQy0wazlDaGhHZHZ3Y0dOckZla1U?oc=5",
+      "source": "The Augusta Press",
+      "publishedAt": "2026-12-29T20:32:09.000Z",
       "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "IA Cloud Demonstrates Korean NPUs With GPUs to Boost Data Center Power Efficiency - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNcUx2TU1UdTFmLXNuVGlYM0VWUnpkNzZoc3dIS0NwWEpYOVJCb0IyYjdqUm9weGx0OXZtVElIdEpaUkQ0SnF0QWQ2MA?oc=5",
-      "source": "매일경제",
-      "publishedAt": "2026-12-30T01:44:41.000Z",
-      "kind": "news",
-      "tier": 3,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
-      "title": "Meta AI chief apologizes for remarks on leaked audio - Fox Business",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1COFZCdnZsN19POWxLMkc3MGM0YjQ0QmJCQXd3SjFiOWs1eHloLXBUd1B4clEtWEl3eVo1RlZQRTY5ZVQ4Mlo1aXNWSFlfbklsY294bVBnMi1kQWM?oc=5",
-      "source": "Fox Business",
-      "publishedAt": "2026-12-30T01:40:55.000Z",
-      "kind": "news",
-      "tier": 3,
+      "tier": 1,
       "tickers": [],
       "related": [],
       "score": 40
@@ -1558,18 +1557,6 @@
       "score": 40
     },
     {
-      "title": "Blizzards Hit the Pacific Northwest, Nor'easter Eases in the East",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-29/pacific-storms-bring-heavy-snow-and-travel-disruptions-video",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-29T16:39:16.000Z",
-      "kind": "news",
-      "summary": "A winter storm system lashed the New England coast, knocking out power to more than 635,000 homes and businesses across the northeast as heavy rain, snow and damaging winds snarled holiday travel. In the west, a foot of snow could be dumped on the Sierra Nevada mountains. Lauren Rosenthal reports. (Source: Bloomberg)",
-      "tier": 1,
-      "tickers": [],
-      "related": [],
-      "score": 40
-    },
-    {
       "title": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC? - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcExqcEJwQTRZQ01xSDI4dS02NGxKLWdmUGtOSzdVVTB5MDFNemY5MktFZUdZV2RLVnVzM19yVkNJb0NQOElLdTNzUmNPVnZscDZZSlBUcE14UHJRaDg1UTJpU3FtV3M5dl9TUFNUTzcxTDloUV9oRFVwXzN1QXJtazJvTm1zYVBDQjJTeWEwMU5qTjV0ZU9VZExhSXl2Q2lvZTR2TVZmaVJPdktocGRvWkRBdTZZYnRuUmoyMVRuLWt2QnJkV2xPcENBNTQ4MDJmZXloTFpZcGFLQW15cE9wSmMwWUVpUQ?oc=5",
       "source": "The Globe and Mail",
@@ -1653,12 +1640,12 @@
   ],
   "sourceErrors": [
     {
-      "source": "reddit-x",
-      "error": "HTTP 404 for reddit search.rss"
+      "source": "reddit:r/FRMI",
+      "error": "HTTP 404 for r/FRMI feed"
     },
     {
-      "source": "reddit:r/FRMI",
-      "error": "HTTP 429 for r/FRMI feed"
+      "source": "reddit-x",
+      "error": "HTTP 429 for reddit search.rss"
     }
   ]
 }
